@@ -236,21 +236,21 @@
     },
     "commercial": {
       "integration": {
-        "eyebrow": "Our philosophy",
+        "eyebrow": "Your existing environment",
         "title": "We don't replace. We connect.",
-        "description": "GovKnowledge is designed to complement your existing environment, preserve the value of your technology investments and progressively connect knowledge across your organization.",
+        "description": "Whether your records are still on paper, already digitized or spread across several applications, we help you make better use of the information you already have.",
         "principles": {
           "systems": {
-            "title": "Preserve your systems",
-            "description": "Prioritize complementarity with existing applications and infrastructure without imposing their wholesale replacement."
+            "title": "Your archives are still on paper",
+            "description": "With Capture Hub, we can help plan the digitization and classification of your archives. Once your documents are digitized, GovKnowledge can help your teams find, understand and analyze their contents."
           },
           "information": {
-            "title": "Connect your knowledge",
-            "description": "Assess integration with authorized information sources according to their availability, compatibility and institutional rules."
+            "title": "You already manage documents digitally",
+            "description": "Keep your existing document management system. We assess how GovKnowledge can complement it with intelligent search and document analysis while respecting your access permissions."
           },
           "workflows": {
-            "title": "Respect your processes",
-            "description": "Support existing practices without replacing institutional responsibilities, approval procedures or decision-making authority."
+            "title": "You use several business applications",
+            "description": "We identify which authorized sources could be connected to bring information together, simplify checks and support informed decisions. Your teams retain responsibility for approvals."
           }
         },
         "qualification": "Integration arrangements are defined after assessing your environment, requirements and security policies."

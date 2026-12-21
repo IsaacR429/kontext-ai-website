@@ -236,21 +236,21 @@
     },
     "commercial": {
       "integration": {
-        "eyebrow": "Notre philosophie",
+        "eyebrow": "Votre environnement",
         "title": "Nous ne remplaçons pas. Nous connectons.",
-        "description": "GovKnowledge est conçu pour compléter votre environnement existant, valoriser vos investissements technologiques et connecter progressivement les connaissances utiles à votre organisation.",
+        "description": "Que vos documents soient encore sur papier, déjà numérisés ou répartis entre plusieurs applications, nous vous aidons à mieux exploiter les informations dont vous disposez.",
         "principles": {
           "systems": {
-            "title": "Préserver vos systèmes",
-            "description": "Privilégier la complémentarité avec vos applications et infrastructures existantes, sans imposer leur remplacement systématique."
+            "title": "Vos archives sont encore sur papier",
+            "description": "Avec Capture Hub, nous proposons de préparer la numérisation et le classement de vos archives. Une fois vos documents numérisés, GovKnowledge peut vous aider à retrouver, comprendre et analyser leur contenu."
           },
           "information": {
-            "title": "Connecter vos connaissances",
-            "description": "Étudier l'intégration des sources d'information autorisées selon leur disponibilité, leur compatibilité et les règles de votre institution."
+            "title": "Vous disposez déjà d’une GED",
+            "description": "Conservez votre système de gestion électronique des documents. Nous étudions comment y associer les capacités de recherche et d’analyse de GovKnowledge, dans le respect de vos droits d’accès."
           },
           "workflows": {
-            "title": "Respecter vos processus",
-            "description": "Accompagner les usages existants sans se substituer aux responsabilités, aux procédures de validation ni aux décisions institutionnelles."
+            "title": "Vous utilisez plusieurs applications",
+            "description": "Nous identifions avec vous les sources autorisées à connecter pour rapprocher les informations, faciliter les vérifications et éclairer les décisions de vos équipes, qui conservent la responsabilité des validations."
           }
         },
         "qualification": "Les modalités d'intégration sont définies après évaluation de votre environnement, de vos besoins et de vos exigences de sécurité."

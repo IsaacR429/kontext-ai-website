@@ -1,0 +1,98 @@
+{
+  "hero": {
+    "headlinePrimary": "Artificial intelligence",
+    "headlineSecondary": "that supports your teams.",
+    "description": "In Burkina Faso and across West Africa, we help public institutions and businesses reduce paperwork, automate repetitive tasks and protect their data while taking their sector’s requirements into account.",
+    "statementPrimary": "You already have the tools.",
+    "statementSecondary": "We help them evolve.",
+    "statementDescription": "We connect your software, simplify operations and help you prepare for change. Each project starts with a specific need and measurable objectives."
+  },
+  "engagement": {
+    "eyebrow": "Work with us",
+    "title": "Tell us what you need.",
+    "description": "Tell us about your challenge or project. Together, we will find a solution that fits your needs.",
+    "steps": {
+      "understand": {
+        "title": "Understand your situation",
+        "description": "We review your tools, working methods and the difficulties your teams face."
+      },
+      "prioritize": {
+        "title": "Set your priorities",
+        "description": "Together, we identify opportunities to save time, reduce costs or improve your services."
+      },
+      "respond": {
+        "title": "Propose a solution",
+        "description": "We outline the steps, resources required and results to measure."
+      }
+    },
+    "closing": "Tell us about your project or the problem you want to solve.",
+    "cta": "Schedule a conversation"
+  },
+  "priorities": {
+    "eyebrow": "Burkina Faso · West Africa",
+    "title": "Anticipate change. Prepare your organization.",
+    "intro": "Paperless operations, data sovereignty, instant payments and electronic invoicing. We help you understand what is changing and adapt your tools step by step.",
+    "challenge": "Your challenge",
+    "response": "Our solution",
+    "first": "Where to start",
+    "strategy": "Burkina Faso’s digital objectives",
+    "payments": "Official BCEAO PI-SPI guide",
+    "invoice": "Ministry of Economy and Finance",
+    "items": {
+      "paper": {
+        "label": "Paperless operations and digitisation",
+        "title": "Find documents without searching through filing cabinets.",
+        "context": "Burkina Faso aims to achieve paperless public administration by 2030.",
+        "challenge": "Thousands of physical records, scattered documents and time-consuming searches.",
+        "response": "Capture Hub is designed to support archive digitization. GovKnowledge helps you retrieve useful information, verify sources and preserve institutional memory.",
+        "first": "Select one department and a sample of records to assess requirements and measure retrieval time.",
+        "action": "Explore GovKnowledge"
+      },
+      "control": {
+        "label": "Data sovereignty and hosting",
+        "title": "Keep control of your information.",
+        "context": "Burkina Faso aims to strengthen domestic data hosting by 2030.",
+        "challenge": "Documents, applications and backups may be hosted in different countries and accessible to several providers.",
+        "response": "We assess hosting and protection requirements suited to your institution. GovKnowledge supports access management and activity traceability within supported systems.",
+        "first": "Identify sensitive information, where it is stored and who can access it.",
+        "action": "Protect your data"
+      },
+      "ai": {
+        "label": "AI and automation",
+        "title": "Spend less time on repetitive checks.",
+        "context": "In banking, insurance and public administration, a single missing document can delay an application.",
+        "challenge": "Your teams check the same information across numerous documents every day.",
+        "response": "With GovKnowledge, your teams can question their documents and verify supporting sources. We also assess analysis, comparison and automation opportunities suited to your activities.",
+        "first": "Test an assistant using fictional records and measure processing time and detected errors.",
+        "action": "Explore our AI solutions"
+      },
+      "payments": {
+        "label": "PI-SPI instant payments",
+        "title": "Match every payment to the right invoice.",
+        "context": "PI-SPI facilitates instant payments between participating institutions across WAEMU.",
+        "challenge": "You receive payments through different channels and need to verify transactions manually.",
+        "response": "We propose a prototype that matches payment confirmations to invoices. Live deployment requires an assessment with a participating institution.",
+        "first": "Simulate a confirmed payment, a duplicate and a missing reference with fictional data.",
+        "action": "Explore payment solutions"
+      },
+      "invoice": {
+        "label": "Certified electronic invoicing",
+        "title": "Prepare your billing systems.",
+        "context": "Burkina Faso launched certified electronic invoicing (FEC) in January 2026.",
+        "challenge": "Sales, accounting and management software need to exchange the required information.",
+        "response": "We assess compatibility and explore connections to an invoicing solution suited to applicable requirements.",
+        "first": "Check your situation with the tax authority and assess your existing billing system.",
+        "action": "Modernize your tools"
+      },
+      "recovery": {
+        "label": "Cybersecurity and business continuity",
+        "title": "Prepare your organization for disruptions.",
+        "context": "An outage or cyberattack can interrupt operations and prevent customers from accessing services.",
+        "challenge": "Backups are only useful when your teams know how to restore services in time.",
+        "response": "We help identify essential systems, organize backups and prepare a recovery plan.",
+        "first": "Choose one essential service and test its recovery in an isolated environment.",
+        "action": "Prepare for business continuity"
+      }
+    }
+  }
+}

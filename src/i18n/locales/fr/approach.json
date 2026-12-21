@@ -1,0 +1,72 @@
+{
+  "commitment": {
+    "eyebrow": "Nos engagements",
+    "title": "Vos outils. Vos données. Votre autonomie.",
+    "description": "Un projet numérique doit répondre à vos besoins, respecter votre budget et renforcer les compétences de vos équipes.",
+    "cta": "Découvrir notre approche",
+    "imageAlt": "Collaboration professionnelle et partage de compétences dans un environnement institutionnel.",
+    "statement": "Des solutions que vos équipes peuvent comprendre, utiliser et faire évoluer."
+  },
+  "principles": {
+    "internationalExpertise": {
+      "title": "Valoriser l’existant",
+      "description": "Nous améliorons les outils que vous utilisez déjà et les connectons lorsque cela est possible."
+    },
+    "localAdaptability": {
+      "title": "Anticiper les changements",
+      "description": "Nous identifions les évolutions réglementaires qui concernent votre activité et préparons les adaptations nécessaires."
+    },
+    "skillsTransfer": {
+      "title": "Former vos équipes",
+      "description": "Nous formons vos équipes pour qu’elles puissent utiliser et gérer leurs outils au quotidien."
+    },
+    "technologicalAutonomy": {
+      "title": "Maîtriser vos données",
+      "description": "Nous vous aidons à garder la maîtrise de vos données, de leur hébergement et des droits d’accès."
+    }
+  },
+  "page": {
+    "title": "Construire la transformation avec votre institution.",
+    "description": "Une démarche progressive qui associe expertise technique, compréhension de votre environnement et maîtrise des changements par vos équipes.",
+    "methodologyTitle": "De vos priorités à leur concrétisation.",
+    "methodologyDescription": "Notre démarche s'adapte à votre niveau de maturité, à vos ressources et à vos objectifs. Chaque étape prépare les décisions et les actions suivantes.",
+    "outcomeLabel": "Résultat attendu",
+    "principlesTitle": "Les principes qui guident notre intervention.",
+    "principlesDescription": "Au-delà de la réalisation technique, nous privilégions la pertinence des solutions, leur appropriation et leur pérennité.",
+    "strategyLink": "Découvrir nos orientations stratégiques",
+    "closingTitle": "Commençons par comprendre vos priorités.",
+    "closingDescription": "Un premier échange permet d'explorer vos besoins, vos contraintes et les possibilités de collaboration, sans présupposer la solution à mettre en place."
+  },
+  "methodology": {
+    "listening": {
+      "title": "Écoute et compréhension",
+      "description": "Échanger avec les responsables et les équipes pour comprendre leurs missions, leurs priorités, leurs difficultés et leurs attentes.",
+      "outcome": "Une compréhension partagée des enjeux institutionnels."
+    },
+    "assessment": {
+      "title": "Diagnostic et évaluation",
+      "description": "Examiner les processus, les infrastructures, les données, les compétences disponibles et les exigences de sécurité et de gouvernance.",
+      "outcome": "Une évaluation de l'existant et des conditions de transformation."
+    },
+    "design": {
+      "title": "Conception et priorisation",
+      "description": "Définir les solutions envisageables, les dépendances, les priorités et les modalités de mise en œuvre avec les parties prenantes.",
+      "outcome": "Des orientations et une feuille de route adaptées aux besoins."
+    },
+    "validation": {
+      "title": "Validation et expérimentation",
+      "description": "Lorsque cela est pertinent, éprouver les solutions au moyen de démonstrations, de prototypes ou de projets pilotes encadrés.",
+      "outcome": "Des éléments concrets pour éclairer les décisions de mise en œuvre."
+    },
+    "implementation": {
+      "title": "Déploiement et accompagnement",
+      "description": "Organiser une mise en œuvre progressive, accompagner les utilisateurs et intégrer les exigences de qualité, de sécurité et de continuité.",
+      "outcome": "Une mise en service adaptée aux conditions opérationnelles."
+    },
+    "autonomy": {
+      "title": "Transfert de compétences et autonomie",
+      "description": "Favoriser la transmission des connaissances, la documentation et la montée en compétences afin de renforcer la maîtrise des solutions par vos équipes.",
+      "outcome": "Des capacités internes renforcées pour assurer la pérennité des systèmes."
+    }
+  }
+}

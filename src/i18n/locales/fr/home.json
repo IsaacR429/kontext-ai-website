@@ -1,0 +1,98 @@
+{
+  "hero": {
+    "headlinePrimary": "L’intelligence artificielle",
+    "headlineSecondary": "au service de vos équipes.",
+    "description": "Au Burkina Faso et en Afrique de l’Ouest, nous aidons les administrations et les entreprises à réduire le papier, automatiser les tâches répétitives et sécuriser leurs données, tout en tenant compte des exigences de leur secteur.",
+    "statementPrimary": "Vos outils existent déjà.",
+    "statementSecondary": "Nous les faisons évoluer.",
+    "statementDescription": "Nous connectons vos logiciels, simplifions vos opérations et préparons avec vous les changements à venir. Chaque projet commence par un besoin précis et des résultats à mesurer."
+  },
+  "engagement": {
+    "eyebrow": "Travaillons ensemble",
+    "title": "Parlons de vos besoins.",
+    "description": "Expliquez-nous vos difficultés ou votre projet. Nous chercherons ensemble une solution adaptée à vos besoins.",
+    "steps": {
+      "understand": {
+        "title": "Comprendre votre situation",
+        "description": "Nous examinons vos outils, vos méthodes de travail et les difficultés de vos équipes."
+      },
+      "prioritize": {
+        "title": "Définir vos priorités",
+        "description": "Nous identifions ensemble ce qui peut vous faire gagner du temps, réduire vos coûts ou améliorer vos services."
+      },
+      "respond": {
+        "title": "Proposer une solution",
+        "description": "Nous définissons les étapes, les moyens nécessaires et les résultats à mesurer."
+      }
+    },
+    "closing": "Présentez-nous votre projet ou la difficulté que vous souhaitez résoudre.",
+    "cta": "Planifier un premier échange"
+  },
+  "priorities": {
+    "eyebrow": "Burkina Faso · Afrique de l’Ouest",
+    "title": "Anticipez les changements. Préparez votre organisation.",
+    "intro": "Zéro papier, souveraineté des données, paiements instantanés et facturation électronique. Nous vous aidons à comprendre ce qui change et à adapter vos outils, étape par étape.",
+    "challenge": "Votre défi",
+    "response": "Notre solution",
+    "first": "Par où commencer",
+    "strategy": "Objectifs numériques du Burkina Faso",
+    "payments": "Guide officiel PI-SPI de la BCEAO",
+    "invoice": "Ministère de l’Économie et des Finances",
+    "items": {
+      "paper": {
+        "label": "Zéro papier et dématérialisation",
+        "title": "Retrouvez vos documents sans fouiller vos archives.",
+        "context": "Le Burkina Faso vise une administration publique sans papier à l’horizon 2030.",
+        "challenge": "Des milliers de dossiers physiques, des documents dispersés et des recherches qui prennent du temps.",
+        "response": "Capture Hub vise à faciliter la numérisation de vos archives. GovKnowledge vous aide à retrouver les informations utiles, à vérifier leurs sources et à préserver la mémoire de votre institution.",
+        "first": "Choisissez un service et un premier ensemble de dossiers pour évaluer les besoins et mesurer le temps de recherche.",
+        "action": "Découvrir GovKnowledge"
+      },
+      "control": {
+        "label": "Souveraineté et hébergement des données",
+        "title": "Gardez le contrôle de vos informations.",
+        "context": "Le Burkina Faso ambitionne de renforcer l’hébergement de ses données sur le territoire national à l’horizon 2030.",
+        "challenge": "Vos documents, vos applications et vos sauvegardes peuvent être hébergés dans différents pays et accessibles par plusieurs prestataires.",
+        "response": "Nous étudions les conditions d’hébergement et de protection adaptées à votre institution. GovKnowledge contribue à la gestion des droits d’accès et à la traçabilité des activités dans les systèmes pris en charge.",
+        "first": "Identifiez vos données sensibles, leur lieu de stockage et les personnes qui peuvent les consulter.",
+        "action": "Protéger vos données"
+      },
+      "ai": {
+        "label": "IA et automatisation",
+        "title": "Réduisez le temps consacré aux vérifications.",
+        "context": "Dans une banque, une assurance ou une administration, une seule pièce manquante peut retarder le traitement d’un dossier.",
+        "challenge": "Vos équipes vérifient quotidiennement les mêmes informations dans de nombreux documents.",
+        "response": "Avec GovKnowledge, vos équipes peuvent interroger leurs documents et vérifier les sources des réponses. Nous étudions également les possibilités d’analyse, de comparaison et d’automatisation adaptées à vos activités.",
+        "first": "Testez un assistant sur des dossiers fictifs et mesurez le temps de traitement ainsi que les erreurs détectées.",
+        "action": "Découvrir nos solutions d’IA"
+      },
+      "payments": {
+        "label": "Paiements instantanés PI-SPI",
+        "title": "Reliez chaque paiement à la bonne facture.",
+        "context": "PI-SPI facilite les paiements instantanés entre les établissements participants de l’UEMOA.",
+        "challenge": "Vous recevez des paiements par différents moyens et devez vérifier manuellement les transactions.",
+        "response": "Nous proposons un prototype pour rapprocher les confirmations de paiement et les factures. La mise en service nécessite une étude avec un établissement participant.",
+        "first": "Simulez un paiement confirmé, un doublon et une référence manquante avec des données fictives.",
+        "action": "Explorer les solutions de paiement"
+      },
+      "invoice": {
+        "label": "Facturation électronique certifiée",
+        "title": "Préparez vos outils de facturation.",
+        "context": "Le Burkina Faso a lancé la facture électronique certifiée (FEC) en janvier 2026.",
+        "challenge": "Votre logiciel de vente, votre comptabilité et vos outils de gestion doivent pouvoir échanger les informations nécessaires.",
+        "response": "Nous étudions la compatibilité de vos logiciels et les possibilités de connexion à une solution de facturation adaptée aux exigences applicables.",
+        "first": "Vérifiez votre situation auprès de la Direction générale des impôts et évaluez votre système de facturation actuel.",
+        "action": "Moderniser vos outils"
+      },
+      "recovery": {
+        "label": "Cybersécurité et continuité",
+        "title": "Préparez votre organisation aux interruptions.",
+        "context": "Une panne ou une cyberattaque peut empêcher vos équipes de travailler et vos clients d’accéder à leurs services.",
+        "challenge": "Disposer de sauvegardes ne suffit pas si personne ne sait comment rétablir les services rapidement.",
+        "response": "Nous vous aidons à identifier vos systèmes essentiels, à organiser vos sauvegardes et à préparer un plan de reprise.",
+        "first": "Choisissez un service essentiel et testez sa restauration dans un environnement isolé.",
+        "action": "Préparer la continuité de vos activités"
+      }
+    }
+  }
+}

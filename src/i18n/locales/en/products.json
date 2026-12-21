@@ -1,0 +1,644 @@
+{
+  "govknowledge": {
+    "eyebrow": "Our flagship product",
+    "headline": "Turn institutional knowledge into informed decisions.",
+    "description": "GovKnowledge is an artificial intelligence platform that helps organizations structure, analyze and use their information. Your teams can better understand documents, preserve institutional knowledge and support decisions with verifiable sources while respecting access policies.",
+    "benefits": {
+      "access": {
+        "title": "Unlock the value of your documents",
+        "description": "Put your existing reports, procedures, archives and documents to better use."
+      },
+      "sources": {
+        "title": "Make informed decisions",
+        "description": "Find relevant information, verify its sources and identify areas that require further analysis."
+      },
+      "security": {
+        "title": "Keep control of your information",
+        "description": "Define access permissions according to employee responsibilities and your organization’s confidentiality policies."
+      },
+      "audit": {
+        "title": "Strengthen information governance",
+        "description": "Review recorded activities and use available audit information to support internal controls."
+      }
+    },
+    "visual": {
+      "title": "From information to knowledge",
+      "steps": {
+        "documents": "Your institutional documents",
+        "questions": "Your information needs",
+        "answers": "Reliable, verifiable information"
+      },
+      "imageAlt": "GovKnowledge interface for accessing institutional knowledge and document sources."
+    },
+    "cta": "Explore Our Products",
+    "vision": {
+      "eyebrow": "Our vision",
+      "title": "From knowledge to institutional intelligence.",
+      "description": "GovKnowledge is designed to evolve with your organization. Our ambition is to improve access to information, support better decision-making and progressively assist the transformation of your operations.",
+      "status": {
+        "foundation": "Current functional foundation",
+        "planned": "Planned evolution",
+        "longTerm": "Long-term vision"
+      },
+      "stages": {
+        "knowledge": {
+          "title": "Knowledge intelligence",
+          "description": "Access your organization's knowledge more easily and benefit from verifiable information."
+        },
+        "decision": {
+          "title": "Decision intelligence",
+          "description": "Better understand your information to support decisions and monitor your priorities."
+        },
+        "operations": {
+          "title": "Operational intelligence",
+          "description": "Improve operational coordination and help your teams work more efficiently."
+        },
+        "action": {
+          "title": "Intelligent services",
+          "description": "Support the evolution of your digital needs and practices within a controlled environment."
+        }
+      },
+      "security": {
+        "title": "Security at the heart of every evolution.",
+        "description": "Preserve confidentiality, control over information and trust in digital services. Security and governance guide every evolution of our platform."
+      },
+      "efficiency": {
+        "title": "Efficiency that empowers your teams.",
+        "description": "Simplify access to information and enable teams to focus on their essential responsibilities. Benefits will be evaluated against organizational needs and observed results."
+      }
+    },
+    "detailPage": {
+      "title": "A platform designed around your institution.",
+      "description": "Your organization's knowledge is an essential asset. GovKnowledge aims to make it more accessible and useful while preserving confidentiality and respecting individual responsibilities.",
+      "challengeTitle": "Finding information should not be an obstacle.",
+      "challenge": "Documents, procedures and knowledge accumulated over the years are often distributed across departments and storage locations. This fragmentation can slow everyday work, complicate knowledge transfer and limit access to the information needed for informed decisions.",
+      "adaptabilityTitle": "Adoption tailored to your priorities.",
+      "adaptability": "Every institution has its own needs, policies and constraints. GovKnowledge is designed to support progressive adoption, whether you want to improve a specific aspect of information management or undertake a broader institutional transformation.",
+      "previewTitle": "Discover GovKnowledge in action.",
+      "previewDescription": "During a demonstration, explore how your teams can use their documents, find relevant information and verify the sources supporting their decisions.",
+      "closingTitle": "What if your knowledge could become a genuine driver of transformation?",
+      "closingDescription": "Let's discuss your environment, needs and opportunities for adopting GovKnowledge. We can introduce the available capabilities and identify the most relevant uses for your institution."
+    },
+    "experience": {
+      "title": "GovKnowledge in your environment.",
+      "description": "Discover how institutional knowledge can support everyday operations across different sectors.",
+      "questionLabel": "Example question",
+      "valueLabel": "The value we seek to deliver",
+      "disclaimer": "These scenarios are illustrative. Answers depend on available information and each user's access rights. They do not replace necessary verification and approval processes.",
+      "usersTitle": "Useful knowledge at every level of your organization.",
+      "usersDescription": "Information needs vary according to individual responsibilities and activities. GovKnowledge is designed to support different institutional user profiles.",
+      "journeyTitle": "An experience built around your information needs.",
+      "journeyDescription": "Access, understand and verify available knowledge so that it can be used more effectively within your responsibilities.",
+      "cases": {
+        "publicAdministration": {
+          "title": "Knowledge in service of public administration.",
+          "description": "Facilitate access to administrative texts, procedures and institutional documents needed by public employees in their daily responsibilities.",
+          "question": "Which documents are required for this administrative process according to the available procedures?",
+          "value": "Reduce search time and improve access to relevant administrative reference information."
+        },
+        "banking": {
+          "title": "Better-informed financial services teams.",
+          "description": "Facilitate access to internal policies, operational procedures and reference documents used by financial institutions.",
+          "question": "Which internal procedure governs the opening of this type of account?",
+          "value": "Make internal procedures easier to consult and support more consistent application of business policies."
+        },
+        "insurance": {
+          "title": "More accessible insurance knowledge.",
+          "description": "Help teams consult contractual conditions, management procedures and reference documents relevant to case processing.",
+          "question": "Which documents are required to prepare this type of insurance claim?",
+          "value": "Simplify document searches and reduce difficulties in identifying the information needed to handle requests."
+        },
+        "enterprises": {
+          "title": "Preserve and share organizational knowledge.",
+          "description": "Make better use of internal reference materials and facilitate knowledge sharing across teams and organizational entities.",
+          "question": "Which internal procedures apply to this operation?",
+          "value": "Support knowledge transfer, employee onboarding and business continuity."
+        }
+      },
+      "users": {
+        "executives": {
+          "title": "Executive management",
+          "description": "Access institutional information relevant to understanding organizational priorities and supporting decisions."
+        },
+        "departmentLeaders": {
+          "title": "Department leaders",
+          "description": "Consult reference materials, procedures and knowledge relevant to managing departmental activities."
+        },
+        "operations": {
+          "title": "Operational teams",
+          "description": "Find the information needed to carry out everyday responsibilities more easily."
+        },
+        "legalCompliance": {
+          "title": "Legal and compliance",
+          "description": "Consult reference documents, identify available sources and facilitate document verification."
+        },
+        "auditGovernance": {
+          "title": "Audit and governance",
+          "description": "Access information and activity records relevant to oversight responsibilities, subject to granted permissions."
+        },
+        "informationManagement": {
+          "title": "Information systems managers",
+          "description": "Support the organization, availability and effective management of institutional information assets."
+        },
+        "newEmployees": {
+          "title": "New employees",
+          "description": "Facilitate onboarding, understanding of procedures and transfer of institutional knowledge."
+        }
+      },
+      "journey": {
+        "knowledge": {
+          "title": "Access your knowledge",
+          "description": "Consult institutional information made available to you according to your access rights."
+        },
+        "question": {
+          "title": "Express your information need",
+          "description": "Search for information or ask a question related to your responsibilities and available knowledge."
+        },
+        "verification": {
+          "title": "Review and verify",
+          "description": "Review answers, consult their sources and identify any information that may be missing."
+        },
+        "application": {
+          "title": "Put information to use",
+          "description": "Apply relevant knowledge within your responsibilities, activities and professional judgment."
+        }
+      }
+    },
+    "evaluation": {
+      "governanceTitle": "Trust at the heart of your transformation.",
+      "governanceDescription": "AI adoption raises essential questions about accountability, confidentiality and governance. These matters should be examined with your institution from the earliest stages.",
+      "governance": {
+        "access": {
+          "question": "Who can access sensitive information?",
+          "answer": "Access rules should reflect the responsibilities, permissions and confidentiality requirements specific to your organization."
+        },
+        "verification": {
+          "question": "How can information be verified?",
+          "answer": "Available sources allow users to examine the evidence supporting an answer. When available information is insufficient, this limitation should be acknowledged."
+        },
+        "oversight": {
+          "question": "How can oversight activities be supported?",
+          "answer": "Recorded activities can support internal oversight. Access to these records should remain limited to authorized individuals under the rules established by the institution."
+        },
+        "accountability": {
+          "question": "Who remains accountable for decisions?",
+          "answer": "GovKnowledge aims to facilitate access to knowledge. Professional judgment, approval procedures and institutional responsibilities remain essential."
+        }
+      },
+      "measurementTitle": "Value that can be measured.",
+      "measurementDescription": "During an initial evaluation, we propose defining indicators with your organization based on its objectives. Results should be assessed through observed usage, without assuming performance improvements in advance.",
+      "measurements": {
+        "productivity": {
+          "title": "Productivity",
+          "indicator": "Time required to find relevant information."
+        },
+        "informationQuality": {
+          "title": "Information quality",
+          "indicator": "Ability to identify and verify sources supporting answers."
+        },
+        "knowledgePreservation": {
+          "title": "Knowledge preservation",
+          "indicator": "Accessibility of essential documents and knowledge for authorized users."
+        },
+        "operationalEfficiency": {
+          "title": "Operational efficiency",
+          "indicator": "Changes in the frequency of repeated internal information requests."
+        },
+        "governance": {
+          "title": "Governance",
+          "indicator": "Verification of access restrictions and the ability to review recorded activities."
+        },
+        "adoption": {
+          "title": "User adoption",
+          "indicator": "Actual usage, satisfaction and feedback from employees participating in the evaluation."
+        }
+      },
+      "adoptionTitle": "Start with your needs. Evolve with your results.",
+      "adoptionDescription": "A progressive approach helps focus initial efforts on valuable institutional use cases before considering expansion based on results and priorities.",
+      "adoption": {
+        "understand": {
+          "title": "Understand your needs",
+          "description": "Identify your priorities, available information and institutional constraints."
+        },
+        "scope": {
+          "title": "Define an initial scope",
+          "description": "Select the most relevant use cases, teams and knowledge for an initial evaluation."
+        },
+        "evaluate": {
+          "title": "Evaluate the value",
+          "description": "Compare results with agreed objectives, gather user feedback and identify necessary improvements."
+        },
+        "expand": {
+          "title": "Support your evolution",
+          "description": "Consider progressively expanding usage according to results, resources and institutional requirements."
+        }
+      }
+    },
+    "commercial": {
+      "integration": {
+        "eyebrow": "Our philosophy",
+        "title": "We don't replace. We connect.",
+        "description": "GovKnowledge is designed to complement your existing environment, preserve the value of your technology investments and progressively connect knowledge across your organization.",
+        "principles": {
+          "systems": {
+            "title": "Preserve your systems",
+            "description": "Prioritize complementarity with existing applications and infrastructure without imposing their wholesale replacement."
+          },
+          "information": {
+            "title": "Connect your knowledge",
+            "description": "Assess integration with authorized information sources according to their availability, compatibility and institutional rules."
+          },
+          "workflows": {
+            "title": "Respect your processes",
+            "description": "Support existing practices without replacing institutional responsibilities, approval procedures or decision-making authority."
+          }
+        },
+        "qualification": "Integration arrangements are defined after assessing your environment, requirements and security policies."
+      },
+      "sovereignty": {
+        "eyebrow": "Data sovereignty and security",
+        "title": "Adopt artificial intelligence without losing control of your data.",
+        "description": "Data sovereignty depends on your institution's ability to define and control how its information is used, retained and processed.",
+        "controls": {
+          "ownership": {
+            "title": "Data ownership",
+            "description": "Preserve institutional ownership and control of documents and derived knowledge under agreed contractual arrangements."
+          },
+          "residency": {
+            "title": "Data residency",
+            "description": "Assess hosting arrangements aligned with residency requirements and infrastructure approved by your institution."
+          },
+          "encryption": {
+            "title": "Encryption",
+            "description": "Define appropriate protection measures for data in transit and at rest according to the deployment environment."
+          },
+          "keyControl": {
+            "title": "Encryption key control",
+            "description": "Assess arrangements that allow your institution to retain control of encryption keys where required."
+          },
+          "modelSeparation": {
+            "title": "Separation from models",
+            "description": "Using institutional knowledge does not require incorporating it into the training of a public model. Provider processing and retention terms must be verified."
+          }
+        },
+        "deployment": {
+          "title": "Your infrastructure. Your requirements.",
+          "authority": "Institution-approved infrastructure and security policy",
+          "options": {
+            "dataCentre": "Institutional data centre",
+            "sovereignCloud": "National or sovereign cloud",
+            "privateCloud": "Private cloud",
+            "hybrid": "Hybrid architecture"
+          },
+          "externalServices": "Approved external artificial intelligence services",
+          "externalCondition": "Only where applicable security policies and sovereignty requirements permit their use.",
+          "qualification": "Deployment configurations and security measures require technical and contractual validation before implementation."
+        }
+      },
+      "economicValue": {
+        "eyebrow": "Economic and institutional value",
+        "title": "Turn your knowledge into measurable value.",
+        "description": "Beyond information access, GovKnowledge aims to support service improvement, cost management and the emergence of new digital use cases.",
+        "existingServices": {
+          "title": "Improve existing services",
+          "description": "Identify potential gains across daily operations and services already offered by your organization.",
+          "opportunities": {
+            "search": "Reduced time spent searching for information",
+            "manualWork": "Fewer repetitive manual operations",
+            "handling": "Simplified document handling",
+            "processing": "Improved request processing times"
+          },
+          "outcome": "Better use of resources and potential margin improvements where paid services are already legally authorized."
+        },
+        "newServices": {
+          "title": "Enable new digital services",
+          "description": "Better-structured, access-controlled and traceable knowledge can provide a foundation for new services.",
+          "opportunities": {
+            "verification": "Digital verification",
+            "consultation": "Professional document search and consultation",
+            "requests": "Digital document requests",
+            "integration": "Approved data exchange services",
+            "publicData": "Structured public datasets"
+          },
+          "outcome": "Potential new sources of institutional value and, where legally authorized, additional revenue."
+        },
+        "model": {
+          "title": "Assess net institutional value",
+          "savings": "Realizable cost savings",
+          "existingRevenue": "Additional revenue from existing services",
+          "newRevenue": "Revenue from new authorized services",
+          "costs": "Incremental technology, operating and transformation costs",
+          "capacity": "Processing capacity gains should be evaluated separately when they do not represent realized financial savings.",
+          "publicValue": "Public service quality, accessibility, institutional continuity and user satisfaction are also sources of value.",
+          "qualification": "Evaluation is based on a baseline, a defined period and observed results, without assuming gains or double counting benefits."
+        }
+      }
+    }
+  },
+  "kontextai": {
+    "eyebrow": "Digitization and document intelligence",
+    "headline": "Transform your archives into valuable digital assets.",
+    "description": "From physical document capture to digital organization, we design solutions adapted to your institution's volumes, constraints and requirements.",
+    "status": "Offering under development. Equipment, processing capacity and deployment will be defined according to your needs.",
+    "independence": "Capture Hub can be considered independently of GovKnowledge. Together, the two solutions support the transition from paper archives to searching digital documents.",
+    "cta": "Discuss Your Digitization Project",
+    "benefits": {
+      "capture": {
+        "title": "Capture adapted to your archives",
+        "description": "Adapt digitization solutions to the nature, volume and condition of your archives."
+      },
+      "structure": {
+        "title": "Organized information",
+        "description": "Organize digital documents to make them easier to access and use."
+      },
+      "quality": {
+        "title": "Quality and traceability",
+        "description": "Preserve information quality, integrity and traceability."
+      },
+      "integration": {
+        "title": "Integration with your environment",
+        "description": "Facilitate the use of digitized information within your existing digital environment."
+      }
+    },
+    "visual": {
+      "title": "From physical archives to digital information",
+      "steps": {
+        "capture": "Document capture and digitization",
+        "structure": "Information organization",
+        "delivery": "Information verification and delivery"
+      },
+      "imageAlt": "Capture Hub for document digitization and classification."
+    },
+    "detailPage": {
+      "title": "Beyond digitization, unlock the lasting value of your document assets.",
+      "description": "Converting a physical document into a digital file does not always make its information usable. A digitization project must also consider document preservation, information organization and the future needs of its users.",
+      "objectives": {
+        "preservation": {
+          "title": "Preserve your institution's memory.",
+          "description": "Archives represent administrative, legal and operational memory. Their condition, importance and preservation requirements should guide project preparation. Creating digital copies can support preservation without replacing obligations to retain original documents."
+        },
+        "accessibility": {
+          "title": "Make documents genuinely usable.",
+          "description": "The value of digital document assets lies in being able to find relevant records, understand their context and consult them appropriately. Information organization and quality criteria should reflect the intended uses."
+        },
+        "continuity": {
+          "title": "Prepare for operational continuity.",
+          "description": "A digitization project should deliver lasting value. The resulting information should be handed over to the relevant departments in a suitable format and structure, considering institutional responsibilities, existing tools and future needs."
+        }
+      },
+      "previewTitle": "From physical archives to useful digital assets.",
+      "previewDescription": "The project scope and delivery arrangements will be defined with your institution after assessing your documents, needs and quality requirements.",
+      "closingTitle": "Build an approach suited to your archives.",
+      "closingDescription": "Whether you are considering modernizing historical archives or improving the management of everyday documents, let's discuss your priorities and the conditions needed for a successful project."
+    },
+    "project": {
+      "title": "Document projects with very different needs.",
+      "description": "Document characteristics, physical condition and intended uses determine project priorities. Explore several situations in which an appropriate digitization approach could deliver practical value.",
+      "examplesLabel": "Example documents",
+      "objectiveLabel": "Project objective",
+      "preparationTitle": "Preparing your digitization project.",
+      "preparationDescription": "An initial assessment helps establish an understanding of your document assets, define expected outcomes and identify the conditions needed to deliver the project.",
+      "note": "These scenarios are illustrative. Equipment, processing capacity, timelines and delivery arrangements will be defined after assessing your institution's needs and constraints.",
+      "scenarios": {
+        "publicAdministration": {
+          "title": "Modernizing public and historical archives",
+          "documents": "Administrative registers, historical records, official correspondence, reference documents and institutional archives.",
+          "objective": "Improve archive accessibility, preserve administrative knowledge and strengthen document organization while respecting preservation requirements."
+        },
+        "banking": {
+          "title": "Organizing banking documentation",
+          "documents": "Customer files, agreements, forms, supporting documents and records associated with internal operations.",
+          "objective": "Improve the organization and accessibility of authorized records while respecting confidentiality and financial institutions' oversight requirements."
+        },
+        "insurance": {
+          "title": "Making better use of insurance documentation",
+          "documents": "Insurance contracts, claims files, supporting evidence and correspondence associated with request management.",
+          "objective": "Make case-related documents easier to consult, strengthen traceability and support improvements to management processes."
+        },
+        "enterprises": {
+          "title": "Modernizing corporate archives",
+          "documents": "Commercial agreements, administrative files, technical documents, project archives and internal reference materials.",
+          "objective": "Support controlled information sharing, improve availability across relevant departments and contribute to business continuity."
+        },
+        "ongoing": {
+          "title": "Ongoing document digitization",
+          "documents": "Incoming correspondence, forms, new administrative records and physical documents received during everyday operations.",
+          "objective": "Progressively incorporate digitization into everyday operations to limit new paper backlogs and make information easier to use."
+        }
+      },
+      "preparation": {
+        "volume": {
+          "title": "Document volumes",
+          "description": "Estimate document and page quantities, priority volumes and expected changes in future needs."
+        },
+        "condition": {
+          "title": "Physical document condition",
+          "description": "Identify fragile, deteriorated or bound documents and those requiring particular preparation before digitization."
+        },
+        "diversity": {
+          "title": "Document diversity",
+          "description": "Identify document formats, dimensions, media types and the characteristics of printed or handwritten content."
+        },
+        "organization": {
+          "title": "Organization and classification",
+          "description": "Understand existing classification systems, file references and the rules required for digital organization."
+        },
+        "quality": {
+          "title": "Quality requirements",
+          "description": "Define readability, completeness and document fidelity criteria, together with procedures for accepting the results."
+        },
+        "governance": {
+          "title": "Confidentiality and governance",
+          "description": "Clarify responsibilities, access rights, security requirements and applicable document retention obligations."
+        },
+        "intendedUse": {
+          "title": "Intended information uses",
+          "description": "Identify future preservation, consultation, administrative processing and integration requirements."
+        },
+        "delivery": {
+          "title": "Project organization",
+          "description": "Determine priorities, available resources, institutional responsibilities and delivery constraints."
+        }
+      }
+    },
+    "commercial": {
+      "eyebrow": "Institutional value",
+      "title": "Much more than a digitization solution.",
+      "description": "Capture Hub aims to simplify document digitization, classification and retrieval while taking your equipment and requirements into account.",
+      "pillars": {
+        "lifecycle": {
+          "title": "Historical archives and incoming documents",
+          "description": "Progressively address existing document collections while incorporating digitization into everyday activities to limit the accumulation of new paper records."
+        },
+        "quality": {
+          "title": "Quality and traceability",
+          "description": "Define readability, completeness and fidelity criteria, together with mechanisms for tracking physical documents, digital copies and validated results."
+        },
+        "sovereignty": {
+          "title": "Document sovereignty",
+          "description": "Preserve institutional control over documents, access rights, processing locations and storage arrangements according to applicable confidentiality and security requirements."
+        },
+        "integration": {
+          "title": "We don't replace. We connect.",
+          "description": "Prepare information for delivery in formats and structures suited to existing systems. GovKnowledge remains an optional complementary solution."
+        },
+        "economics": {
+          "title": "Measurable economic value",
+          "description": "Assess potential improvements in document retrieval, repetitive handling and processing times, taking into account preparation, digitization, quality control and operating costs."
+        },
+        "autonomy": {
+          "title": "Autonomy and skills transfer",
+          "description": "Prioritize process documentation, team training and handover arrangements that allow institutions to sustain their activities over time."
+        }
+      },
+      "qualification": "Security measures, integration arrangements, quality commitments and expected benefits will be defined following project assessment and validation. No financial outcome or performance level is guaranteed."
+    },
+    "journey": {
+      "title": "From document assets to institutional intelligence.",
+      "captureLabel": "Document transformation",
+      "captureDescription": "Capture, structure and verify documents to create usable digital assets.",
+      "transition": "A natural progression, according to your needs",
+      "knowledgeLabel": "Institutional intelligence",
+      "knowledgeDescription": "Transform available information into accessible, contextualized and actionable knowledge to support decision-making.",
+      "foundationTitle": "Your institutional environment",
+      "foundationDescription": "Each solution is designed to integrate with your existing documents, systems, applications and processes, according to your needs and validated integration requirements."
+    }
+  },
+  "catalogue": {
+    "title": "From documents to institutional intelligence.",
+    "description": "Unlock the value of your archives and knowledge. Two complementary solutions for your digital transformation.",
+    "details": "Explore {{product}}",
+    "independentTitle": "Independent and complementary solutions.",
+    "backToCatalogue": "Back to our products",
+    "benefitsLabel": "Value for your organization"
+  },
+  "homepage": {
+    "govknowledge": {
+      "headline": "Turn your documents into institutional intelligence.",
+      "description": "GovKnowledge combines artificial intelligence and information governance. Your teams can analyze documents, verify the sources behind decisions and retrieve procedures. You manage access permissions and review recorded activities.",
+      "highlights": {
+        "first": "Document intelligence",
+        "second": "Informed decisions",
+        "third": "Information governance"
+      }
+    },
+    "kontextai": {
+      "headline": "Less paperwork. Easier access to records.",
+      "description": "We help you plan the digitization of your archives, organize your documents and make them easier for authorized staff to find and use.",
+      "highlights": {
+        "first": "Digitization",
+        "second": "Classification",
+        "third": "Quality control"
+      }
+    }
+  },
+  "initiatives": {
+    "kontextai": {
+      "eyebrow": "Our products",
+      "title": "Less paperwork. Easier access to information.",
+      "description": "Use Capture Hub to plan the digitization and organization of your archives. With GovKnowledge, find answers in documents you are authorized to access and check the sources.",
+      "membershipLabel": "A KONTEXT AI solution",
+      "independence": "Each solution can be used independently or together, depending on your needs."
+    }
+  },
+  "comparison": {
+    "labels": {
+      "startingPoint": "Your starting point",
+      "objective": "Your objective",
+      "engagement": "First step"
+    },
+    "govknowledge": {
+      "question": "Would you like to make better use of your institution's knowledge?",
+      "startingPoint": "Documents, reference materials and digital knowledge already available within your organization.",
+      "objective": "Make relevant, verifiable information easier to access in support of your teams' work.",
+      "engagement": "A platform demonstration tailored to your main use cases."
+    },
+    "kontextai": {
+      "question": "Would you like to modernize your document assets?",
+      "startingPoint": "Physical archives, document collections and information requiring better organization.",
+      "objective": "Prepare organized, accessible and usable digital documents suited to your needs.",
+      "engagement": "An initial assessment of your documents, priorities and delivery requirements."
+    }
+  },
+  "pageNavigation": {
+    "label": "On this page",
+    "overview": "Overview",
+    "benefits": "Benefits",
+    "preview": "Preview",
+    "useCases": "Use cases",
+    "governance": "Governance",
+    "evaluation": "Evaluation and adoption",
+    "vision": "Vision",
+    "applications": "Applications",
+    "preparation": "Project preparation",
+    "complementarity": "Complementarity",
+    "contact": "Contact"
+  },
+  "homepageMedia": {
+    "illustration": "Conceptual illustration",
+    "examples": {
+      "govknowledge": {
+        "label": "Proposed use case",
+        "text": "A new regulation comes into effect. Which internal procedures are affected and what changes should be considered?"
+      },
+      "kontextai": {
+        "label": "Example project",
+        "text": "Digitize and organize ten years of administrative records so that staff can find them more easily."
+      }
+    },
+    "concepts": {
+      "govknowledge": {
+        "visual": {
+          "title": "From information to decisions",
+          "steps": {
+            "documents": "Organize information",
+            "questions": "Understand and analyze",
+            "answers": "Support decisions"
+          }
+        }
+      },
+      "kontextai": {
+        "visual": {
+          "title": "From paper to digital records",
+          "steps": {
+            "capture": "Your paper archives",
+            "structure": "Digitization and classification",
+            "delivery": "Accessible documents"
+          }
+        }
+      }
+    }
+  },
+  "govknowledgeIntelligence": {
+    "eyebrow": "Institutional intelligence",
+    "title": "Put your organization's knowledge to work.",
+    "intro": "Your reports, procedures and archives form your institutional memory. GovKnowledge aims to make that knowledge easier to understand, use and share in accordance with your internal policies.",
+    "availability": "Some capabilities are under development. Availability and integration options are confirmed following a technical assessment.",
+    "items": {
+      "understand": {
+        "title": "Understand your documents",
+        "description": "Extract useful information from reports, forms, tables and archives to make it easier to use."
+      },
+      "find": {
+        "title": "Find what matters",
+        "description": "Identify relevant documents and passages, even when information is distributed across multiple sources."
+      },
+      "analyze": {
+        "title": "Analyze and compare",
+        "description": "Compare documents, identify differences and understand changes that affect your activities."
+      },
+      "efficiency": {
+        "title": "Simplify everyday work",
+        "description": "Reduce manual searches and simplify repetitive tasks associated with document processing."
+      },
+      "memory": {
+        "title": "Preserve institutional memory",
+        "description": "Retain and share your organization's knowledge, procedures and decisions, even as teams change."
+      },
+      "governance": {
+        "title": "Stay in control",
+        "description": "Manage access permissions, verify sources, review recorded activities and support internal controls."
+      }
+    }
+  }
+}

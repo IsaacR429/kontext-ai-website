@@ -1,0 +1,63 @@
+{
+  "page": {
+    "title": "La technologie au service de vos activités.",
+    "description": "KONTEXT AI est une entreprise technologique qui développe des solutions d’intelligence artificielle, de gestion des données et de numérisation pour le Burkina Faso et l’Afrique de l’Ouest."
+  },
+  "identity": {
+    "title": "Qui sommes-nous ?",
+    "description": "Notre équipe réunit des compétences en intelligence artificielle, en développement logiciel, en gestion des données et en systèmes financiers. Nous travaillons avec vos équipes pour résoudre des problèmes concrets."
+  },
+  "vision": {
+    "title": "Notre vision pour l’Afrique de l’Ouest.",
+    "description": "Nous voulons permettre aux organisations de moderniser leurs services tout en gardant le contrôle de leurs données, de leurs outils et de leurs décisions."
+  },
+  "values": {
+    "title": "Les valeurs qui guident nos engagements.",
+    "description": "Des principes communs qui orientent nos relations professionnelles et notre manière de travailler.",
+    "items": {
+      "integrity": {
+        "title": "Intégrité",
+        "description": "Agir avec honnêteté, responsabilité et exigence professionnelle."
+      },
+      "reliability": {
+        "title": "Fiabilité",
+        "description": "Construire la confiance par la rigueur, la responsabilité et la qualité de réalisation."
+      },
+      "equality": {
+        "title": "Égalité",
+        "description": "Valoriser les personnes, la diversité des perspectives et l'égalité des opportunités."
+      },
+      "adaptability": {
+        "title": "Adaptabilité",
+        "description": "Répondre à l'évolution des besoins par des approches pragmatiques et flexibles."
+      }
+    }
+  },
+  "presence": {
+    "title": "Le Burkina Faso, notre point de départ.",
+    "description": "Nous développons des solutions pour les administrations et les entreprises du Burkina Faso et d’Afrique de l’Ouest. Nous tenons compte des infrastructures disponibles, des contraintes budgétaires et des exigences réglementaires propres à chaque secteur.",
+    "regionTitle": "Des solutions utiles sur le terrain.",
+    "regionDescription": "Au Burkina Faso, réduire l’utilisation du papier, protéger les données et simplifier les paiements sont des enjeux concrets. Nous travaillons avec vos équipes pour identifier les priorités et construire une solution adaptée."
+  },
+  "initiative": {
+    "title": "Nos solutions pour vos documents.",
+    "description": "Capture Hub prépare la numérisation de vos archives. GovKnowledge facilite la recherche et la consultation de vos informations.",
+    "link": "Découvrir nos produits"
+  },
+  "closing": {
+    "title": "Parlons de votre projet.",
+    "description": "Présentez-nous vos besoins et les difficultés que vous souhaitez résoudre."
+  },
+  "team": {
+    "eyebrow": "Notre équipe",
+    "title": "Les compétences derrière nos solutions.",
+    "description": "Une équipe qui réunit des compétences en intelligence artificielle, en développement logiciel, en architecture des systèmes et en services financiers.",
+    "namePlaceholder": "Nom et prénom",
+    "rolePlaceholder": "Fonction / Responsabilité",
+    "experienceLabel": "Expérience professionnelle",
+    "experiencePlaceholder": "Présentation du parcours professionnel.",
+    "expertiseLabel": "Domaines d'expertise",
+    "expertisePlaceholder": "Compétences et spécialisations.",
+    "photoPlaceholder": "Photo à venir"
+  }
+}

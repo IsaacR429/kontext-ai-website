@@ -1,0 +1,169 @@
+{
+  "overview": {
+    "eyebrow": "Nos services",
+    "title": "Ce que nous pouvons faire pour vous.",
+    "description": "Gagner du temps, réduire les erreurs, simplifier vos opérations et protéger vos données. Nos services répondent aux besoins concrets de vos équipes.",
+    "closing": "Construisons votre solution ensemble."
+  },
+  "capabilities": {
+    "modernization": {
+      "title": "Moderniser vos outils",
+      "description": "Nous relions vos applications pour faciliter le partage des informations entre vos équipes."
+    },
+    "data": {
+      "title": "Mieux utiliser vos données",
+      "description": "Nous regroupons vos informations pour vous aider à suivre vos résultats et à repérer les écarts."
+    },
+    "digitization": {
+      "title": "Numériser vos documents",
+      "description": "Nous vous aidons à transformer vos documents papier en fichiers numériques organisés et accessibles aux personnes autorisées."
+    },
+    "automation": {
+      "title": "Automatiser les tâches répétitives",
+      "description": "Nous développons des outils qui lisent les documents, repèrent les informations manquantes et signalent les dossiers à vérifier."
+    },
+    "digitalFinance": {
+      "title": "Simplifier les paiements",
+      "description": "Nous vous aidons à suivre les transactions, à rapprocher les paiements des factures et à connecter vos outils à ceux de vos partenaires financiers."
+    },
+    "resilience": {
+      "title": "Assurer la continuité de vos activités",
+      "description": "Nous identifions vos services essentiels et préparons avec vous les procédures de sauvegarde et de reprise."
+    },
+    "cybersecurity": {
+      "title": "Protéger vos systèmes et vos données",
+      "description": "Nous vous aidons à identifier les risques, à contrôler les accès et à protéger vos informations sensibles."
+    }
+  },
+  "page": {
+    "title": "Des solutions pour améliorer vos opérations.",
+    "description": "Réduire vos coûts, accélérer le traitement des dossiers, mieux utiliser vos données ou protéger vos activités. Nous construisons avec vous des solutions adaptées à vos outils et à vos priorités.",
+    "indexLabel": "Découvrir nos services",
+    "challengeLabel": "Vos difficultés",
+    "responseLabel": "Notre solution",
+    "outcomesLabel": "Les résultats recherchés",
+    "closingTitle": "Quel problème souhaitez-vous résoudre ?",
+    "closingDescription": "Présentez-nous une difficulté, une activité ou un processus que vous souhaitez améliorer. Nous identifierons ensemble une première étape et les résultats à mesurer.",
+    "exampleLabel": "Un exemple concret",
+    "startLabel": "Par où commencer"
+  },
+  "details": {
+    "modernization": {
+      "headline": "Modernisez vos outils sans repartir de zéro.",
+      "challenge": "Vos équipes saisissent les mêmes informations dans plusieurs logiciels. Les échanges entre services reposent encore sur des fichiers et des opérations manuelles.",
+      "response": "Nous étudions vos applications et développons les connexions nécessaires pour faciliter les échanges de données, automatiser les transferts et moderniser progressivement vos outils.",
+      "outcomes": {
+        "first": "Réduire les doubles saisies et les erreurs.",
+        "second": "Faciliter les échanges entre les services.",
+        "third": "Préserver la valeur des investissements existants."
+      },
+      "example": "Une entreprise peut relier son logiciel de gestion commerciale à sa comptabilité pour transmettre les factures validées et limiter les doubles saisies.",
+      "start": "Identifier deux applications qui échangent régulièrement des informations et mesurer le temps consacré aux saisies manuelles."
+    },
+    "data": {
+      "headline": "Pilotez vos activités avec des données fiables.",
+      "challenge": "Vos informations sont réparties entre plusieurs applications, directions ou filiales. La préparation des rapports prend du temps et les chiffres sont parfois difficiles à rapprocher.",
+      "response": "Nous consolidons vos données, identifions les incohérences et développons des tableaux de bord adaptés à vos indicateurs de performance, de coûts et de rentabilité.",
+      "outcomes": {
+        "first": "Accélérer la production des rapports.",
+        "second": "Repérer les écarts et les dépenses inhabituelles.",
+        "third": "Mieux orienter les décisions d’investissement."
+      },
+      "example": "Une holding peut comparer les performances de ses filiales, suivre leurs charges et identifier les dépenses susceptibles d’être mutualisées.",
+      "start": "Choisir un rapport de gestion important, identifier ses sources et mesurer le temps nécessaire à sa production."
+    },
+    "digitization": {
+      "headline": "Donnez une nouvelle utilité à vos documents.",
+      "challenge": "Les dossiers papier, les fichiers dispersés et les archives difficiles à consulter ralentissent le traitement des demandes et compliquent la transmission des connaissances.",
+      "response": "Nous vous accompagnons dans la préparation, la numérisation et le classement de vos documents. Nous étudions également les possibilités d’extraction et d’analyse des informations, dans le respect des droits d’accès.",
+      "outcomes": {
+        "first": "Retrouver les dossiers plus rapidement.",
+        "second": "Réduire les manipulations de documents physiques.",
+        "third": "Faciliter la conservation et la transmission des connaissances."
+      },
+      "example": "Une administration peut organiser ses archives foncières pour retrouver un dossier à partir de sa référence, de sa date ou des informations qu’il contient.",
+      "start": "Sélectionner un fonds documentaire représentatif et évaluer son volume, son état, sa confidentialité et le temps de recherche actuel."
+    },
+    "automation": {
+      "headline": "Automatisez les vérifications. Gardez la maîtrise des décisions.",
+      "challenge": "Vos équipes consacrent du temps à lire des documents, comparer des informations, vérifier des justificatifs et identifier des anomalies.",
+      "response": "Nous développons des solutions d’intelligence artificielle capables d’extraire des informations, de rapprocher des documents et de signaler les incohérences. Vos équipes conservent la responsabilité des décisions.",
+      "outcomes": {
+        "first": "Réduire le temps de traitement des dossiers.",
+        "second": "Détecter plus tôt les anomalies.",
+        "third": "Concentrer les efforts sur les situations complexes."
+      },
+      "example": "Une banque peut préparer l’analyse d’un dossier de crédit en vérifiant la présence des justificatifs et la cohérence des informations déclarées.",
+      "start": "Sélectionner un processus répétitif et des dossiers anonymisés. Comparer le temps de traitement et la qualité des vérifications avant et après automatisation."
+    },
+    "digitalFinance": {
+      "headline": "Suivez chaque paiement jusqu’à son rapprochement.",
+      "challenge": "Les paiements arrivent par différents canaux. Vos équipes doivent rapprocher les transactions, les factures et les écritures comptables pour identifier les écarts.",
+      "response": "Nous développons des outils de suivi et de rapprochement des paiements. Nous étudions les possibilités de connexion à vos applications et aux services de vos partenaires financiers autorisés.",
+      "outcomes": {
+        "first": "Réduire les rapprochements manuels.",
+        "second": "Identifier les paiements en attente ou non affectés.",
+        "third": "Améliorer le suivi des encaissements."
+      },
+      "example": "Une entreprise peut rapprocher les règlements reçus par virement ou mobile money avec ses factures et isoler les transactions à vérifier.",
+      "start": "Étudier un canal de paiement, analyser les écarts sur une période donnée et mesurer le temps consacré au rapprochement."
+    },
+    "resilience": {
+      "headline": "Préparez vos équipes à poursuivre leurs activités.",
+      "challenge": "Une panne, une interruption de connexion ou une indisponibilité de vos applications peut bloquer des opérations essentielles et entraîner des pertes financières.",
+      "response": "Nous identifions vos services critiques, évaluons leurs dépendances et préparons avec vos équipes des procédures de sauvegarde, de sécurité, de continuité et de reprise.",
+      "outcomes": {
+        "first": "Limiter les conséquences des interruptions.",
+        "second": "Clarifier les responsabilités en cas d’incident.",
+        "third": "Améliorer les capacités de reprise des activités."
+      },
+      "example": "Une institution financière peut préparer une procédure permettant à ses agences de maintenir certaines opérations autorisées pendant une interruption de service.",
+      "start": "Choisir une activité essentielle et simuler une interruption dans un environnement maîtrisé pour évaluer les délais de reprise."
+    },
+    "cybersecurity": {
+      "headline": "Identifiez vos risques avant qu’ils ne deviennent des incidents.",
+      "challenge": "Des droits d’accès excessifs, des configurations inadaptées ou une visibilité insuffisante sur vos systèmes peuvent exposer vos informations et vos activités.",
+      "response": "Nous évaluons les risques technologiques, les droits d’accès et les dispositifs de protection. Nous pouvons examiner les configurations de sécurité à partir de référentiels tels que les CIS Benchmarks.",
+      "outcomes": {
+        "first": "Mieux connaître les risques prioritaires.",
+        "second": "Renforcer la protection des informations sensibles.",
+        "third": "Planifier les améliorations de sécurité selon leur importance."
+      },
+      "example": "Une organisation peut examiner les accès à ses applications financières et identifier les comptes disposant de droits qui ne correspondent plus aux responsabilités de leurs utilisateurs.",
+      "start": "Définir un périmètre autorisé, identifier les systèmes sensibles et établir une première liste des mesures de protection prioritaires."
+    }
+  },
+  "strategy": {
+    "eyebrow": "Notre vision de la transformation",
+    "title": "Répondre aux véritables enjeux de votre transformation numérique.",
+    "description": "Notre démarche repose sur quatre priorités complémentaires, nourries par notre compréhension des réalités institutionnelles et économiques africaines. Nous privilégions des transformations utiles, fiables et adaptées aux besoins de chaque organisation.",
+    "expertiseLabel": "Expertises associées",
+    "pillars": {
+      "modernization": {
+        "title": "Modernisation technologique et fiabilité opérationnelle",
+        "description": "Moderniser les systèmes existants, améliorer la circulation des informations et construire des environnements numériques fiables, capables de soutenir les activités quotidiennes et les ambitions futures de votre organisation."
+      },
+      "governedIntelligence": {
+        "title": "Intelligence artificielle maîtrisée et aide à la décision",
+        "description": "Valoriser les données et les connaissances pour améliorer la prise de décision et simplifier les opérations, tout en préservant la confidentialité, la transparence et la responsabilité humaine."
+      },
+      "operationalResilience": {
+        "title": "Résilience et continuité des activités",
+        "description": "Renforcer la fiabilité des services essentiels, mieux anticiper les risques et préparer les organisations à faire face aux incidents et aux interruptions, afin de préserver la confiance de leurs usagers et partenaires."
+      },
+      "localAutonomy": {
+        "title": "Ancrage local et transfert de compétences",
+        "description": "Construire des solutions avec les équipes locales, favoriser la transmission des connaissances et développer leur capacité à exploiter, maintenir et faire évoluer leurs systèmes de manière autonome."
+      }
+    }
+  },
+  "homepage": {
+    "modernization": "Connecter vos logiciels et éviter les doubles saisies.",
+    "data": "Suivre vos activités avec des chiffres fiables.",
+    "digitization": "Classer vos archives et retrouver rapidement un dossier.",
+    "automation": "Utiliser l’IA pour faciliter les vérifications.",
+    "digitalFinance": "Relier vos paiements à vos outils de gestion.",
+    "resilience": "Préparer vos équipes aux pannes et aux interruptions.",
+    "cybersecurity": "Contrôler les accès et réduire les risques."
+  }
+}

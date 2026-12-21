@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "KONTEXT AI",
+    "region": "Africa"
+  },
+  "navigation": {
+    "home": "Home",
+    "expertise": "Our services",
+    "sectors": "Industries",
+    "products": "Our Products",
+    "approach": "Our Approach",
+    "about": "About Us",
+    "contact": "Talk to Us"
+  },
+  "actions": {
+    "exploreExpertise": "Explore our services",
+    "requestDemo": "Request a Demo",
+    "learnMore": "Learn More",
+    "contact": "Talk to Us",
+    "listeningSession": "Schedule a conversation",
+    "backHome": "Back to Home",
+    "download": "Download",
+    "send": "Send"
+  },
+  "language": {
+    "label": "Choose your language"
+  },
+  "accessibility": {
+    "primaryNavigation": "Primary navigation",
+    "mobileNavigation": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skipToContent": "Skip to main content",
+    "pauseVideo": "Pause video",
+    "playVideo": "Play video"
+  },
+  "metadata": {
+    "title": "KONTEXT AI",
+    "description": "KONTEXT AI helps public agencies and businesses in Burkina Faso and West Africa manage data, digitize records and integrate AI into existing systems."
+  },
+  "development": {
+    "title": "Our transformation starts here.",
+    "description": "Digital solutions for Burkina Faso and West Africa.",
+    "status": "Development environment",
+    "pagePending": "This page is currently under development."
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "notFoundDescription": "The page you are looking for is not available."
+  },
+  "footer": {
+    "description": "KONTEXT AI develops digital solutions for public institutions and businesses in Burkina Faso and West Africa.",
+    "navigationTitle": "Explore",
+    "navigationLabel": "Footer navigation",
+    "contactTitle": "Let's discuss your project.",
+    "contactDescription": "Tell us what you would like to improve.",
+    "regionalFocus": "West Africa"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "overview": {
+    "eyebrow": "Our services",
+    "title": "What we can do for you.",
+    "description": "Save time, reduce errors, simplify operations and protect your data. Our services address the everyday needs of your teams.",
+    "closing": "Let's build your solution together."
+  },
+  "capabilities": {
+    "modernization": {
+      "title": "Modernize your tools",
+      "description": "We connect your applications to make information easier to share across teams."
+    },
+    "data": {
+      "title": "Make better use of your data",
+      "description": "We bring your information together to help you monitor results and identify discrepancies."
+    },
+    "digitization": {
+      "title": "Digitize your documents",
+      "description": "We help turn paper records into organized digital files accessible to authorized staff."
+    },
+    "automation": {
+      "title": "Automate repetitive tasks",
+      "description": "We develop tools that read documents, identify missing information and flag records for review."
+    },
+    "digitalFinance": {
+      "title": "Simplify payments",
+      "description": "We help track transactions, match payments to invoices and connect your tools with those of your financial partners."
+    },
+    "resilience": {
+      "title": "Keep your operations running",
+      "description": "We identify essential services and help you prepare backup and recovery procedures."
+    },
+    "cybersecurity": {
+      "title": "Protect your systems and data",
+      "description": "We help identify risks, manage access and protect sensitive information."
+    }
+  },
+  "page": {
+    "title": "Solutions to improve your operations.",
+    "description": "Reduce costs, process cases faster, make better use of data or protect essential operations. We work with you to develop solutions suited to your existing tools and priorities.",
+    "indexLabel": "Explore our services",
+    "challengeLabel": "Your challenges",
+    "responseLabel": "Our solution",
+    "outcomesLabel": "Expected outcomes",
+    "closingTitle": "What problem would you like to solve?",
+    "closingDescription": "Tell us about a challenge, activity or process you want to improve. Together, we will identify a first step and the results to measure.",
+    "exampleLabel": "A practical example",
+    "startLabel": "Where to start"
+  },
+  "details": {
+    "modernization": {
+      "headline": "Modernize your systems without starting from scratch.",
+      "challenge": "Your teams enter the same information into multiple applications. Departments still rely on spreadsheets and manual processes to exchange information.",
+      "response": "We assess your applications and develop connections that simplify data sharing, automate transfers and allow your existing tools to evolve progressively.",
+      "outcomes": {
+        "first": "Reduce duplicate entries and errors.",
+        "second": "Improve coordination across departments.",
+        "third": "Preserve the value of existing investments."
+      },
+      "example": "A business could connect its sales management software to its accounting system to transfer approved invoices and reduce duplicate entries.",
+      "start": "Identify two applications that regularly exchange information and measure the time spent entering data manually."
+    },
+    "data": {
+      "headline": "Manage your operations with reliable data.",
+      "challenge": "Information is spread across applications, departments or subsidiaries. Preparing reports takes time, and figures can be difficult to reconcile.",
+      "response": "We consolidate data, identify inconsistencies and develop dashboards around your performance, cost and profitability indicators.",
+      "outcomes": {
+        "first": "Produce reports faster.",
+        "second": "Identify discrepancies and unusual expenses.",
+        "third": "Make better-informed investment decisions."
+      },
+      "example": "A holding company could compare subsidiary performance, monitor expenses and identify opportunities to share resources.",
+      "start": "Select an important management report, identify its data sources and measure how long it takes to prepare."
+    },
+    "digitization": {
+      "headline": "Put your documents to better use.",
+      "challenge": "Paper records, scattered files and inaccessible archives slow down requests and make institutional knowledge harder to preserve and share.",
+      "response": "We help prepare, digitize and organize your documents. We also assess opportunities to extract and analyze information while respecting access permissions.",
+      "outcomes": {
+        "first": "Find records faster.",
+        "second": "Reduce physical document handling.",
+        "third": "Preserve and share institutional knowledge more easily."
+      },
+      "example": "A public administration could organize land records so authorized staff can locate a file using its reference, date or contents.",
+      "start": "Select a representative collection and assess its volume, condition, confidentiality and current retrieval time."
+    },
+    "automation": {
+      "headline": "Automate checks. Keep control of decisions.",
+      "challenge": "Your teams spend time reading documents, comparing information, checking supporting evidence and identifying inconsistencies.",
+      "response": "We develop artificial intelligence solutions to extract information, compare documents and flag inconsistencies. Your teams remain responsible for decisions.",
+      "outcomes": {
+        "first": "Reduce case processing time.",
+        "second": "Identify inconsistencies earlier.",
+        "third": "Allow staff to focus on complex cases."
+      },
+      "example": "A bank could prepare a credit application review by checking whether supporting documents are present and declared information is consistent.",
+      "start": "Select a repetitive process and anonymized records. Compare processing time and review quality before and after automation."
+    },
+    "digitalFinance": {
+      "headline": "Track payments through reconciliation.",
+      "challenge": "Payments arrive through different channels. Your teams must match transactions, invoices and accounting entries to identify discrepancies.",
+      "response": "We develop payment tracking and reconciliation tools. We assess opportunities to connect your applications with services provided by authorized financial partners.",
+      "outcomes": {
+        "first": "Reduce manual reconciliation.",
+        "second": "Identify pending and unallocated payments.",
+        "third": "Improve cash collection visibility."
+      },
+      "example": "A business could match bank transfers and mobile money payments against invoices and isolate transactions requiring review.",
+      "start": "Select a payment channel, review discrepancies over a defined period and measure the time spent on reconciliation."
+    },
+    "resilience": {
+      "headline": "Prepare your teams to keep essential services running.",
+      "challenge": "System failures, connectivity issues or unavailable applications can interrupt essential operations and create financial losses.",
+      "response": "We identify critical services, assess dependencies and work with your teams to prepare backup, security, business continuity and recovery procedures.",
+      "outcomes": {
+        "first": "Limit the impact of interruptions.",
+        "second": "Clarify responsibilities during incidents.",
+        "third": "Improve operational recovery capabilities."
+      },
+      "example": "A financial institution could prepare procedures allowing branches to maintain selected authorized operations during a service interruption.",
+      "start": "Select an essential activity and simulate an interruption in a controlled environment to assess recovery time."
+    },
+    "cybersecurity": {
+      "headline": "Identify risks before they become incidents.",
+      "challenge": "Excessive permissions, unsuitable configurations and limited visibility across systems can expose your information and operations.",
+      "response": "We assess technology risks, access permissions and protective controls. We can review security configurations against established guidance such as CIS Benchmarks.",
+      "outcomes": {
+        "first": "Understand priority risks.",
+        "second": "Strengthen protection of sensitive information.",
+        "third": "Prioritize security improvements according to risk."
+      },
+      "example": "An organization could review access to financial applications and identify accounts whose permissions no longer match their users’ responsibilities.",
+      "start": "Define an authorized scope, identify sensitive systems and establish an initial list of priority security improvements."
+    }
+  },
+  "strategy": {
+    "eyebrow": "Our transformation vision",
+    "title": "Address the challenges that truly matter to your digital transformation.",
+    "description": "Our approach is built around four complementary priorities, informed by our understanding of African institutional and economic realities. We focus on useful, reliable transformations adapted to each organization's needs.",
+    "expertiseLabel": "Related expertise",
+    "pillars": {
+      "modernization": {
+        "title": "Production-ready technology modernization",
+        "description": "Modernize existing systems, improve information flows and build reliable digital environments that support your organization's everyday operations and future ambitions."
+      },
+      "governedIntelligence": {
+        "title": "Governed AI and decision intelligence",
+        "description": "Make better use of data and knowledge to improve decision-making and simplify operations, while preserving confidentiality, transparency and human accountability."
+      },
+      "operationalResilience": {
+        "title": "Operational resilience and continuity",
+        "description": "Strengthen the reliability of essential services, anticipate risks and improve preparedness for incidents and disruptions, helping preserve the trust of users and partners."
+      },
+      "localAutonomy": {
+        "title": "Local engagement and skills transfer",
+        "description": "Build solutions together with local teams, encourage knowledge sharing and strengthen their ability to operate, maintain and independently evolve their systems."
+      }
+    }
+  },
+  "homepage": {
+    "modernization": "Connect your software and avoid duplicate data entry.",
+    "data": "Track your activities with reliable figures.",
+    "digitization": "Organize your archives and find records quickly.",
+    "automation": "Use AI to simplify routine checks.",
+    "digitalFinance": "Connect payments to your management tools.",
+    "resilience": "Prepare your teams for outages and disruptions.",
+    "cybersecurity": "Manage access and reduce security risks."
+  }
+}

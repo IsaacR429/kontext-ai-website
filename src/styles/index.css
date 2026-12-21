@@ -1,0 +1,419 @@
+@import "tailwindcss";
+
+@import "@fontsource/manrope/400.css";
+@import "@fontsource/manrope/500.css";
+@import "@fontsource/manrope/600.css";
+@import "@fontsource/manrope/700.css";
+
+/* ========================================
+   KONTEXT AI - Design Tokens
+======================================== */
+
+:root {
+  --kai-ink: #102921;
+  --kai-forest: #173b32;
+  --kai-action: #20563f;
+  --kai-green: #286448;
+  --kai-mint: #a9dec2;
+  --kai-light: #ffda91;
+  --kai-text: #242c28;
+  --kai-muted: #51615a;
+  --kai-white: #ffffff;
+  --kai-surface: #faf9f6;
+  --kai-border: #d9e2dc;
+  --kai-gold: #bc7920;
+  --kai-sand: #e3d6bc;
+  --kai-ivory: #f5f2eb;
+  --kai-brown: #61382f;
+  --kai-amber: #f59e0b;
+  --kai-red: #b53939;
+
+  /* Compatibility with existing components */
+  /* Corporate identity */
+  --bmc-dark: var(--kai-ink);
+  --bmc-navy: var(--kai-forest);
+  --bmc-action: var(--kai-action);
+
+  --bmc-blue: var(--kai-green);
+  --bmc-blue-light: var(--kai-mint);
+  --bmc-blue-soft: var(--kai-light);
+
+  --bmc-text: var(--kai-text);
+  --bmc-muted: var(--kai-muted);
+  --bmc-white: var(--kai-white);
+  --bmc-surface: var(--kai-surface);
+  --bmc-border: var(--kai-border);
+
+  /* Regional accents */
+  --bmc-africa-gold: var(--kai-gold);
+  --bmc-africa-sand: var(--kai-sand);
+  --bmc-africa-ivory: var(--kai-ivory);
+
+  /* Typography */
+  --bmc-font: "Manrope", sans-serif;
+
+  /* Layout */
+  --bmc-container: 1440px;
+  --bmc-header-height: 72px;
+
+  /* Component geometry */
+  --bmc-radius-sm: 8px;
+  --bmc-radius-md: 12px;
+  --bmc-radius-lg: 16px;
+  --bmc-radius-xl: 24px;
+  --bmc-radius-2xl: 28px;
+
+  /* Motion */
+  --bmc-transition-fast: 180ms;
+  --bmc-transition-base: 300ms;
+  --bmc-transition-slow: 500ms;
+
+  font-family: var(--bmc-font);
+  color: var(--bmc-text);
+  background: var(--bmc-white);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --bmc-header-height: 74px;
+  }
+}
+
+/* ========================================
+   Global Foundations
+======================================== */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--bmc-header-height) + 16px);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  background: var(--bmc-white);
+  color: var(--bmc-text);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--bmc-blue);
+  color: var(--bmc-white);
+}
+
+:focus-visible {
+  outline: 2px solid var(--bmc-blue);
+  outline-offset: 4px;
+}
+
+/* ========================================
+   Shared Editorial Typography
+======================================== */
+
+.section-eyebrow {
+  display: block;
+
+  margin-bottom: 1.25rem;
+
+  color: var(--bmc-blue);
+
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.section-eyebrow--light {
+  color: var(--bmc-blue-soft);
+}
+
+.section-eyebrow--regional {
+  color: var(--bmc-africa-gold);
+}
+
+/* ========================================
+   Accessibility - Reduced Motion
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ========================================
+   Regional Identity - Decorative Primitives
+======================================== */
+
+/* Abstract geometric texture, deliberately restrained. */
+.regional-pattern {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23bc7920' stroke-width='1'%3E%3Cpath d='M0 48 48 0 96 48 48 96Z M24 48 48 24 72 48 48 72Z'/%3E%3Cpath d='M0 12H12V0 M84 0V12H96 M0 84H12V96 M84 96V84H96'/%3E%3C/g%3E%3C/svg%3E");
+
+  background-repeat: repeat;
+  background-size: 112px 112px;
+  background-position: right center;
+
+  opacity: 0.18;
+  mask-image: linear-gradient(
+    90deg,
+    transparent 25%,
+    rgba(0, 0, 0, 0.15) 55%,
+    #000 100%
+  );
+}
+
+/* Small editorial signature: line and geometric diamond. */
+.section-eyebrow::before,
+.regional-brand-signature::before {
+  content: "";
+  display: inline-block;
+
+  width: 28px;
+  height: 8px;
+  margin-right: 10px;
+
+  vertical-align: middle;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 8'%3E%3Cpath d='M0 4H20L24 0.5 27.5 4 24 7.5 20 4' fill='none' stroke='%23bc7920' stroke-width='1.2'/%3E%3C/svg%3E");
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+@media (max-width: 767px) {
+  .regional-pattern {
+    opacity: 0.10;
+    background-size: 88px 88px;
+  }
+}
+
+
+.regional-brand-signature::before {
+  width: 24px;
+  height: 3px;
+  margin-right: 7px;
+  vertical-align: middle;
+  border-radius: 1px;
+  background-size: 100% 100%;
+  background-image: linear-gradient(
+    to right,
+    var(--kai-green) 0% 60%,
+    var(--kai-amber) 60% 88%,
+    var(--kai-red) 88% 100%
+  );
+}
+
+.section-eyebrow--regional { color: var(--kai-brown); }
+.section-eyebrow--light.section-eyebrow--regional { color: var(--kai-light); }
+
+
+/* K04.6-B Homepage presentation */
+
+.kai-home-heading > h2,
+.kai-home-products > section h2 {
+  font-size: clamp(1.875rem, 3.35vw, 3rem);
+  line-height: 1.14;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.kai-home-heading > p,
+.kai-home-products > section h2 + p {
+  margin-top: 0.75rem;
+  line-height: 1.7;
+}
+
+.kai-home-heading > .section-eyebrow,
+.kai-home-products > section .section-eyebrow {
+  margin-bottom: 0.875rem;
+}
+
+.kai-home-products > section {
+  padding-top: 2rem;
+  padding-bottom: 0.5rem;
+}
+
+.kai-home-products > section h2 {
+  margin-top: 0;
+}
+
+.kai-product-content > .section-eyebrow {
+  margin-bottom: 0.5rem;
+}
+
+.kai-product-example {
+  line-height: 1.5;
+}
+
+@media (min-width: 64rem) {
+  .kai-home-products > section {
+    padding-top: 2.5rem;
+    padding-bottom: 0.75rem;
+  }
+
+  .kai-home-heading {
+    max-width: 58rem;
+  }
+
+  .kai-home-heading > p {
+    max-width: 48rem;
+  }
+
+  .kai-product-content > h2 {
+    margin-top: 0.25rem;
+  }
+}
+
+/* Align corresponding content across both product cards. */
+
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 64rem) {
+    .kai-product-grid {
+      grid-template-rows: repeat(8, auto);
+      row-gap: 0;
+    }
+
+    .kai-product-grid > section {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: subgrid;
+      grid-row: 1 / 9;
+      min-width: 0;
+    }
+
+    .kai-product-grid > section:first-child {
+      grid-column: 1;
+    }
+
+    .kai-product-grid > section:nth-child(2) {
+      grid-column: 2;
+    }
+
+    .kai-product-grid .kai-product-content {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: subgrid;
+      grid-row: 1 / 9;
+      height: auto;
+      min-width: 0;
+    }
+
+    .kai-product-content > .section-eyebrow {
+      grid-row: 1;
+    }
+
+    .kai-product-content > h2 {
+      grid-row: 2;
+    }
+
+    .kai-product-content > h2 + p {
+      grid-row: 3;
+    }
+
+    .kai-product-content > h2 + p + p {
+      grid-row: 4;
+    }
+
+    .kai-product-content > ul {
+      grid-row: 5;
+      align-self: start;
+    }
+
+    .kai-product-content > .kai-product-example {
+      grid-row: 6;
+      align-self: stretch;
+    }
+
+    .kai-product-content > .kai-product-example + p {
+      grid-row: 7;
+    }
+
+    .kai-product-content > .kai-product-actions {
+      grid-row: 8;
+      margin-top: 0;
+      align-self: end;
+    }
+  }
+}
+
+/* K05.3 - Commercial page navigation */
+
+@media (min-width: 64rem) and (min-height: 38rem) {
+  .kai-sector-index {
+    position: sticky;
+    top: 6rem;
+    align-self: start;
+    max-height: calc(100dvh - 7rem);
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+}
+
+@media (min-width: 64rem) and (min-height: 46rem) {
+  .kai-service-index {
+    position: sticky;
+    top: 6rem;
+    align-self: start;
+    max-height: calc(100dvh - 7rem);
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+}
+
+@media (min-width: 64rem) {
+  .kai-commercial-index a {
+    transition:
+      background-color 160ms ease,
+      border-color 160ms ease,
+      color 160ms ease;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kai-commercial-index a {
+    transition: none;
+  }
+}

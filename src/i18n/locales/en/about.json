@@ -1,0 +1,63 @@
+{
+  "page": {
+    "title": "Technology that supports your work.",
+    "description": "KONTEXT AI is a technology company developing artificial intelligence, data management and digitization solutions for Burkina Faso and West Africa."
+  },
+  "identity": {
+    "title": "Who are we?",
+    "description": "Our team brings together skills in artificial intelligence, software development, data management and financial systems. We work with your teams to solve practical problems."
+  },
+  "vision": {
+    "title": "Our vision for West Africa.",
+    "description": "We want organizations to modernize their services while retaining control over their data, tools and decisions."
+  },
+  "values": {
+    "title": "The values guiding our engagements.",
+    "description": "Shared principles that shape our professional relationships and the way we work.",
+    "items": {
+      "integrity": {
+        "title": "Integrity",
+        "description": "Act with honesty, responsibility and strong professional standards."
+      },
+      "reliability": {
+        "title": "Reliability",
+        "description": "Build trust through rigorous execution, accountability and quality."
+      },
+      "equality": {
+        "title": "Equality",
+        "description": "Value people, diverse perspectives and equal opportunities."
+      },
+      "adaptability": {
+        "title": "Adaptability",
+        "description": "Respond to evolving needs with practical and flexible approaches."
+      }
+    }
+  },
+  "presence": {
+    "title": "Burkina Faso, our starting point.",
+    "description": "We develop solutions for public institutions and businesses in Burkina Faso and West Africa. We consider available infrastructure, budget constraints and the regulatory requirements of each sector.",
+    "regionTitle": "Practical solutions for everyday challenges.",
+    "regionDescription": "In Burkina Faso, reducing paperwork, protecting data and simplifying payments are practical challenges. We work with your teams to identify priorities and develop a suitable solution."
+  },
+  "initiative": {
+    "title": "Our document solutions.",
+    "description": "Capture Hub supports archive digitization planning. GovKnowledge makes information easier to find and consult.",
+    "link": "Explore our products"
+  },
+  "closing": {
+    "title": "Let's discuss your project.",
+    "description": "Tell us what you need and which problems you want to solve."
+  },
+  "team": {
+    "eyebrow": "Our team",
+    "title": "The skills behind our solutions.",
+    "description": "A team combining skills in artificial intelligence, software development, systems architecture and financial services.",
+    "namePlaceholder": "Full name",
+    "rolePlaceholder": "Role / Responsibility",
+    "experienceLabel": "Professional experience",
+    "experiencePlaceholder": "Professional background overview.",
+    "expertiseLabel": "Areas of expertise",
+    "expertisePlaceholder": "Skills and specializations.",
+    "photoPlaceholder": "Photo pending"
+  }
+}

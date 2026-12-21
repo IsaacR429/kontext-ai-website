@@ -1,0 +1,72 @@
+{
+  "commitment": {
+    "eyebrow": "Our commitments",
+    "title": "Your tools. Your data. Your independence.",
+    "description": "A digital project should meet your needs, respect your budget and strengthen your team's capabilities.",
+    "cta": "Explore our approach",
+    "imageAlt": "Professional collaboration and knowledge sharing in an institutional environment.",
+    "statement": "Solutions your teams can understand, use and improve."
+  },
+  "principles": {
+    "internationalExpertise": {
+      "title": "Build on existing tools",
+      "description": "We improve the tools you already use and connect them where possible."
+    },
+    "localAdaptability": {
+      "title": "Anticipate change",
+      "description": "We identify regulatory changes that affect your activities and help you prepare for them."
+    },
+    "skillsTransfer": {
+      "title": "Train your teams",
+      "description": "We train your teams to use and manage their tools in their daily work."
+    },
+    "technologicalAutonomy": {
+      "title": "Stay in control of your data",
+      "description": "We help you maintain control over your data, its hosting and who can access it."
+    }
+  },
+  "page": {
+    "title": "Building transformation with your institution.",
+    "description": "A progressive approach combining technical expertise, understanding of your environment and ownership of change by your teams.",
+    "methodologyTitle": "From your priorities to practical outcomes.",
+    "methodologyDescription": "Our approach adapts to your maturity, resources and objectives. Each stage informs the decisions and actions that follow.",
+    "outcomeLabel": "Expected outcome",
+    "principlesTitle": "The principles guiding our work.",
+    "principlesDescription": "Beyond technical delivery, we prioritize relevant solutions, institutional ownership and long-term sustainability.",
+    "strategyLink": "Explore our strategic priorities",
+    "closingTitle": "Understanding your priorities comes first.",
+    "closingDescription": "An initial discussion helps explore your needs, constraints and opportunities for collaboration without presupposing which solution should be implemented."
+  },
+  "methodology": {
+    "listening": {
+      "title": "Listening and understanding",
+      "description": "Engage with leaders and teams to understand their responsibilities, priorities, challenges and expectations.",
+      "outcome": "A shared understanding of institutional priorities."
+    },
+    "assessment": {
+      "title": "Diagnosis and assessment",
+      "description": "Examine processes, infrastructure, data, available skills and security and governance requirements.",
+      "outcome": "An assessment of the existing environment and transformation requirements."
+    },
+    "design": {
+      "title": "Design and prioritization",
+      "description": "Define potential solutions, dependencies, priorities and implementation arrangements with relevant stakeholders.",
+      "outcome": "Clear directions and a roadmap suited to institutional needs."
+    },
+    "validation": {
+      "title": "Validation and experimentation",
+      "description": "Where appropriate, evaluate solutions through controlled demonstrations, prototypes or pilot projects.",
+      "outcome": "Practical evidence to inform implementation decisions."
+    },
+    "implementation": {
+      "title": "Implementation and support",
+      "description": "Organize progressive implementation, support users and incorporate quality, security and continuity requirements.",
+      "outcome": "Deployment suited to operational conditions."
+    },
+    "autonomy": {
+      "title": "Skills transfer and autonomy",
+      "description": "Promote knowledge sharing, documentation and skills development to strengthen your teams' ownership of their solutions.",
+      "outcome": "Stronger internal capabilities to support long-term system sustainability."
+    }
+  }
+}

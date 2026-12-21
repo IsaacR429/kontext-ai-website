@@ -1,0 +1,104 @@
+{
+  "overview": {
+    "eyebrow": "Nos secteurs",
+    "title": "Chaque métier a ses propres défis.",
+    "description": "Une administration, une banque et une compagnie d’assurance ont des besoins différents. Nous adaptons nos solutions à votre métier et aux règles de votre secteur.",
+    "cta": "Découvrir nos secteurs"
+  },
+  "industries": {
+    "publicAdministration": {
+      "title": "Institutions publiques",
+      "description": "Réduire le papier, retrouver les dossiers et simplifier les démarches des citoyens."
+    },
+    "banking": {
+      "title": "Banques et institutions financières",
+      "description": "Vérifier les dossiers de crédit, suivre les opérations et repérer les anomalies."
+    },
+    "insurance": {
+      "title": "Assurances",
+      "description": "Vérifier les pièces justificatives et faciliter le traitement des sinistres."
+    },
+    "telecommunications": {
+      "title": "Télécommunications et FinTech",
+      "description": "Connecter les services de paiement et étudier l’intégration de PI-SPI avec les prestataires participants."
+    },
+    "enterprises": {
+      "title": "Entreprises et infrastructures",
+      "description": "Suivre les activités de vos filiales, partager les informations et réduire les tâches manuelles."
+    }
+  },
+  "page": {
+    "title": "Des solutions adaptées aux réalités de votre secteur.",
+    "description": "Chaque secteur a ses propres contraintes, ses priorités et ses exigences réglementaires. Nous adaptons nos solutions à votre métier, à vos infrastructures et à votre niveau de maturité numérique.",
+    "indexLabel": "Explorer nos secteurs",
+    "challengeLabel": "Vos enjeux",
+    "responseLabel": "Nos interventions",
+    "outcomesLabel": "Les résultats recherchés",
+    "expertiseLabel": "Services associés",
+    "productsLabel": "Nos solutions",
+    "closingTitle": "Parlons de vos priorités.",
+    "closingDescription": "Identifions ensemble une activité à améliorer, les ressources nécessaires et les résultats à mesurer."
+  },
+  "details": {
+    "publicAdministration": {
+      "headline": "Simplifiez les démarches. Préservez la mémoire de votre institution.",
+      "challenge": "Les archives papier, les informations dispersées et les procédures manuelles ralentissent le traitement des dossiers. Les agents consacrent parfois une part importante de leur temps à rechercher ou à vérifier des informations.",
+      "response": "Nous accompagnons la modernisation des services publics, de la numérisation des archives à l’utilisation de l’intelligence artificielle. Nous travaillons avec vos équipes sur la gestion documentaire, le suivi des recettes, l’automatisation des procédures et la maîtrise de vos données.",
+      "outcomes": {
+        "first": "Réduire les délais de traitement des demandes.",
+        "second": "Faciliter l’accès aux connaissances institutionnelles.",
+        "third": "Renforcer la maîtrise des informations et la continuité des services publics."
+      },
+      "example": "Un ministère peut organiser ses textes réglementaires, circulaires et procédures dans GovKnowledge. Un agent autorisé peut alors rechercher les dispositions applicables à un dossier et consulter les documents sources.",
+      "start": "Choisir une démarche administrative ou un fonds d’archives. Mesurer le volume de dossiers, le temps de recherche et les délais de traitement avant de définir un projet pilote."
+    },
+    "banking": {
+      "headline": "Réduisez vos coûts opérationnels. Identifiez de nouvelles sources de revenus.",
+      "challenge": "Même avec des systèmes bancaires performants, vos équipes peuvent consacrer beaucoup de temps aux vérifications, aux rapprochements et à la préparation des dossiers. Les exigences réglementaires et la maîtrise des risques rendent ces opérations particulièrement sensibles.",
+      "response": "Nous développons des solutions complémentaires à vos applications bancaires. L’intelligence artificielle et l’analyse des données peuvent assister l’étude des dossiers de crédit, signaler des anomalies, consolider la connaissance client et identifier des opportunités commerciales.",
+      "outcomes": {
+        "first": "Réduire le coût de traitement des opérations.",
+        "second": "Améliorer la qualité et la rapidité des contrôles.",
+        "third": "Identifier des opportunités de financement et de développement commercial."
+      },
+      "example": "Une banque peut analyser les besoins de financement de ses clients et étudier une offre de paiement fractionné auprès de commerçants partenaires. Les critères d’éligibilité et les décisions de crédit restent sous sa responsabilité.",
+      "start": "Sélectionner un processus coûteux, comme l’instruction des dossiers de crédit. Évaluer le temps de traitement, les reprises manuelles et le coût moyen par dossier sur un échantillon anonymisé."
+    },
+    "insurance": {
+      "headline": "Accélérez le traitement des sinistres et maîtrisez vos risques.",
+      "challenge": "La vérification des pièces justificatives, les dossiers incomplets et les échanges entre agents, gestionnaires et assurés peuvent prolonger les délais de traitement et augmenter les coûts.",
+      "response": "Nous développons des outils d’intelligence artificielle pour assister la lecture des justificatifs, repérer les incohérences et faciliter le contrôle qualité. Nous pouvons également analyser la performance des agences et la rentabilité des produits d’assurance.",
+      "outcomes": {
+        "first": "Réduire les délais de prise en charge des sinistres.",
+        "second": "Identifier plus tôt les dossiers nécessitant une vérification.",
+        "third": "Améliorer la traçabilité des contrôles et des décisions."
+      },
+      "example": "Lors de la déclaration d’un sinistre automobile, un outil peut comparer les informations de la déclaration, du contrat et du devis de réparation. Les écarts sont transmis au gestionnaire pour vérification.",
+      "start": "Étudier un échantillon anonymisé de sinistres clôturés. Comparer les délais, les demandes de pièces complémentaires et les anomalies identifiées par les gestionnaires."
+    },
+    "telecommunications": {
+      "headline": "Fiabilisez vos transactions et développez vos services numériques.",
+      "challenge": "La multiplication des canaux de paiement et des partenaires techniques complique le suivi des transactions. Une opération non rapprochée ou une interruption de service peut rapidement affecter vos clients.",
+      "response": "Nous travaillons sur l’intégration des services de paiement, le rapprochement des transactions, la détection des anomalies et la continuité des plateformes. Nous étudions également les possibilités d’intégration aux paiements instantanés avec les acteurs autorisés.",
+      "outcomes": {
+        "first": "Améliorer la visibilité sur les transactions.",
+        "second": "Réduire les interventions manuelles lors des rapprochements.",
+        "third": "Renforcer la disponibilité et la fiabilité des services."
+      },
+      "example": "Un prestataire de paiement peut étudier un parcours d’encaissement par QR code. Notre prototype PI-SPI permet d’explorer la génération et la validation des codes QR. Toute connexion opérationnelle reste soumise aux conditions applicables.",
+      "start": "Sélectionner un parcours de paiement et analyser les transactions échouées, les écarts de rapprochement et les délais de résolution des incidents."
+    },
+    "enterprises": {
+      "headline": "Maîtrisez vos coûts et améliorez la performance de vos activités.",
+      "challenge": "Lorsque plusieurs directions, agences ou filiales utilisent des outils différents, il devient difficile de consolider les résultats, de comparer les dépenses et d’identifier les ressources qui pourraient être mutualisées.",
+      "response": "Nous consolidons les données financières et opérationnelles, développons des tableaux de bord et analysons les processus de travail. Nous accompagnons également l’optimisation des dépenses informatiques, des infrastructures et des services cloud.",
+      "outcomes": {
+        "first": "Améliorer le suivi de la performance et de la rentabilité.",
+        "second": "Identifier les dépenses évitables et les ressources mutualisables.",
+        "third": "Faciliter les décisions d’investissement et d’allocation des ressources."
+      },
+      "example": "Une holding peut comparer les dépenses informatiques de ses filiales, identifier les licences inutilisées et étudier la mutualisation de certaines applications, infrastructures ou prestations.",
+      "start": "Choisir deux entités ou plusieurs directions. Comparer leurs dépenses, leurs outils et leurs indicateurs de performance pour identifier une première possibilité d’économie."
+    }
+  }
+}

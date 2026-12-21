@@ -1,0 +1,39 @@
+{
+  "title": "Let's discuss your project.",
+  "description": "Tell us about your needs and the problems you would like to solve.",
+  "directTitle": "Contact KONTEXT AI",
+  "directDescription": "Our contact email address will be available soon.",
+  "formTitle": "How can we help you?",
+  "engagementLabel": "Purpose of your inquiry",
+  "requiredNote": "Fields marked with an asterisk are required.",
+  "consent": "I agree to share this information with KONTEXT AI to process my inquiry.",
+  "prepare": "Prepare my message",
+  "openEmail": "Open email application (placeholder address)",
+  "draftNotice": "Your message is ready. The temporary contact address cannot receive messages.",
+  "copyHint": "You can copy your message and save it for later.",
+  "invalid": "Please check the information provided before continuing.",
+  "subject": "KONTEXT AI - {{engagement}}",
+  "intents": {
+    "general": "General inquiry",
+    "listening": "Initial conversation",
+    "govknowledge": "GovKnowledge demonstration",
+    "kontextai": "Digitization project assessment"
+  },
+  "fields": {
+    "firstName": "First name",
+    "lastName": "Last name",
+    "organization": "Organization",
+    "role": "Job title",
+    "email": "Email address",
+    "country": "Country",
+    "phone": "Telephone",
+    "message": "Your message"
+  },
+  "prompts": {
+    "general": "How can we help?",
+    "listening": "What are your organization's priorities?",
+    "govknowledge": "Which use cases would you like to explore?",
+    "kontextai": "Describe the documents you would like to digitize."
+  },
+  "privacyNotice": "This form is being prepared. Email delivery to KONTEXT AI is currently unavailable. Please do not share confidential information."
+}

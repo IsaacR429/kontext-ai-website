@@ -1,0 +1,39 @@
+{
+  "title": "Parlons de votre projet.",
+  "description": "Expliquez-nous vos besoins et les difficultés que vous souhaitez résoudre.",
+  "directTitle": "Contacter KONTEXT AI",
+  "directDescription": "Notre adresse de contact sera bientôt disponible.",
+  "formTitle": "Comment pouvons-nous vous aider ?",
+  "engagementLabel": "Objet de votre demande",
+  "requiredNote": "Les champs marqués d'un astérisque sont obligatoires.",
+  "consent": "J’accepte de communiquer ces informations à KONTEXT AI pour le traitement de ma demande.",
+  "prepare": "Préparer mon message",
+  "openEmail": "Ouvrir ma messagerie (adresse provisoire)",
+  "draftNotice": "Votre message est prêt. L’adresse de contact est provisoire et ne peut pas recevoir de messages.",
+  "copyHint": "Vous pouvez copier votre message et le conserver pour un envoi ultérieur.",
+  "invalid": "Veuillez vérifier les informations renseignées avant de continuer.",
+  "subject": "KONTEXT AI - {{engagement}}",
+  "intents": {
+    "general": "Demande générale",
+    "listening": "Premier échange",
+    "govknowledge": "Démonstration de GovKnowledge",
+    "kontextai": "Évaluation d'un projet de numérisation"
+  },
+  "fields": {
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "organization": "Organisation",
+    "role": "Fonction",
+    "email": "Adresse e-mail",
+    "country": "Pays",
+    "phone": "Téléphone",
+    "message": "Votre message"
+  },
+  "prompts": {
+    "general": "Comment pouvons-nous vous aider ?",
+    "listening": "Quelles sont les priorités de votre organisation ?",
+    "govknowledge": "Quels usages souhaitez-vous découvrir ?",
+    "kontextai": "Décrivez les documents que vous souhaitez numériser."
+  },
+  "privacyNotice": "Ce formulaire est en cours de préparation. Aucun envoi vers KONTEXT AI n’est disponible actuellement. Ne partagez aucune information confidentielle."
+}

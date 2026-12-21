@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "KONTEXT AI",
+    "region": "Afrique"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "expertise": "Nos services",
+    "sectors": "Secteurs",
+    "products": "Nos produits",
+    "approach": "Notre approche",
+    "about": "À propos",
+    "contact": "Échangeons"
+  },
+  "actions": {
+    "exploreExpertise": "Découvrir nos services",
+    "requestDemo": "Demander une démonstration",
+    "learnMore": "En savoir plus",
+    "contact": "Échangeons",
+    "listeningSession": "Planifier un échange",
+    "backHome": "Retour à l'accueil",
+    "download": "Télécharger",
+    "send": "Envoyer"
+  },
+  "language": {
+    "label": "Choisir la langue"
+  },
+  "accessibility": {
+    "primaryNavigation": "Navigation principale",
+    "mobileNavigation": "Navigation mobile",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "skipToContent": "Aller au contenu principal",
+    "pauseVideo": "Mettre la vidéo en pause",
+    "playVideo": "Lire la vidéo"
+  },
+  "metadata": {
+    "title": "KONTEXT AI",
+    "description": "KONTEXT AI accompagne les administrations et les entreprises du Burkina Faso et d’Afrique de l’Ouest dans la gestion de leurs données, la dématérialisation et l’intégration de l’IA."
+  },
+  "development": {
+    "title": "Notre transformation commence ici.",
+    "description": "Des solutions numériques pour le Burkina Faso et l’Afrique de l’Ouest.",
+    "status": "Environnement de développement",
+    "pagePending": "Cette page est en cours de préparation."
+  },
+  "errors": {
+    "notFound": "Page introuvable",
+    "notFoundDescription": "La page que vous recherchez n'est pas disponible."
+  },
+  "footer": {
+    "description": "KONTEXT AI développe des solutions numériques pour les administrations et les entreprises du Burkina Faso et d’Afrique de l’Ouest.",
+    "navigationTitle": "Explorer",
+    "navigationLabel": "Navigation de pied de page",
+    "contactTitle": "Parlons de votre projet.",
+    "contactDescription": "Expliquez-nous ce que vous souhaitez améliorer.",
+    "regionalFocus": "Afrique de l'Ouest"
+  }
+}

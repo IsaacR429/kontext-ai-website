@@ -80,39 +80,39 @@
       "closingDescription": "Let's discuss your environment, needs and opportunities for adopting GovKnowledge. We can introduce the available capabilities and identify the most relevant uses for your institution."
     },
     "experience": {
-      "title": "GovKnowledge in your environment.",
-      "description": "Discover how institutional knowledge can support everyday operations across different sectors.",
+      "title": "What could you do with GovKnowledge?",
+      "description": "Compare regulatory documents, review an application or analyze reports from several subsidiaries. Explore practical examples relevant to your industry.",
       "questionLabel": "Example question",
-      "valueLabel": "The value we seek to deliver",
-      "disclaimer": "These scenarios are illustrative. Answers depend on available information and each user's access rights. They do not replace necessary verification and approval processes.",
+      "valueLabel": "Expected value",
+      "disclaimer": "These scenarios are illustrative. Some capabilities are under development and their availability must be confirmed through a technical assessment. Analyses depend on the available documents and each user's access rights. Authorized personnel remain responsible for verification and decisions.",
       "usersTitle": "Useful knowledge at every level of your organization.",
       "usersDescription": "Information needs vary according to individual responsibilities and activities. GovKnowledge is designed to support different institutional user profiles.",
       "journeyTitle": "An experience built around your information needs.",
       "journeyDescription": "Access, understand and verify available knowledge so that it can be used more effectively within your responsibilities.",
       "cases": {
         "publicAdministration": {
-          "title": "Knowledge in service of public administration.",
-          "description": "Facilitate access to administrative texts, procedures and institutional documents needed by public employees in their daily responsibilities.",
-          "question": "Which documents are required for this administrative process according to the available procedures?",
-          "value": "Reduce search time and improve access to relevant administrative reference information."
+          "title": "Understand the impact of regulatory changes.",
+          "description": "When a new decree is published, your teams need to identify amended provisions and determine which procedures are affected. GovKnowledge could help compare versions and highlight the passages that require review.",
+          "question": "Which articles have changed between these two versions of the decree, what new obligations have been introduced and which passages describe them?",
+          "value": "Support regulatory monitoring, help legal teams prepare their assessments and identify internal procedures that may require updates."
         },
         "banking": {
-          "title": "Better-informed financial services teams.",
-          "description": "Facilitate access to internal policies, operational procedures and reference documents used by financial institutions.",
-          "question": "Which internal procedure governs the opening of this type of account?",
-          "value": "Make internal procedures easier to consult and support more consistent application of business policies."
+          "title": "Simplify the review of credit applications.",
+          "description": "Credit analysts need to check supporting documents, financial statements and information provided by applicants. GovKnowledge could compare these documents with internal procedures and flag items requiring further examination.",
+          "question": "According to our credit procedure, which documents are missing from this application and which inconsistencies require further verification?",
+          "value": "Reduce manual checks and help prepare more complete applications. Authorized personnel remain responsible for credit decisions."
         },
         "insurance": {
-          "title": "More accessible insurance knowledge.",
-          "description": "Help teams consult contractual conditions, management procedures and reference documents relevant to case processing.",
-          "question": "Which documents are required to prepare this type of insurance claim?",
-          "value": "Simplify document searches and reduce difficulties in identifying the information needed to handle requests."
+          "title": "Make insurance claims easier to review.",
+          "description": "Claims handlers need to examine declarations, supporting documents, policy coverage and exclusions. GovKnowledge could help bring this information together and identify the relevant contractual clauses.",
+          "question": "Which policy coverage provisions and exclusions are relevant to this claim, and which supporting documents still need verification?",
+          "value": "Help claims handlers prepare their assessments and complete the necessary checks before an authorized person makes a compensation decision."
         },
         "enterprises": {
-          "title": "Preserve and share organizational knowledge.",
-          "description": "Make better use of internal reference materials and facilitate knowledge sharing across teams and organizational entities.",
-          "question": "Which internal procedures apply to this operation?",
-          "value": "Support knowledge transfer, employee onboarding and business continuity."
+          "title": "Compare performance across your subsidiaries.",
+          "description": "Subsidiaries often report information in different formats. GovKnowledge could help compare equivalent indicators, identify discrepancies and retrieve the supporting documents that may explain them.",
+          "question": "Which subsidiaries saw expenses grow faster than revenue this quarter compared with the same quarter last year, and which figures support that conclusion?",
+          "value": "Help prepare executive meetings, identify performance gaps and guide further analysis."
         }
       },
       "users": {

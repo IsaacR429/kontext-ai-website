@@ -80,39 +80,39 @@
       "closingDescription": "Échangeons sur votre environnement, vos besoins et les possibilités d'adoption de GovKnowledge. Nous pourrons vous présenter les capacités disponibles et identifier les usages les plus pertinents pour votre institution."
     },
     "experience": {
-      "title": "GovKnowledge dans votre environnement.",
-      "description": "Découvrez comment les connaissances institutionnelles peuvent accompagner les activités quotidiennes de différents secteurs.",
+      "title": "Que pourriez-vous faire avec GovKnowledge ?",
+      "description": "Comparer deux textes réglementaires, examiner un dossier ou analyser les rapports de plusieurs filiales. Découvrez des exemples adaptés aux réalités de votre secteur.",
       "questionLabel": "Exemple de question",
       "valueLabel": "La valeur recherchée",
-      "disclaimer": "Ces situations sont illustratives. Les réponses dépendent des informations disponibles et des droits d'accès de chaque utilisateur. Elles ne remplacent pas les vérifications et validations nécessaires.",
+      "disclaimer": "Ces situations sont illustratives. Certaines fonctionnalités sont en cours de développement et leur disponibilité doit être confirmée après évaluation technique. Les analyses dépendent des documents disponibles et des droits d'accès de chaque utilisateur. Les vérifications et les décisions restent sous la responsabilité des personnes habilitées.",
       "usersTitle": "Des connaissances utiles à chaque niveau de votre organisation.",
       "usersDescription": "Les besoins en information évoluent selon les missions et les responsabilités de chacun. GovKnowledge a vocation à accompagner différents profils institutionnels.",
       "journeyTitle": "Une expérience centrée sur vos besoins en information.",
       "journeyDescription": "Consulter, comprendre et vérifier les connaissances disponibles, afin de mieux les exploiter dans le cadre de vos responsabilités.",
       "cases": {
         "publicAdministration": {
-          "title": "Les connaissances au service de l'administration.",
-          "description": "Faciliter la consultation des textes administratifs, des procédures et des documents institutionnels nécessaires aux missions des agents publics.",
-          "question": "Quelles sont les pièces nécessaires pour cette démarche administrative selon les procédures disponibles ?",
-          "value": "Réduire le temps de recherche et faciliter l'accès aux informations administratives de référence."
+          "title": "Identifiez les conséquences d’une évolution réglementaire.",
+          "description": "Lorsqu’un nouveau décret est publié, vos équipes doivent retrouver les dispositions modifiées et déterminer les procédures concernées. GovKnowledge pourrait faciliter la comparaison des versions et mettre en évidence les passages à examiner.",
+          "question": "Quels articles ont changé entre ces deux versions du décret, quelles nouvelles obligations apparaissent et quels passages les précisent ?",
+          "value": "Faciliter la veille réglementaire, préparer le travail des équipes juridiques et identifier les procédures internes à actualiser."
         },
         "banking": {
-          "title": "Des collaborateurs mieux informés.",
-          "description": "Faciliter l'accès aux politiques internes, aux procédures opérationnelles et aux documents de référence des établissements financiers.",
-          "question": "Quelle procédure interne encadre l'ouverture de ce type de compte ?",
-          "value": "Faciliter la consultation des procédures internes et contribuer à une application plus cohérente des référentiels métiers."
+          "title": "Facilitez l’examen de vos dossiers de crédit.",
+          "description": "Vos analystes doivent vérifier les justificatifs, les états financiers et les informations déclarées par le demandeur. GovKnowledge pourrait rapprocher ces documents de vos procédures internes et signaler les éléments à examiner.",
+          "question": "Au regard de notre procédure de crédit, quelles pièces manquent dans ce dossier et quelles incohérences entre les documents méritent une vérification ?",
+          "value": "Réduire les vérifications manuelles et préparer des dossiers plus complets. La décision de crédit reste sous la responsabilité des personnes habilitées."
         },
         "insurance": {
-          "title": "Des connaissances métiers plus accessibles.",
-          "description": "Accompagner les équipes dans la consultation des conditions contractuelles, des procédures de gestion et des documents utiles au traitement des dossiers.",
-          "question": "Quels documents sont requis pour constituer ce type de dossier de sinistre ?",
-          "value": "Faciliter la recherche documentaire et réduire les difficultés liées à l'identification des informations nécessaires au traitement des demandes."
+          "title": "Simplifiez l’analyse de vos dossiers de sinistre.",
+          "description": "Pour examiner un sinistre, vos gestionnaires doivent consulter la déclaration, les justificatifs, les garanties et les exclusions du contrat. GovKnowledge pourrait rapprocher ces éléments et retrouver les clauses pertinentes.",
+          "question": "Quelles garanties et exclusions du contrat concernent ce sinistre, et quels justificatifs restent à vérifier au regard des clauses applicables ?",
+          "value": "Faciliter l’instruction des dossiers et préparer les contrôles nécessaires avant toute décision d’indemnisation par le gestionnaire habilité."
         },
         "enterprises": {
-          "title": "Préserver et transmettre les connaissances.",
-          "description": "Valoriser les référentiels internes et faciliter le partage des connaissances entre les équipes et les différentes entités d'une organisation.",
-          "question": "Quelles sont les procédures internes applicables à cette opération ?",
-          "value": "Faciliter la transmission des connaissances, l'intégration des collaborateurs et la continuité des activités."
+          "title": "Comparez les performances de vos filiales.",
+          "description": "Les rapports de vos filiales présentent souvent des informations sous des formats différents. GovKnowledge pourrait rapprocher les indicateurs comparables, relever les écarts et retrouver les documents qui permettent de les expliquer.",
+          "question": "Quelles filiales ont enregistré une hausse de leurs charges supérieure à celle de leur chiffre d’affaires ce trimestre par rapport au même trimestre de l’année précédente, et quels chiffres justifient cette conclusion ?",
+          "value": "Faciliter la préparation des comités de direction, identifier les écarts de performance et orienter les analyses complémentaires."
         }
       },
       "users": {

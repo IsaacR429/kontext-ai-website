@@ -91,12 +91,14 @@ export default function ContactPage() {
                 {t("directDescription")}
               </p>
 
-              <a
+              {!CONTACT_EMAIL.endsWith(".invalid") && (
+<a
                 href={`mailto:${CONTACT_EMAIL}`}
                 className="mt-5 inline-flex min-h-11 items-center break-all text-sm font-medium text-[var(--bmc-blue-light)] hover:underline"
               >
                 {CONTACT_EMAIL}
               </a>
+)}
 
               <div className="mt-6 border-t border-white/20 pt-5">
                 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="mb-3 h-6 w-6 text-[var(--bmc-africa-sand)]" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -210,12 +212,14 @@ export default function ContactPage() {
                     {t("draftNotice")}
                   </p>
 
-                  <a
+                  {!CONTACT_EMAIL.endsWith(".invalid") && (
+<a
                     href={activeDraft.uri}
                     className="mt-4 inline-flex min-h-12 items-center rounded-[var(--bmc-radius-md)] bg-[var(--bmc-action)] px-5 py-3 text-sm font-semibold text-white"
                   >
                     {t("openEmail")}
                   </a>
+)}
 
                   <p className="mt-5 text-sm leading-7 text-[var(--bmc-muted)]">
                     {t("copyHint")}

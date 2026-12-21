@@ -1,52 +1,52 @@
 {
   "page": {
-    "title": "La technologie au service de vos activités.",
-    "description": "KONTEXT AI est une entreprise technologique qui développe des solutions d’intelligence artificielle, de gestion des données et de numérisation pour le Burkina Faso et l’Afrique de l’Ouest."
+    "title": "L’intelligence artificielle au service de l’Afrique de l’Ouest.",
+    "description": "KONTEXT AI développe des solutions d’intelligence artificielle, de gestion des données et de modernisation des systèmes pour accompagner les administrations et les entreprises dans leur transformation numérique."
   },
   "identity": {
     "title": "Qui sommes-nous ?",
-    "description": "Notre équipe réunit des compétences en intelligence artificielle, en développement logiciel, en gestion des données et en systèmes financiers. Nous travaillons avec vos équipes pour résoudre des problèmes concrets."
+    "description": "KONTEXT AI réunit des compétences en intelligence artificielle, en ingénierie logicielle, en architecture des systèmes et en services financiers. Nous aidons les organisations à mieux exploiter leurs données, à améliorer leurs opérations et à renforcer leur autonomie technologique."
   },
   "vision": {
     "title": "Notre vision pour l’Afrique de l’Ouest.",
-    "description": "Nous voulons permettre aux organisations de moderniser leurs services tout en gardant le contrôle de leurs données, de leurs outils et de leurs décisions."
+    "description": "Nous voulons contribuer à une Afrique de l’Ouest capable de concevoir, de maîtriser et de faire évoluer ses propres solutions technologiques. Cette ambition passe par le développement des compétences locales et la maîtrise des données."
   },
   "values": {
     "title": "Les valeurs qui guident nos engagements.",
-    "description": "Des principes communs qui orientent nos relations professionnelles et notre manière de travailler.",
+    "description": "Ces principes orientent nos choix techniques, nos relations avec nos clients et notre manière de conduire chaque projet.",
     "items": {
       "integrity": {
         "title": "Intégrité",
-        "description": "Agir avec honnêteté, responsabilité et exigence professionnelle."
+        "description": "Être transparents sur nos capacités, nos engagements et les limites de nos solutions."
       },
       "reliability": {
         "title": "Fiabilité",
-        "description": "Construire la confiance par la rigueur, la responsabilité et la qualité de réalisation."
+        "description": "Concevoir, tester et documenter des solutions sur lesquelles vos équipes peuvent compter."
       },
       "equality": {
         "title": "Égalité",
-        "description": "Valoriser les personnes, la diversité des perspectives et l'égalité des opportunités."
+        "description": "Donner à chacun la possibilité de contribuer, d’apprendre et de progresser, dans le respect des différences."
       },
       "adaptability": {
         "title": "Adaptabilité",
-        "description": "Répondre à l'évolution des besoins par des approches pragmatiques et flexibles."
+        "description": "Tenir compte de vos infrastructures, de vos ressources et des réalités de votre secteur."
       }
     }
   },
   "presence": {
     "title": "Le Burkina Faso, notre point de départ.",
-    "description": "Nous développons des solutions pour les administrations et les entreprises du Burkina Faso et d’Afrique de l’Ouest. Nous tenons compte des infrastructures disponibles, des contraintes budgétaires et des exigences réglementaires propres à chaque secteur.",
-    "regionTitle": "Des solutions utiles sur le terrain.",
-    "regionDescription": "Au Burkina Faso, réduire l’utilisation du papier, protéger les données et simplifier les paiements sont des enjeux concrets. Nous travaillons avec vos équipes pour identifier les priorités et construire une solution adaptée."
+    "description": "Notre ambition prend racine au Burkina Faso et s’étend à l’Afrique de l’Ouest. Nous développons nos solutions en tenant compte des infrastructures disponibles, des contraintes budgétaires et des exigences réglementaires propres à chaque secteur.",
+    "regionTitle": "Construire avec les équipes locales.",
+    "regionDescription": "Au Burkina Faso, la modernisation des services publics, la maîtrise des données et la transformation des services financiers ouvrent de nouvelles perspectives. Nous souhaitons accompagner ces évolutions en associant les équipes locales à la conception, à la mise en œuvre et à la maintenance des solutions."
   },
   "initiative": {
-    "title": "Nos solutions pour vos documents.",
-    "description": "Capture Hub prépare la numérisation de vos archives. GovKnowledge facilite la recherche et la consultation de vos informations.",
+    "title": "De vos archives à l’intelligence institutionnelle.",
+    "description": "Avec Capture Hub, nous proposons d’accompagner la numérisation et le classement de vos archives. GovKnowledge est conçu pour structurer, rechercher et analyser vos informations afin d’éclairer vos décisions dans le respect de vos droits d’accès.",
     "link": "Découvrir nos produits"
   },
   "closing": {
-    "title": "Parlons de votre projet.",
-    "description": "Présentez-nous vos besoins et les difficultés que vous souhaitez résoudre."
+    "title": "Parlons de vos ambitions.",
+    "description": "Présentez-nous vos priorités et vos contraintes. Identifions ensemble un premier projet concret et les résultats à mesurer."
   },
   "team": {
     "eyebrow": "Notre équipe",

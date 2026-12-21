@@ -1,52 +1,52 @@
 {
   "page": {
-    "title": "Technology that supports your work.",
-    "description": "KONTEXT AI is a technology company developing artificial intelligence, data management and digitization solutions for Burkina Faso and West Africa."
+    "title": "Artificial intelligence for West Africa.",
+    "description": "KONTEXT AI develops artificial intelligence, data management and systems modernization solutions to support public institutions and businesses through their digital transformation."
   },
   "identity": {
-    "title": "Who are we?",
-    "description": "Our team brings together skills in artificial intelligence, software development, data management and financial systems. We work with your teams to solve practical problems."
+    "title": "Who we are",
+    "description": "KONTEXT AI brings together expertise in artificial intelligence, software engineering, systems architecture and financial services. We help organizations make better use of their data, improve operations and strengthen their technological independence."
   },
   "vision": {
     "title": "Our vision for West Africa.",
-    "description": "We want organizations to modernize their services while retaining control over their data, tools and decisions."
+    "description": "We want to contribute to a West Africa that can design, manage and develop its own technology solutions. Building local expertise and maintaining control over data are central to that ambition."
   },
   "values": {
-    "title": "The values guiding our engagements.",
-    "description": "Shared principles that shape our professional relationships and the way we work.",
+    "title": "The values behind our commitments.",
+    "description": "These principles guide our technical decisions, our client relationships and the way we deliver each project.",
     "items": {
       "integrity": {
         "title": "Integrity",
-        "description": "Act with honesty, responsibility and strong professional standards."
+        "description": "Be transparent about our capabilities, commitments and the limitations of our solutions."
       },
       "reliability": {
         "title": "Reliability",
-        "description": "Build trust through rigorous execution, accountability and quality."
+        "description": "Design, test and document solutions your teams can rely on."
       },
       "equality": {
         "title": "Equality",
-        "description": "Value people, diverse perspectives and equal opportunities."
+        "description": "Give everyone the opportunity to contribute, learn and grow while respecting individual differences."
       },
       "adaptability": {
         "title": "Adaptability",
-        "description": "Respond to evolving needs with practical and flexible approaches."
+        "description": "Consider your infrastructure, available resources and industry requirements."
       }
     }
   },
   "presence": {
     "title": "Burkina Faso, our starting point.",
-    "description": "We develop solutions for public institutions and businesses in Burkina Faso and West Africa. We consider available infrastructure, budget constraints and the regulatory requirements of each sector.",
-    "regionTitle": "Practical solutions for everyday challenges.",
-    "regionDescription": "In Burkina Faso, reducing paperwork, protecting data and simplifying payments are practical challenges. We work with your teams to identify priorities and develop a suitable solution."
+    "description": "Our ambition starts in Burkina Faso and extends across West Africa. We develop solutions that account for available infrastructure, budget constraints and the regulatory requirements of each industry.",
+    "regionTitle": "Building with local teams.",
+    "regionDescription": "In Burkina Faso, modernizing public services, maintaining control over data and transforming financial services create new opportunities. We aim to support these changes by involving local teams in the design, implementation and maintenance of technology solutions."
   },
   "initiative": {
-    "title": "Our document solutions.",
-    "description": "Capture Hub supports archive digitization planning. GovKnowledge makes information easier to find and consult.",
+    "title": "From archives to institutional intelligence.",
+    "description": "With Capture Hub, we propose to support the digitization and classification of your archives. GovKnowledge is designed to organize, search and analyze information to support informed decisions while respecting access permissions.",
     "link": "Explore our products"
   },
   "closing": {
-    "title": "Let's discuss your project.",
-    "description": "Tell us what you need and which problems you want to solve."
+    "title": "Let’s discuss your ambitions.",
+    "description": "Tell us about your priorities and constraints. Together, we can identify a practical first project and define the results to measure."
   },
   "team": {
     "eyebrow": "Our team",

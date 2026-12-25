@@ -2,7 +2,7 @@
   "hero": {
     "headlinePrimary": "Artificial intelligence",
     "headlineSecondary": "that supports your teams.",
-    "description": "In Burkina Faso and across West Africa, we help public institutions and businesses reduce paperwork, automate repetitive tasks and protect their data while taking their sector’s requirements into account.",
+    "description": "We help public institutions and businesses in Burkina Faso and West Africa reduce paperwork, automate repetitive tasks and protect their data.",
     "statementPrimary": "You already have the tools.",
     "statementSecondary": "We help them evolve.",
     "statementDescription": "We connect your software, simplify operations and help you prepare for change. Each project starts with a specific need and measurable objectives."
@@ -31,7 +31,7 @@
   "priorities": {
     "eyebrow": "Burkina Faso · West Africa",
     "title": "Anticipate change. Prepare your organization.",
-    "intro": "Paperless operations, data sovereignty, instant payments and electronic invoicing. We help you understand what is changing and adapt your tools step by step.",
+    "intro": "Public service modernization, data sovereignty, instant payments and electronic invoicing. We help you understand the changes affecting your organization and prepare your teams.",
     "challenge": "Your challenge",
     "response": "Our solution",
     "first": "Where to start",
@@ -46,6 +46,24 @@
         "challenge": "Thousands of physical records, scattered documents and time-consuming searches.",
         "response": "Capture Hub is designed to support archive digitization. GovKnowledge helps you retrieve useful information, verify sources and preserve institutional memory.",
         "first": "Select one department and a sample of records to assess requirements and measure retrieval time.",
+        "action": "Explore GovKnowledge"
+      },
+      "services": {
+        "label": "Public service modernization",
+        "title": "Make public services easier to use.",
+        "context": "Burkina Faso’s RELANCE Plan 2026–2030 includes the development of secure, high-quality digital services.",
+        "challenge": "Manual procedures, repeated visits and exchanges between departments can delay the processing of applications.",
+        "response": "We help your teams simplify administrative procedures, connect existing applications and introduce tools for tracking requests.",
+        "first": "Select a frequently used public service and measure processing times, the number of steps and the manual interventions required.",
+        "action": "Modernize your services"
+      },
+      "procurement": {
+        "label": "Public procurement",
+        "title": "Simplify public procurement preparation and monitoring.",
+        "context": "Law No. 005-2024/ALT and Decree No. 2024-1748 govern public procurement and procedures for awarding, executing and settling public contracts in Burkina Faso.",
+        "challenge": "Locating applicable regulations, collecting supporting documents and tracking different versions of a procurement file can involve several teams and considerable time.",
+        "response": "GovKnowledge can help teams consult regulations and internal procedures and verify their sources. Authorized officials retain responsibility for reviews and decisions.",
+        "first": "Prepare a fictional procurement file and measure the time needed to locate relevant references and documents for review.",
         "action": "Explore GovKnowledge"
       },
       "control": {
@@ -92,6 +110,64 @@
         "response": "We help identify essential systems, organize backups and prepare a recovery plan.",
         "first": "Choose one essential service and test its recovery in an isolated environment.",
         "action": "Prepare for business continuity"
+      }
+    },
+    "relance": "Burkina Faso’s RELANCE Plan 2026–2030 (PDF)",
+    "arcop": "Official ARCOP procurement documents"
+  },
+  "institutionalTrust": {
+    "title": "Trust at the heart of your projects.",
+    "items": {
+      "ownership": {
+        "title": "Control over your data",
+        "description": "Define how your data is accessed, retained and returned to your organization."
+      },
+      "hosting": {
+        "title": "Flexible hosting",
+        "description": "Explore deployment options within your infrastructure or an approved environment."
+      },
+      "security": {
+        "title": "Security and confidentiality",
+        "description": "Adapt protection measures to the sensitivity of your information."
+      },
+      "authority": {
+        "title": "Human responsibility",
+        "description": "Verify sources and retain control over decisions."
+      }
+    },
+    "action": "Explore our approach to data sovereignty"
+  },
+  "transformation": {
+    "eyebrow": "Your transformation",
+    "title": "Start where you are.",
+    "description": "Every organization has its own priorities. Whether you still rely on paper records or already operate advanced systems, we build on what you have.",
+    "exampleLabel": "Example",
+    "note": "You can begin at any of these stages, depending on your priorities and available resources.",
+    "action": "Explore our approach",
+    "stages": {
+      "structure": {
+        "title": "Structure",
+        "headline": "Organize your information.",
+        "description": "Digitize your archives, improve data quality and connect your existing tools.",
+        "example": "Bring together records scattered across several departments."
+      },
+      "understand": {
+        "title": "Understand",
+        "headline": "Use your knowledge.",
+        "description": "Find relevant information, analyze documents and verify supporting sources.",
+        "example": "Identify the procedures that apply to an administrative request."
+      },
+      "optimize": {
+        "title": "Optimize",
+        "headline": "Improve performance.",
+        "description": "Automate repetitive tasks, identify anomalies and reduce manual interventions.",
+        "example": "Identify missing documents in a credit application."
+      },
+      "anticipate": {
+        "title": "Anticipate",
+        "headline": "Prepare for future decisions.",
+        "description": "Study trends, compare scenarios and identify potential risks using available data.",
+        "example": "Assess future cash flow requirements across several subsidiaries."
       }
     }
   }

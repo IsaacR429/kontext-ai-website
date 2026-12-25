@@ -169,7 +169,7 @@ assert.deepEqual(
   Object.keys(dictionaries.en).sort(),
 );
 
-assert.equal(Object.keys(dictionaries.fr).length, 64);
+assert.equal(Object.keys(dictionaries.fr).length, 92);
 
 console.log("Five detailed institutional presentations: PASS");
 console.log("Fifteen expected institutional outcomes: PASS");

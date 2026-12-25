@@ -44,12 +44,14 @@ for (const source of [home, about]) {
 
 const order = [
   "<HeroSection",
+  "<InstitutionalTrustSection",
   "<RegionalPriorities",
   "<ExpertiseSection",
   "<SectorsSection",
   "<InitiativeIntro",
   "<GovKnowledgeSection",
   "<KontextAISection",
+  "<TransformationSection",
   "<CommitmentSection",
   "<EngagementSection",
 ];
@@ -99,7 +101,7 @@ console.log("Independent corporate identity: PASS");
 console.log("Legacy evidence files excluded: PASS");
 console.log("Inherited testimonials excluded: PASS");
 console.log("Inherited CIS case study excluded: PASS");
-console.log("Nine homepage sections ordered: PASS");
+console.log("Eleven homepage sections ordered: PASS");
 console.log("Burkina Faso positioning: PASS");
 console.log("Technical team preserved: PASS");
 console.log("All independent credibility tests: PASS");

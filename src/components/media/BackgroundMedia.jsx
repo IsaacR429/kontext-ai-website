@@ -1,3 +1,4 @@
+import { shouldDeferVideo } from "../../utils/videoDelivery.js";
 import { useEffect, useRef, useState } from "react";
 import useReducedMotion from "../../hooks/useReducedMotion.js";
 
@@ -21,6 +22,7 @@ function MediaSurface({
   className = "",
   children,
 }) {
+  const [deferred, setDeferred] = useState(shouldDeferVideo);
   const regionRef = useRef(null);
   const videoRef = useRef(null);
 
@@ -35,7 +37,7 @@ function MediaSurface({
   const [failed, setFailed] = useState(false);
 
   const available = Boolean(videoSource && !failed);
-  const mounted = available && entered;
+  const mounted = available && entered && !deferred;
 
   useEffect(() => {
     if (!videoSource || !regionRef.current) return;
@@ -73,6 +75,12 @@ function MediaSurface({
   }, [visible, userPaused, mounted]);
 
   function togglePlayback() {
+    if (deferred) {
+      setUserPaused(false);
+      setDeferred(false);
+      return;
+    }
+
     const video = videoRef.current;
 
     if (!video) return;
@@ -89,7 +97,7 @@ function MediaSurface({
   const control = available ? (
     <button
       type="button"
-      disabled={!mounted}
+      disabled={!entered}
       onClick={togglePlayback}
       className="mt-4 inline-flex min-h-11 items-center gap-3 rounded-md px-2 text-xs font-medium text-white/90 hover:text-white focus-visible:outline-white disabled:opacity-50"
     >

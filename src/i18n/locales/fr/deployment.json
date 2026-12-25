@@ -1,0 +1,30 @@
+{
+  "diagram": "Schéma conceptuel",
+  "documents": "Documents et données",
+  "processing": "Traitement par l’IA",
+  "access": "Accès et responsabilités",
+  "requirements": "Points à valider",
+  "roles": "Les agents consultent les documents autorisés. Les responsables vérifient les sources et restent décisionnaires. Les administrateurs gèrent les habilitations.",
+  "options": {
+    "dataCentre": {
+      "documents": "Archives et index hébergés sur les serveurs de votre institution.",
+      "processing": "Traitement local sur une infrastructure dimensionnée avec vos équipes techniques.",
+      "requirements": "Capacité des serveurs, alimentation électrique, sauvegardes, maintenance et compétences disponibles."
+    },
+    "sovereignCloud": {
+      "documents": "Documents et index hébergés dans un environnement national ou souverain approuvé par votre institution.",
+      "processing": "Traitement dans un environnement autorisé, selon les capacités disponibles et les règles applicables.",
+      "requirements": "Localisation des données et des sauvegardes, accès du prestataire, gestion des clés et conditions de réversibilité."
+    },
+    "privateCloud": {
+      "documents": "Stockage dans un environnement privé dont les conditions d’accès sont définies avec votre organisation.",
+      "processing": "Ressources de calcul privées avec des modalités d’isolation à vérifier.",
+      "requirements": "Isolation des environnements, gestion des identités, journalisation et responsabilités de l’hébergeur."
+    },
+    "hybrid": {
+      "documents": "Les documents sensibles peuvent rester dans votre infrastructure. Les autres données sont réparties selon leur classification.",
+      "processing": "Traitement local ou dans un environnement complémentaire autorisé, selon la nature de chaque opération.",
+      "requirements": "Classification des informations, flux autorisés, chiffrement des échanges et fonctionnement en cas de perte de connexion."
+    }
+  }
+}

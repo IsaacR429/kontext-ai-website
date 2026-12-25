@@ -16,6 +16,23 @@ import {
 } from "../../../data/productNavigation.js";
 
 const priorityIcons = {
+  services: (
+    <>
+      <path d="M3 9h18L12 3 3 9Z" />
+      <path d="M5 11v7M10 11v7M15 11v7M19 11v7" />
+      <path d="M3 21h18" />
+    </>
+  ),
+
+  procurement: (
+    <>
+      <rect x="5" y="4" width="14" height="17" rx="2" />
+      <rect x="9" y="2" width="6" height="4" rx="1" />
+      <path d="M8 10h8M8 14h4" />
+      <path d="m12 17 2 2 4-5" />
+    </>
+  ),
+
   paper: (
     <>
       <path d="M6 3h8l5 5v13H6z" />
@@ -282,10 +299,11 @@ export default function RegionalPriorities() {
         </p>
 
         <div
+          style={{ "--priority-count": priorities.length }}
           className="
             mt-7 grid items-start gap-2
             lg:grid-cols-[0.85fr_1.4fr]
-            lg:grid-rows-[repeat(5,max-content)_1fr]
+            lg:grid-rows-[repeat(var(--priority-count),max-content)]
             lg:gap-x-7 lg:gap-y-2.5
           "
         >
@@ -397,7 +415,7 @@ export default function RegionalPriorities() {
                     bg-white p-5
                     sm:p-6
                     lg:col-start-2
-                    lg:row-[1/_7]
+                    lg:row-span-full
                     lg:mt-0 lg:self-stretch
                     xl:p-7
                   "

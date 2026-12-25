@@ -136,6 +136,7 @@ const homePageSource = fs.readFileSync(
 
 const expectedSections = [
   "HeroSection",
+  "InstitutionalTrustSection",
   "RegionalPriorities",
   "ExpertiseSection",
   "SectorsSection",
@@ -143,6 +144,7 @@ const expectedSections = [
   "InitiativeIntro",
   "GovKnowledgeSection",
   "KontextAISection",
+  "TransformationSection",
   "CommitmentSection",
 
   "EngagementSection",
@@ -159,7 +161,7 @@ assert.deepEqual(
   expectedSections,
 );
 
-console.log("Nine homepage sections present and ordered: PASS");
+console.log("Eleven homepage sections present and ordered: PASS");
 
 const sectionSource = fs.readFileSync(
   "src/pages/home/sections/EngagementSection.jsx",

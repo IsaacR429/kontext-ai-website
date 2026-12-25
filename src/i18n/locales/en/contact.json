@@ -1,16 +1,16 @@
 {
   "title": "Let’s discuss your project.",
-  "description": "Whether you want to modernize your systems, make better use of your data or explore our artificial intelligence solutions, tell us about your priorities and the challenges you face.",
-  "directTitle": "Tell us about your needs.",
-  "directDescription": "Prepare your inquiry by describing your activities, objectives and current challenges. Our contact email address will be available soon.",
+  "description": "Whether you want to reduce costs, improve your processes or make better use of your data, tell us about your priorities and the results you want to achieve.",
+  "directTitle": "Let’s prepare for our first conversation.",
+  "directDescription": "Briefly describe your organization, your current situation and your objectives. This information will help guide an initial discussion and identify opportunities to explore.",
   "formTitle": "How can we help you?",
   "engagementLabel": "Purpose of your inquiry",
-  "requiredNote": "Fields marked with an asterisk are required.",
-  "consent": "I agree to share this information with KONTEXT AI to process my inquiry.",
+  "requiredNote": "Fields marked with an asterisk are required to prepare your inquiry.",
+  "consent": "I agree that KONTEXT AI may use the information I choose to share to process my inquiry.",
   "prepare": "Prepare my inquiry",
   "openEmail": "Open my email application",
-  "draftNotice": "Your inquiry is ready. No message has been sent.",
-  "copyHint": "You can copy your inquiry and save it for later.",
+  "draftNotice": "Your inquiry is ready for review. No message has been sent.",
+  "copyHint": "Copy the text below to save your inquiry and share it later.",
   "invalid": "Please check the information provided before continuing.",
   "subject": "KONTEXT AI - {{engagement}}",
   "intents": {
@@ -35,5 +35,33 @@
     "govknowledge": "Which documents, activities or use cases would you like to explore with GovKnowledge?",
     "kontextai": "What types of documents would you like to digitize and what volume do you expect to process?"
   },
-  "privacyNotice": "Direct submission is currently unavailable. Your inquiry is prepared in your browser. Please do not share confidential or sensitive information."
+  "privacyNotice": "Your inquiry is prepared in your browser. Direct submission is currently unavailable. You can copy your inquiry and save it for later.",
+  "safeguards": {
+    "securityTitle": "Protect your confidential information",
+    "securityDescription": "Describe only your general requirements. Do not share confidential documents, personal data belonging to citizens or customers, passwords or sensitive information about your systems.",
+    "secureExchange": "If sensitive information is needed, appropriate confidentiality arrangements and communication channels must be agreed in advance.",
+    "processTitle": "How does an initial discussion work?",
+    "process": {
+      "understand": {
+        "title": "Understand your needs",
+        "description": "Understand your priorities, current challenges and the outcomes your organization expects."
+      },
+      "discuss": {
+        "title": "Arrange an initial discussion",
+        "description": "Review your existing systems, operational constraints and available resources with your teams."
+      },
+      "next": {
+        "title": "Agree on the next steps",
+        "description": "Determine whether a demonstration, assessment or pilot project would be appropriate and agree on the results to measure."
+      }
+    },
+    "guidance": {
+      "general": "Describe your industry, main priority and the outcome you would like to achieve.",
+      "listening": "Briefly describe the process you want to improve, your current challenges and your objectives.",
+      "govknowledge": "Identify the document categories involved and the searches your teams would like to perform, without reproducing document contents.",
+      "kontextai": "Indicate approximate volumes, formats and the general condition of your documents, without sharing actual records."
+    },
+    "reviewReminder": "Review your inquiry and remove sensitive information before copying or sharing it.",
+    "draftOnly": "Preparing your inquiry does not send any information to KONTEXT AI."
+  }
 }

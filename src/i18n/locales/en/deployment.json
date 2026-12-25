@@ -1,0 +1,30 @@
+{
+  "diagram": "Conceptual diagram",
+  "documents": "Documents and data",
+  "processing": "AI processing",
+  "access": "Access and responsibilities",
+  "requirements": "Requirements to assess",
+  "roles": "Staff consult authorized documents. Responsible officials verify sources and retain decision-making authority. Administrators manage access permissions.",
+  "options": {
+    "dataCentre": {
+      "documents": "Archives and indexes hosted on your institution’s servers.",
+      "processing": "Local processing on infrastructure sized with your technical teams.",
+      "requirements": "Server capacity, power supply, backups, maintenance and available technical skills."
+    },
+    "sovereignCloud": {
+      "documents": "Documents and indexes hosted in a national or sovereign environment approved by your institution.",
+      "processing": "Processing in an authorized environment, subject to available capacity and applicable requirements.",
+      "requirements": "Data and backup locations, provider access, key management and data portability arrangements."
+    },
+    "privateCloud": {
+      "documents": "Storage in a private environment with access conditions defined with your organization.",
+      "processing": "Private computing resources with isolation arrangements subject to verification.",
+      "requirements": "Environment isolation, identity management, activity logging and hosting provider responsibilities."
+    },
+    "hybrid": {
+      "documents": "Sensitive documents may remain within your infrastructure. Other data is distributed according to its classification.",
+      "processing": "Local processing or processing in another authorized environment, depending on the operation.",
+      "requirements": "Information classification, authorized data flows, encryption in transit and connectivity interruptions."
+    }
+  }
+}

@@ -5,7 +5,7 @@
   },
   "navigation": {
     "home": "Home",
-    "expertise": "Our services",
+    "expertise": "Our Services",
     "sectors": "Industries",
     "products": "Our Products",
     "approach": "Our Approach",
@@ -49,11 +49,11 @@
     "notFoundDescription": "The page you are looking for is not available."
   },
   "footer": {
-    "description": "KONTEXT AI develops digital solutions for public institutions and businesses in Burkina Faso and West Africa.",
+    "description": "KONTEXT AI supports public institutions, financial institutions and businesses in Burkina Faso and West Africa through artificial intelligence, data analytics and the modernization of existing systems.",
     "navigationTitle": "Explore",
     "navigationLabel": "Footer navigation",
     "contactTitle": "Let's discuss your project.",
-    "contactDescription": "Tell us what you would like to improve.",
+    "contactDescription": "Let’s identify a practical first step that reflects your priorities and available resources.",
     "regionalFocus": "West Africa"
   }
 }

@@ -169,20 +169,20 @@
       "governanceDescription": "AI adoption raises essential questions about accountability, confidentiality and governance. These matters should be examined with your institution from the earliest stages.",
       "governance": {
         "access": {
-          "question": "Who can access sensitive information?",
-          "answer": "Access rules should reflect the responsibilities, permissions and confidentiality requirements specific to your organization."
+          "question": "Who can access a confidential document?",
+          "answer": "Your institution defines access permissions according to each user’s role and responsibilities. Employees should only be able to consult documents and information they are authorized to use."
         },
         "verification": {
-          "question": "How can information be verified?",
-          "answer": "Available sources allow users to examine the evidence supporting an answer. When available information is insufficient, this limitation should be acknowledged."
+          "question": "How can an AI-generated answer be verified?",
+          "answer": "Review the sources accompanying the answer and compare them with the original documents. When available information is insufficient, this limitation should be highlighted for further verification."
         },
         "oversight": {
-          "question": "How can oversight activities be supported?",
-          "answer": "Recorded activities can support internal oversight. Access to these records should remain limited to authorized individuals under the rules established by the institution."
+          "question": "How can your institution monitor platform usage?",
+          "answer": "Authorized personnel can review recorded activities to support internal oversight. The events to record, retention periods and access permissions must be defined with your institution."
         },
         "accountability": {
-          "question": "Who remains accountable for decisions?",
-          "answer": "GovKnowledge aims to facilitate access to knowledge. Professional judgment, approval procedures and institutional responsibilities remain essential."
+          "question": "Who makes the final decision?",
+          "answer": "GovKnowledge helps your teams find, compare and analyze information. Professional judgment and final decisions remain the responsibility of authorized personnel in accordance with your approval procedures."
         }
       },
       "measurementTitle": "Value that can be measured.",
@@ -257,42 +257,42 @@
       },
       "sovereignty": {
         "eyebrow": "Data sovereignty and security",
-        "title": "Adopt artificial intelligence without losing control of your data.",
-        "description": "Data sovereignty depends on your institution's ability to define and control how its information is used, retained and processed.",
+        "title": "Your data. Your rules. Your decisions.",
+        "description": "Your institution defines how its information is accessed, processed and retained. We work with your teams to assess solutions compatible with your infrastructure, security requirements and regulatory obligations.",
         "controls": {
           "ownership": {
-            "title": "Data ownership",
-            "description": "Preserve institutional ownership and control of documents and derived knowledge under agreed contractual arrangements."
+            "title": "Data ownership and portability",
+            "description": "Define contractual rights over your documents and derived information, including arrangements for returning, exporting and deleting data when the engagement ends."
           },
           "residency": {
-            "title": "Data residency",
-            "description": "Assess hosting arrangements aligned with residency requirements and infrastructure approved by your institution."
+            "title": "Hosting and data residency",
+            "description": "Determine where documents, extracted data and backups may be stored and processed in accordance with your institution’s data residency requirements."
           },
           "encryption": {
-            "title": "Encryption",
-            "description": "Define appropriate protection measures for data in transit and at rest according to the deployment environment."
+            "title": "Data protection",
+            "description": "Define appropriate encryption measures for information in transit and at rest, taking into account data sensitivity and the selected infrastructure."
           },
           "keyControl": {
             "title": "Encryption key control",
-            "description": "Assess arrangements that allow your institution to retain control of encryption keys where required."
+            "description": "Identify who is authorized to manage encryption keys and assess whether your institution can retain control of those keys where required."
           },
           "modelSeparation": {
-            "title": "Separation from models",
-            "description": "Using institutional knowledge does not require incorporating it into the training of a public model. Provider processing and retention terms must be verified."
+            "title": "How AI uses your data",
+            "description": "Consulting your documents does not require using them to train a public model. Any transfer to an external provider must be authorized, and its processing and retention terms must be verified."
           }
         },
         "deployment": {
-          "title": "Your infrastructure. Your requirements.",
-          "authority": "Institution-approved infrastructure and security policy",
+          "title": "Infrastructure aligned with your requirements.",
+          "authority": "Options to assess with your IT and security teams",
           "options": {
             "dataCentre": "Institutional data centre",
             "sovereignCloud": "National or sovereign cloud",
             "privateCloud": "Private cloud",
             "hybrid": "Hybrid architecture"
           },
-          "externalServices": "Approved external artificial intelligence services",
-          "externalCondition": "Only where applicable security policies and sovereignty requirements permit their use.",
-          "qualification": "Deployment configurations and security measures require technical and contractual validation before implementation."
+          "externalServices": "Use of external artificial intelligence services",
+          "externalCondition": "Only with your institution’s authorization and in accordance with its security, confidentiality and data sovereignty requirements.",
+          "qualification": "Deployment configurations, security measures and data portability arrangements require technical and contractual validation before implementation."
         }
       },
       "economicValue": {
@@ -506,7 +506,7 @@
   },
   "catalogue": {
     "title": "From documents to institutional intelligence.",
-    "description": "Unlock the value of your archives and knowledge. Two complementary solutions for your digital transformation.",
+    "description": "KONTEXT AI supports your digital transformation, from digitizing your archives to using artificial intelligence to make your institutional knowledge more accessible.",
     "details": "Explore {{product}}",
     "independentTitle": "Independent and complementary solutions.",
     "backToCatalogue": "Back to our products",
@@ -534,9 +534,9 @@
   },
   "initiatives": {
     "kontextai": {
-      "eyebrow": "Our products",
-      "title": "Less paperwork. Easier access to information.",
-      "description": "Use Capture Hub to plan the digitization and organization of your archives. With GovKnowledge, find answers in documents you are authorized to access and check the sources.",
+      "eyebrow": "Choose your solution",
+      "title": "Which solution fits your needs?",
+      "description": "GovKnowledge helps you make better use of your existing digital documents. Capture Hub helps you plan the digitization and organization of your paper archives.",
       "membershipLabel": "A KONTEXT AI solution",
       "independence": "Each solution can be used independently or together, depending on your needs."
     }
@@ -548,16 +548,16 @@
       "engagement": "First step"
     },
     "govknowledge": {
-      "question": "Would you like to make better use of your institution's knowledge?",
-      "startingPoint": "Documents, reference materials and digital knowledge already available within your organization.",
-      "objective": "Make relevant, verifiable information easier to access in support of your teams' work.",
-      "engagement": "A platform demonstration tailored to your main use cases."
+      "question": "Do you need to find answers quickly in your documents?",
+      "startingPoint": "Digital documents, procedures, reports or regulations already available within your organization.",
+      "objective": "Use artificial intelligence to ask questions about your documents, obtain verifiable answers and review sources within your access permissions.",
+      "engagement": "Explore GovKnowledge through a demonstration tailored to your teams’ needs."
     },
     "kontextai": {
-      "question": "Would you like to modernize your document assets?",
-      "startingPoint": "Physical archives, document collections and information requiring better organization.",
-      "objective": "Prepare organized, accessible and usable digital documents suited to your needs.",
-      "engagement": "An initial assessment of your documents, priorities and delivery requirements."
+      "question": "Do you need to digitize and organize your paper archives?",
+      "startingPoint": "Paper archives, registers, administrative files or physical documents that need to be preserved and made accessible.",
+      "objective": "Build an organized, quality-checked digital archive that authorized users can easily access.",
+      "engagement": "Assess the volume, condition and formats of your archives to define your digitization requirements."
     }
   },
   "pageNavigation": {

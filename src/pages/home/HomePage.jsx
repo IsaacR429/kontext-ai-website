@@ -3,11 +3,13 @@ import { useTranslation } from "react-i18next";
 import Container from "../../components/ui/Container.jsx";
 
 import HeroSection from "./sections/HeroSection.jsx";
+import InstitutionalTrustSection from "./sections/InstitutionalTrustSection.jsx";
 import RegionalPriorities from "./sections/RegionalPriorities.jsx";
 import ExpertiseSection from "./sections/ExpertiseSection.jsx";
 import SectorsSection from "./sections/SectorsSection.jsx";
 import GovKnowledgeSection from "./sections/GovKnowledgeSection.jsx";
 import KontextAISection from "./sections/KontextAISection.jsx";
+import TransformationSection from "./sections/TransformationSection.jsx";
 import CommitmentSection from "./sections/CommitmentSection.jsx";
 import EngagementSection from "./sections/EngagementSection.jsx";
 
@@ -22,6 +24,7 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
+      <InstitutionalTrustSection />
       <RegionalPriorities />
       <ExpertiseSection />
       <SectorsSection />
@@ -40,6 +43,7 @@ export default function HomePage() {
           </p>
         </Container>
       </div>
+      <TransformationSection />
       <CommitmentSection />
 
       <EngagementSection />

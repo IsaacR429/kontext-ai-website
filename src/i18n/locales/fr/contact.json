@@ -1,16 +1,16 @@
 {
   "title": "Parlons de votre projet.",
-  "description": "Moderniser vos outils, mieux exploiter vos données ou découvrir nos solutions d’intelligence artificielle. Présentez-nous vos priorités et les difficultés que vous souhaitez résoudre.",
-  "directTitle": "Échangeons sur vos besoins.",
-  "directDescription": "Préparez votre demande en précisant votre activité, votre objectif et les difficultés rencontrées. Notre adresse de contact sera bientôt disponible.",
+  "description": "Réduire vos coûts, améliorer vos processus ou mieux exploiter vos données. Présentez-nous vos priorités et les résultats que vous souhaitez atteindre.",
+  "directTitle": "Préparons notre premier échange.",
+  "directDescription": "Présentez brièvement votre organisation, votre contexte et vos objectifs. Ces informations permettront de mieux préparer une première discussion et d’identifier les pistes à explorer.",
   "formTitle": "Comment pouvons-nous vous aider ?",
   "engagementLabel": "Objet de votre demande",
-  "requiredNote": "Les champs marqués d’un astérisque sont obligatoires.",
-  "consent": "J’accepte de communiquer ces informations à KONTEXT AI pour le traitement de ma demande.",
+  "requiredNote": "Les champs marqués d’un astérisque sont obligatoires pour préparer votre demande.",
+  "consent": "J’accepte que KONTEXT AI utilise les informations que je choisirai de transmettre pour traiter ma demande.",
   "prepare": "Préparer ma demande",
   "openEmail": "Ouvrir ma messagerie",
-  "draftNotice": "Votre demande est prête. Aucun message n’a été envoyé.",
-  "copyHint": "Vous pouvez copier votre demande et la conserver pour un envoi ultérieur.",
+  "draftNotice": "Votre demande est prête à être relue. Aucun message n’a été envoyé.",
+  "copyHint": "Copiez le texte ci-dessous pour conserver votre demande et la transmettre ultérieurement.",
   "invalid": "Veuillez vérifier les informations renseignées avant de continuer.",
   "subject": "KONTEXT AI - {{engagement}}",
   "intents": {
@@ -35,5 +35,33 @@
     "govknowledge": "Quels documents, activités ou cas d’utilisation souhaitez-vous explorer avec GovKnowledge ?",
     "kontextai": "Quels types de documents souhaitez-vous numériser et quel volume envisagez-vous de traiter ?"
   },
-  "privacyNotice": "L’envoi direct est actuellement indisponible. Votre demande est préparée dans votre navigateur. Ne communiquez aucune information confidentielle ou sensible."
+  "privacyNotice": "Votre demande est préparée dans votre navigateur. L’envoi direct est actuellement indisponible. Vous pourrez copier votre demande et la conserver pour un envoi ultérieur.",
+  "safeguards": {
+    "securityTitle": "Protégez vos informations confidentielles",
+    "securityDescription": "Décrivez uniquement votre besoin général. Ne partagez aucun document confidentiel, aucune donnée personnelle de citoyens ou de clients, aucun mot de passe ni aucune information sensible relative à vos systèmes.",
+    "secureExchange": "Si des informations sensibles sont nécessaires, les modalités de confidentialité et les canaux d’échange appropriés devront être convenus au préalable.",
+    "processTitle": "Comment se déroule un premier échange ?",
+    "process": {
+      "understand": {
+        "title": "Comprendre votre besoin",
+        "description": "Comprendre vos priorités, les difficultés rencontrées et les résultats attendus par votre organisation."
+      },
+      "discuss": {
+        "title": "Organiser un premier échange",
+        "description": "Examiner avec vos équipes vos outils existants, vos contraintes opérationnelles et les ressources disponibles."
+      },
+      "next": {
+        "title": "Définir les prochaines étapes",
+        "description": "Déterminer ensemble la pertinence d’une démonstration, d’un diagnostic ou d’un projet pilote, ainsi que les résultats à mesurer."
+      }
+    },
+    "guidance": {
+      "general": "Précisez votre secteur d’activité, votre priorité et le résultat que vous souhaitez obtenir.",
+      "listening": "Présentez brièvement le processus à améliorer, les difficultés actuelles et vos objectifs.",
+      "govknowledge": "Indiquez les catégories de documents concernées et les recherches que vos équipes souhaitent effectuer, sans reproduire leur contenu.",
+      "kontextai": "Indiquez le volume approximatif, les formats et l’état général des documents, sans transmettre de dossiers réels."
+    },
+    "reviewReminder": "Relisez votre demande et retirez toute information sensible avant de la copier ou de la transmettre.",
+    "draftOnly": "La préparation de votre demande ne déclenche aucun envoi à KONTEXT AI."
+  }
 }

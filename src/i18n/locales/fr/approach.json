@@ -10,7 +10,7 @@
   "principles": {
     "internationalExpertise": {
       "title": "Valoriser l’existant",
-      "description": "Nous améliorons les outils que vous utilisez déjà et les connectons lorsque cela est possible."
+      "description": "Nous privilégions les formats ouverts et les interfaces documentées pour connecter vos applications et préserver vos investissements."
     },
     "localAdaptability": {
       "title": "Anticiper les changements",
@@ -18,18 +18,18 @@
     },
     "skillsTransfer": {
       "title": "Former vos équipes",
-      "description": "Nous formons vos équipes pour qu’elles puissent utiliser et gérer leurs outils au quotidien."
+      "description": "Nous accompagnons vos équipes dans la prise en main des solutions et préparons la documentation nécessaire à leur utilisation et à leur maintenance."
     },
     "technologicalAutonomy": {
       "title": "Maîtriser vos données",
-      "description": "Nous vous aidons à garder la maîtrise de vos données, de leur hébergement et des droits d’accès."
+      "description": "Nous définissons avec vous les conditions d’accès, d’hébergement et d’export de vos données afin de préserver votre maîtrise technologique."
     }
   },
   "page": {
-    "title": "Construire la transformation avec votre institution.",
-    "description": "Une démarche progressive qui associe expertise technique, compréhension de votre environnement et maîtrise des changements par vos équipes.",
-    "methodologyTitle": "De vos priorités à leur concrétisation.",
-    "methodologyDescription": "Notre démarche s'adapte à votre niveau de maturité, à vos ressources et à vos objectifs. Chaque étape prépare les décisions et les actions suivantes.",
+    "title": "Testez une solution avant d’investir à grande échelle.",
+    "description": "Avec vos équipes, nous choisissons un premier cas d’usage, mesurons les résultats et estimons les coûts. Vous décidez de la suite.",
+    "methodologyTitle": "Les six étapes de votre projet",
+    "methodologyDescription": "Sélectionnez une étape pour découvrir votre contribution, les livrables proposés et les décisions à prendre.",
     "outcomeLabel": "Résultat attendu",
     "principlesTitle": "Les principes qui guident notre intervention.",
     "principlesDescription": "Au-delà de la réalisation technique, nous privilégions la pertinence des solutions, leur appropriation et leur pérennité.",
@@ -45,28 +45,28 @@
     },
     "assessment": {
       "title": "Diagnostic et évaluation",
-      "description": "Examiner les processus, les infrastructures, les données, les compétences disponibles et les exigences de sécurité et de gouvernance.",
-      "outcome": "Une évaluation de l'existant et des conditions de transformation."
+      "description": "Examiner vos processus, vos applications existantes, les formats de données, les dépendances techniques et les exigences de sécurité et de gouvernance.",
+      "outcome": "Une évaluation de l’existant, des contraintes et des possibilités d’intégration."
     },
     "design": {
       "title": "Conception et priorisation",
-      "description": "Définir les solutions envisageables, les dépendances, les priorités et les modalités de mise en œuvre avec les parties prenantes.",
-      "outcome": "Des orientations et une feuille de route adaptées aux besoins."
+      "description": "Définir les solutions prioritaires et étudier les possibilités d’interopérabilité, notamment les formats ouverts, les API documentées et les connexions autorisées à vos systèmes.",
+      "outcome": "Une feuille de route précisant les choix techniques, les interfaces nécessaires et les responsabilités de chaque intervenant."
     },
     "validation": {
       "title": "Validation et expérimentation",
-      "description": "Lorsque cela est pertinent, éprouver les solutions au moyen de démonstrations, de prototypes ou de projets pilotes encadrés.",
-      "outcome": "Des éléments concrets pour éclairer les décisions de mise en œuvre."
+      "description": "Évaluer les solutions sur un périmètre maîtrisé. Selon les besoins, tester les échanges de données, les droits d’accès et les possibilités d’export avant un déploiement plus large.",
+      "outcome": "Des résultats mesurables et une identification des limites techniques et opérationnelles."
     },
     "implementation": {
       "title": "Déploiement et accompagnement",
-      "description": "Organiser une mise en œuvre progressive, accompagner les utilisateurs et intégrer les exigences de qualité, de sécurité et de continuité.",
-      "outcome": "Une mise en service adaptée aux conditions opérationnelles."
+      "description": "Organiser une mise en œuvre progressive, documenter les interfaces et accompagner les utilisateurs en tenant compte des exigences de sécurité et de continuité.",
+      "outcome": "Une mise en service progressive avec des responsabilités opérationnelles définies."
     },
     "autonomy": {
       "title": "Transfert de compétences et autonomie",
-      "description": "Favoriser la transmission des connaissances, la documentation et la montée en compétences afin de renforcer la maîtrise des solutions par vos équipes.",
-      "outcome": "Des capacités internes renforcées pour assurer la pérennité des systèmes."
+      "description": "Former vos équipes, transmettre la documentation et définir les modalités de maintenance, de réversibilité et de transfert vers un autre prestataire lorsque cela est nécessaire.",
+      "outcome": "Des équipes mieux préparées à exploiter les solutions et à organiser leur évolution ou leur remplacement selon les conditions convenues."
     }
   }
 }

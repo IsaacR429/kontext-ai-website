@@ -154,7 +154,7 @@ export default function Header() {
                 to={getPagePath(language, page.id)}
                 end={page.id === "home"}
                 className={({ isActive }) => [
-                  "relative inline-flex h-full items-center",
+                  "kai-desktop-nav-link relative inline-flex h-full items-center",
                   "whitespace-nowrap text-[13px] font-semibold",
                   "transition-colors duration-300",
                   "after:absolute after:bottom-2 after:left-1/2 after:-translate-x-1/2",

@@ -10,7 +10,7 @@
   "principles": {
     "internationalExpertise": {
       "title": "Build on existing tools",
-      "description": "We improve the tools you already use and connect them where possible."
+      "description": "We prioritize open formats and documented interfaces to connect your applications and preserve your existing investments."
     },
     "localAdaptability": {
       "title": "Anticipate change",
@@ -18,18 +18,18 @@
     },
     "skillsTransfer": {
       "title": "Train your teams",
-      "description": "We train your teams to use and manage their tools in their daily work."
+      "description": "We help your teams learn to use the solutions and prepare the documentation needed for daily operations and maintenance."
     },
     "technologicalAutonomy": {
       "title": "Stay in control of your data",
-      "description": "We help you maintain control over your data, its hosting and who can access it."
+      "description": "We work with you to define how your data is accessed, hosted and exported so that you retain control over your technology."
     }
   },
   "page": {
-    "title": "Building transformation with your institution.",
-    "description": "A progressive approach combining technical expertise, understanding of your environment and ownership of change by your teams.",
-    "methodologyTitle": "From your priorities to practical outcomes.",
-    "methodologyDescription": "Our approach adapts to your maturity, resources and objectives. Each stage informs the decisions and actions that follow.",
+    "title": "Test a solution before investing at scale.",
+    "description": "Together with your team, we select a use case, measure results and estimate costs. You decide how to proceed.",
+    "methodologyTitle": "The six stages of your project",
+    "methodologyDescription": "Select a stage to explore your contribution, the proposed deliverables and the decisions to make.",
     "outcomeLabel": "Expected outcome",
     "principlesTitle": "The principles guiding our work.",
     "principlesDescription": "Beyond technical delivery, we prioritize relevant solutions, institutional ownership and long-term sustainability.",
@@ -45,28 +45,28 @@
     },
     "assessment": {
       "title": "Diagnosis and assessment",
-      "description": "Examine processes, infrastructure, data, available skills and security and governance requirements.",
-      "outcome": "An assessment of the existing environment and transformation requirements."
+      "description": "Review your processes, existing applications, data formats, technical dependencies and security and governance requirements.",
+      "outcome": "An assessment of existing systems, constraints and integration opportunities."
     },
     "design": {
       "title": "Design and prioritization",
-      "description": "Define potential solutions, dependencies, priorities and implementation arrangements with relevant stakeholders.",
-      "outcome": "Clear directions and a roadmap suited to institutional needs."
+      "description": "Prioritize solutions and assess interoperability options, including open formats, documented APIs and authorized connections to your systems.",
+      "outcome": "A roadmap identifying technical choices, required interfaces and the responsibilities of each party."
     },
     "validation": {
       "title": "Validation and experimentation",
-      "description": "Where appropriate, evaluate solutions through controlled demonstrations, prototypes or pilot projects.",
-      "outcome": "Practical evidence to inform implementation decisions."
+      "description": "Evaluate solutions within a controlled scope. Where relevant, test data exchange, access permissions and export capabilities before wider deployment.",
+      "outcome": "Measurable results and an understanding of technical and operational limitations."
     },
     "implementation": {
       "title": "Implementation and support",
-      "description": "Organize progressive implementation, support users and incorporate quality, security and continuity requirements.",
-      "outcome": "Deployment suited to operational conditions."
+      "description": "Organize a phased rollout, document interfaces and support users while addressing security and business continuity requirements.",
+      "outcome": "A progressive rollout with clearly defined operational responsibilities."
     },
     "autonomy": {
       "title": "Skills transfer and autonomy",
-      "description": "Promote knowledge sharing, documentation and skills development to strengthen your teams' ownership of their solutions.",
-      "outcome": "Stronger internal capabilities to support long-term system sustainability."
+      "description": "Train your teams, provide documentation and define arrangements for maintenance, data portability and transition to another provider where required.",
+      "outcome": "Teams better prepared to operate the solutions and manage their evolution or replacement under agreed conditions."
     }
   }
 }

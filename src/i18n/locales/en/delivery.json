@@ -1,0 +1,78 @@
+{
+  "contribution": "Your contribution",
+  "deliverable": "Proposed deliverable",
+  "decision": "Decision to make",
+  "stages": {
+    "listening": {
+      "contribution": "Describe your priorities, current difficulties and the people involved in the project.",
+      "deliverable": "A scoping note outlining the objectives, initial scope and people to involve.",
+      "decision": "Confirm the priority need and determine whether an assessment is required."
+    },
+    "assessment": {
+      "contribution": "Involve the relevant teams and provide authorized information about your processes, tools and constraints.",
+      "deliverable": "An assessment of existing systems, processing volumes, current costs and technical and organizational constraints.",
+      "decision": "Identify which improvement opportunities justify further investigation."
+    },
+    "design": {
+      "contribution": "Specify your budget constraints, security requirements and the systems you need to retain.",
+      "deliverable": "A proposed architecture, estimated investment and operating costs, and an implementation roadmap.",
+      "decision": "Select the scenario to test and agree on the criteria for a successful pilot."
+    },
+    "validation": {
+      "contribution": "Select pilot users, authorize the necessary data and participate in testing.",
+      "deliverable": "A pilot report presenting results, observed limitations, estimated costs and recommendations.",
+      "decision": "Decide whether to proceed, adapt or stop the project based on the results."
+    },
+    "implementation": {
+      "contribution": "Coordinate operational and IT teams, organize access and prepare users for the transition.",
+      "deliverable": "A phased deployment plan, operating procedures, support arrangements and agreed continuity measures.",
+      "decision": "Approve each rollout phase against jointly defined acceptance criteria."
+    },
+    "autonomy": {
+      "contribution": "Identify internal owners, participate in training and verify that teams can operate the tools.",
+      "deliverable": "Agreed technical and functional documentation, training materials and a maintenance and handover plan.",
+      "decision": "Confirm internal responsibilities and determine what ongoing support is required."
+    }
+  },
+  "pilot": {
+    "eyebrow": "Pilot project",
+    "title": "Start small. Let the results guide your decision.",
+    "description": "Before committing to a major investment, we propose evaluating one practical priority within a clearly defined scope.",
+    "steps": {
+      "scope": {
+        "title": "Define the scope",
+        "description": "Select a process, department or document collection. Measure current volumes, processing times and costs."
+      },
+      "experiment": {
+        "title": "Test the solution",
+        "description": "Test with a limited group of users, authorized data and success criteria agreed with your organization."
+      },
+      "decide": {
+        "title": "Make a decision",
+        "description": "Compare results against the starting conditions, review costs and decide whether to proceed, adapt or stop the project."
+      }
+    },
+    "exampleLabel": "Public administration example",
+    "exampleTitle": "How long does it take to retrieve a file?",
+    "exampleDescription": "A department could select a representative sample of its archives, measure current retrieval times, then test digitization and AI-assisted search on authorized documents.",
+    "measurementLabel": "Indicators to compare",
+    "measures": {
+      "time": "Average time required to retrieve a file",
+      "access": "Proportion of files correctly retrieved",
+      "cost": "Estimated processing cost per file"
+    },
+    "durationLabel": "Indicative duration",
+    "duration": "4 to 6 weeks",
+    "durationNote": "For a limited-scope pilot, subject to the initial assessment, team availability and necessary authorizations.",
+    "investmentTitle": "Stay in control of your investment.",
+    "investmentDescription": "We review available resources and anticipated expenditure with your teams before recommending a wider implementation.",
+    "investment": {
+      "existing": "Assess existing infrastructure and software.",
+      "costs": "Estimate investment, operating and maintenance costs.",
+      "equipment": "Verify actual requirements before recommending new equipment purchases.",
+      "procurement": "Identify the purchasing, procurement and approval procedures applicable to your organization."
+    },
+    "qualification": "Scope, timing, costs and delivery conditions are agreed with your organization before any commitment. Pilot results help inform your decision.",
+    "cta": "Discuss a pilot project"
+  }
+}

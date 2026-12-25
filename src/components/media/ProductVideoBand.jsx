@@ -1,3 +1,4 @@
+import { shouldDeferVideo } from "../../utils/videoDelivery.js";
 import { useEffect, useRef, useState } from "react";
 import useReducedMotion from "../../hooks/useReducedMotion.js";
 import ProductPreview from "./ProductPreview.jsx";
@@ -13,6 +14,7 @@ const mediaNames = Object.freeze({
 });
 
 export default function ProductVideoBand({ product, children, t }) {
+  const [deferred, setDeferred] = useState(shouldDeferVideo);
   const bandRef = useRef(null);
   const videoRef = useRef(null);
   const reducedMotion = useReducedMotion();
@@ -94,7 +96,7 @@ export default function ProductVideoBand({ product, children, t }) {
         />
       )}
 
-      {videoSource && visible && !reducedMotion && !userPaused && !failed && (
+      {videoSource && visible && !reducedMotion && !userPaused && !failed && !deferred && (
         <video
           ref={videoRef}
           src={videoSource}
@@ -132,7 +134,15 @@ export default function ProductVideoBand({ product, children, t }) {
           {videoSource && visible && !reducedMotion && !failed && (
             <button
               type="button"
-              onClick={togglePlayback}
+              onClick={() => {
+                if (deferred) {
+                  setUserPaused(false);
+                  setDeferred(false);
+                  return;
+                }
+
+                togglePlayback();
+              }}
               aria-label={`${t(
                 playing
                   ? "common:accessibility.pauseVideo"

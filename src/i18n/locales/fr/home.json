@@ -2,7 +2,7 @@
   "hero": {
     "headlinePrimary": "L’intelligence artificielle",
     "headlineSecondary": "au service de vos équipes.",
-    "description": "Au Burkina Faso et en Afrique de l’Ouest, nous aidons les administrations et les entreprises à réduire le papier, automatiser les tâches répétitives et sécuriser leurs données, tout en tenant compte des exigences de leur secteur.",
+    "description": "Au Burkina Faso et en Afrique de l’Ouest, nous aidons les administrations et les entreprises à réduire le papier, automatiser les tâches répétitives et protéger leurs données.",
     "statementPrimary": "Vos outils existent déjà.",
     "statementSecondary": "Nous les faisons évoluer.",
     "statementDescription": "Nous connectons vos logiciels, simplifions vos opérations et préparons avec vous les changements à venir. Chaque projet commence par un besoin précis et des résultats à mesurer."
@@ -31,7 +31,7 @@
   "priorities": {
     "eyebrow": "Burkina Faso · Afrique de l’Ouest",
     "title": "Anticipez les changements. Préparez votre organisation.",
-    "intro": "Zéro papier, souveraineté des données, paiements instantanés et facturation électronique. Nous vous aidons à comprendre ce qui change et à adapter vos outils, étape par étape.",
+    "intro": "Modernisation des services publics, souveraineté des données, paiements instantanés et facturation électronique. Nous vous aidons à comprendre les évolutions qui concernent votre organisation et à préparer vos équipes.",
     "challenge": "Votre défi",
     "response": "Notre solution",
     "first": "Par où commencer",
@@ -46,6 +46,24 @@
         "challenge": "Des milliers de dossiers physiques, des documents dispersés et des recherches qui prennent du temps.",
         "response": "Capture Hub vise à faciliter la numérisation de vos archives. GovKnowledge vous aide à retrouver les informations utiles, à vérifier leurs sources et à préserver la mémoire de votre institution.",
         "first": "Choisissez un service et un premier ensemble de dossiers pour évaluer les besoins et mesurer le temps de recherche.",
+        "action": "Découvrir GovKnowledge"
+      },
+      "services": {
+        "label": "Modernisation des services publics",
+        "title": "Simplifiez les démarches de vos usagers.",
+        "context": "Le Plan RELANCE 2026–2030 du Burkina Faso prévoit notamment le développement de services numériques de qualité et sécurisés.",
+        "challenge": "Les procédures manuelles, les déplacements répétés et les échanges entre plusieurs services peuvent ralentir le traitement des demandes.",
+        "response": "Nous accompagnons vos équipes dans la simplification des procédures, la connexion des applications existantes et la mise en place d’outils de suivi des dossiers.",
+        "first": "Choisissez une démarche administrative fréquente et mesurez ses délais, le nombre d’étapes et les interventions manuelles nécessaires.",
+        "action": "Moderniser vos services"
+      },
+      "procurement": {
+        "label": "Commande publique",
+        "title": "Facilitez la préparation et le suivi de vos marchés publics.",
+        "context": "La loi n°005-2024/ALT et le décret n°2024-1748 encadrent la commande publique et les procédures de passation, d’exécution et de règlement des marchés publics au Burkina Faso.",
+        "challenge": "Retrouver les textes applicables, rassembler les pièces justificatives et suivre les différentes versions d’un dossier mobilise du temps et plusieurs intervenants.",
+        "response": "GovKnowledge peut faciliter la consultation des textes et des procédures internes, ainsi que la vérification de leurs sources. Les agents habilités conservent la responsabilité des contrôles et des décisions.",
+        "first": "Constituez un dossier fictif et évaluez le temps nécessaire pour retrouver les références et les pièces à vérifier.",
         "action": "Découvrir GovKnowledge"
       },
       "control": {
@@ -92,6 +110,64 @@
         "response": "Nous vous aidons à identifier vos systèmes essentiels, à organiser vos sauvegardes et à préparer un plan de reprise.",
         "first": "Choisissez un service essentiel et testez sa restauration dans un environnement isolé.",
         "action": "Préparer la continuité de vos activités"
+      }
+    },
+    "relance": "Plan RELANCE 2026–2030 du Burkina Faso (PDF)",
+    "arcop": "Textes officiels de l’ARCOP"
+  },
+  "institutionalTrust": {
+    "title": "La confiance au cœur de vos projets.",
+    "items": {
+      "ownership": {
+        "title": "Maîtrise des données",
+        "description": "Définissez les conditions d’accès, de conservation et de restitution de vos données."
+      },
+      "hosting": {
+        "title": "Hébergement adapté",
+        "description": "Étudiez les possibilités de déploiement sur vos infrastructures ou dans un environnement approuvé."
+      },
+      "security": {
+        "title": "Sécurité et confidentialité",
+        "description": "Adaptez les mesures de protection à la sensibilité de vos informations."
+      },
+      "authority": {
+        "title": "Responsabilité humaine",
+        "description": "Vérifiez les sources et gardez la maîtrise des décisions."
+      }
+    },
+    "action": "Découvrir notre approche de la souveraineté des données"
+  },
+  "transformation": {
+    "eyebrow": "Votre transformation",
+    "title": "Commencez là où vous en êtes.",
+    "description": "Chaque organisation a ses propres priorités. Que vous travailliez encore sur papier ou disposiez déjà de systèmes avancés, nous vous accompagnons à partir de vos acquis.",
+    "exampleLabel": "Exemple",
+    "note": "Vous pouvez commencer à chacune de ces étapes, selon vos besoins et les ressources dont vous disposez.",
+    "action": "Découvrir notre approche",
+    "stages": {
+      "structure": {
+        "title": "Structurer",
+        "headline": "Organisez vos informations.",
+        "description": "Numérisez vos archives, fiabilisez vos données et connectez vos outils existants.",
+        "example": "Centraliser les dossiers dispersés entre plusieurs services."
+      },
+      "understand": {
+        "title": "Comprendre",
+        "headline": "Exploitez vos connaissances.",
+        "description": "Retrouvez les informations utiles, analysez vos documents et vérifiez les sources.",
+        "example": "Identifier les procédures applicables à un dossier administratif."
+      },
+      "optimize": {
+        "title": "Optimiser",
+        "headline": "Améliorez vos performances.",
+        "description": "Automatisez les tâches répétitives, identifiez les anomalies et réduisez les interventions manuelles.",
+        "example": "Repérer les pièces manquantes dans un dossier de crédit."
+      },
+      "anticipate": {
+        "title": "Anticiper",
+        "headline": "Préparez vos décisions.",
+        "description": "Étudiez les tendances, comparez différents scénarios et identifiez les risques à partir des données disponibles.",
+        "example": "Évaluer les besoins futurs de trésorerie de plusieurs filiales."
       }
     }
   }

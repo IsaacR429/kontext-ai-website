@@ -94,7 +94,7 @@ function RelatedOfferings({ sector, language, t }) {
       className="
         mt-5 grid gap-6
         border-t border-[var(--bmc-border)]
-        pt-5 xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]
+        kai-related-offerings pt-5 xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]
       "
     >
       <div>
@@ -166,6 +166,155 @@ function RelatedOfferings({ sector, language, t }) {
         </div>
       )}
     </div>
+  );
+}
+
+function IndustryPilot({ sector, t }) {
+  const prefix = "pilots." + sector.id;
+  const headingId = "industry-pilot-" + sector.id;
+
+  return (
+    <section
+      aria-labelledby={headingId}
+      className="
+        mb-7 min-w-0 rounded-xl
+        border border-[var(--kai-border)]
+        bg-[var(--kai-surface)]
+        px-4 py-5 sm:px-6 sm:py-6
+      "
+    >
+      <div className="flex items-center gap-3">
+        <span
+          aria-hidden="true"
+          className="
+            h-px w-7 shrink-0
+            bg-[var(--kai-gold)]
+          "
+        />
+
+        <span
+          className="
+            text-xs font-semibold uppercase
+            tracking-[0.12em]
+            text-[var(--kai-action)]
+          "
+        >
+          {t("pilots.label")}
+        </span>
+      </div>
+
+      <h3
+        id={headingId}
+        className="
+          mt-3 max-w-4xl text-balance
+          text-lg font-medium leading-snug
+          tracking-tight text-[var(--kai-ink)]
+          sm:text-xl lg:text-2xl
+        "
+      >
+        {t(prefix + ".question")}
+      </h3>
+
+      <details
+        key={sector.id}
+        className="
+          group mt-4
+          border-t border-[var(--kai-border)]
+        "
+      >
+        <summary
+          className="
+            flex min-h-12 cursor-pointer
+            list-none items-center
+            justify-between gap-4
+            rounded-sm pt-3
+            text-sm font-semibold
+            text-[var(--kai-action)]
+            hover:underline
+            focus-visible:outline-2
+            focus-visible:outline-offset-4
+            focus-visible:outline-[var(--kai-action)]
+            [&::-webkit-details-marker]:hidden
+          "
+        >
+          <span>{t("pilots.toggle")}</span>
+
+          <span
+            aria-hidden="true"
+            className="
+              flex h-8 w-8 shrink-0
+              items-center justify-center
+              rounded-full border
+              border-[var(--kai-border)]
+              bg-white
+            "
+          >
+            <svg
+              viewBox="0 0 24 24"
+              className="h-4 w-4"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+            >
+              <path d="M5 12h14" />
+              <path
+                d="M12 5v14"
+                className="group-open:hidden"
+              />
+            </svg>
+          </span>
+        </summary>
+
+        <div
+          className="
+            mt-4 grid min-w-0 gap-5
+            xl:grid-cols-2 xl:gap-8
+          "
+        >
+          <p
+            className="
+              text-sm leading-7
+              text-[var(--kai-text)]
+            "
+          >
+            {t(prefix + ".scope")}
+          </p>
+
+          <div
+            className="
+              min-w-0 border-l-2
+              border-[var(--kai-gold)]
+              pl-4
+            "
+          >
+            <h4
+              className="
+                text-sm font-semibold
+                text-[var(--kai-ink)]
+              "
+            >
+              {t("pilots.metrics")}
+            </h4>
+
+            <ul
+              className="
+                mt-2 list-disc space-y-2
+                pl-4 text-sm leading-6
+                text-[var(--kai-muted)]
+                marker:text-[var(--kai-green)]
+              "
+            >
+              {outcomeIds.map((id) => (
+                <li key={id}>
+                  {t(prefix + ".measures." + id)}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </details>
+    </section>
   );
 }
 
@@ -303,6 +452,8 @@ function SectorDetail({ sector, language, t }) {
       </div>
 
       <div className="px-5 pb-5 lg:px-7 lg:pb-7">
+        <IndustryPilot sector={sector} t={t} />
+
         <RelatedOfferings
           sector={sector}
           language={language}

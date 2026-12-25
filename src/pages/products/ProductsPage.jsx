@@ -36,7 +36,7 @@ function ProductCard({ product, language, t }) {
       id={product.id}
       aria-labelledby={headingId}
       className="
-        flex h-full min-w-0 flex-col
+        kai-catalogue-card flex h-full min-w-0 flex-col
         overflow-hidden rounded-[var(--bmc-radius-lg)]
         border border-[var(--bmc-border)]
         bg-white p-5 lg:p-6
@@ -49,7 +49,7 @@ function ProductCard({ product, language, t }) {
       <h2
         id={headingId}
         className="
-          flex min-h-[88px] items-center [&_img]:max-w-[240px] [&_img]:max-h-[64px] [&_img]:object-contain
+          flex min-h-[72px] items-center [&_img]:max-w-[240px] [&_img]:max-h-[64px] [&_img]:object-contain
           text-2xl
           font-medium leading-tight
           tracking-[-0.04em]
@@ -60,13 +60,13 @@ function ProductCard({ product, language, t }) {
         <ProductBrand product={product} />
       </h2>
 
-      <div className="mt-4">
+      <div className="mt-3">
         <ProductVideoBand product={product} t={t}>
           <ProductConcept product={product} t={t} />
         </ProductVideoBand>
       </div>
 
-      <div className="mt-5">
+      <div className="kai-catalogue-comparison mt-5">
         <p
           className="
             text-xl
@@ -97,7 +97,7 @@ function ProductCard({ product, language, t }) {
             className="
               mt-3 border-l-2
               border-[var(--bmc-africa-gold)]
-              pl-3 text-xs leading-5
+              pl-3 text-sm leading-6
               text-[var(--bmc-muted)]
             "
           >
@@ -131,6 +131,7 @@ export default function ProductsPage() {
   return (
     <div>
       <PageIntro
+        compact
         eyebrow={t("common:navigation.products")}
         title={t("catalogue.title")}
         description={t("catalogue.description")}
@@ -143,7 +144,7 @@ export default function ProductsPage() {
         className="bg-white py-6 lg:py-10"
       >
         <Container>
-          <div className="grid gap-4 lg:grid-cols-2">
+          <div className="kai-catalogue-grid grid gap-4 lg:grid-cols-2">
             {initiativeProducts.map((product) => (
               <ProductCard
                 key={product.id}

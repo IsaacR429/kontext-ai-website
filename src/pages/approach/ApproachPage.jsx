@@ -1,3 +1,6 @@
+import frDelivery from "../../i18n/locales/fr/delivery.json";
+import enDelivery from "../../i18n/locales/en/delivery.json";
+
 import { useState } from "react";
 import { Link, useLocation, useParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -13,6 +16,85 @@ import {
 } from "../../data/approach.js";
 
 import { getPagePath } from "../../data/navigation.js";
+
+function InstitutionalDeliveryDetails({ stageId }) {
+  const { language } = useParams();
+  const copy = language === "en" ? enDelivery : frDelivery;
+  const stage = copy.stages[stageId];
+
+  return (
+    <span
+      data-section="kai-institutional-delivery"
+      className="mt-5 grid min-w-0 gap-3 border-t border-current/15 pt-5 text-left"
+    >
+      <span className="block rounded-lg border border-[#d9e2dc] bg-white p-4">
+        <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.1em] text-[#20563f]">
+          <span
+            aria-hidden="true"
+            className="h-px w-5 shrink-0 bg-[#bc7920]"
+          />
+          {copy.contribution}
+        </span>
+
+        <span className="mt-2 block text-sm font-normal leading-6 text-[#40564e]">
+          {stage.contribution}
+        </span>
+      </span>
+
+      <span className="block rounded-lg border border-[#d9e2dc] bg-[#faf9f6] p-4">
+        <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.1em] text-[#20563f]">
+          <span
+            aria-hidden="true"
+            className="h-px w-5 shrink-0 bg-[#bc7920]"
+          />
+          {copy.deliverable}
+        </span>
+
+        <span className="mt-2 block text-sm font-normal leading-6 text-[#40564e]">
+          {stage.deliverable}
+        </span>
+      </span>
+
+      <span className="block rounded-lg border-l-2 border-[#bc7920] bg-[#173b32] p-4 text-white">
+        <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.1em] text-[#ffda91]">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.7"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            className="size-5 shrink-0"
+          >
+            <circle cx="12" cy="12" r="9" />
+            <path d="m8 12 3 3 5-6" />
+          </svg>
+
+          {copy.decision}
+        </span>
+
+        <span className="mt-2 block text-sm font-normal leading-6 text-white">
+          {stage.decision}
+        </span>
+      </span>
+    </span>
+  );
+}
+
+function StageDirectionLabel({ direction }) {
+  const { language } = useParams();
+
+  const labels = language === "en"
+    ? { previous: "Previous stage", next: "Next stage" }
+    : { previous: "Étape précédente", next: "Étape suivante" };
+
+  return (
+    <span className="sr-only">
+      {labels[direction]}
+    </span>
+  );
+}
 
 function DeliveryMethodology({ t }) {
   const location = useLocation();
@@ -141,6 +223,7 @@ function DeliveryMethodology({ t }) {
 
                   <p className="mt-2 text-sm font-medium leading-7 text-[var(--bmc-dark)]">
                     {t(selectedStage.outcomeKey)}
+                <InstitutionalDeliveryDetails stageId={selectedStage.id} />
                   </p>
                 </div>
               </div>
@@ -157,6 +240,7 @@ function DeliveryMethodology({ t }) {
                 className="grid h-11 w-11 place-items-center rounded-lg border border-[var(--bmc-border)] text-[var(--bmc-blue)] hover:bg-[var(--bmc-surface)] disabled:opacity-30"
               >
                 <span aria-hidden="true">&larr;</span>
+                <StageDirectionLabel direction="previous" />
               </button>
 
               <button
@@ -169,10 +253,184 @@ function DeliveryMethodology({ t }) {
                 className="grid h-11 w-11 place-items-center rounded-lg border border-[var(--bmc-border)] text-[var(--bmc-blue)] hover:bg-[var(--bmc-surface)] disabled:opacity-30"
               >
                 <span aria-hidden="true">&rarr;</span>
+                <StageDirectionLabel direction="next" />
               </button>
             </div>
           </div>
         </div>
+      </Container>
+    </section>
+  );
+}
+
+function ProgressiveInvestment({ language }) {
+  const copy = language === "en" ? enDelivery.pilot : frDelivery.pilot;
+
+  return (
+    <section
+      id="pilot-investment"
+      aria-labelledby="pilot-investment-heading"
+      className="border-y border-[var(--kai-border)] bg-[var(--kai-surface)] py-12 lg:py-16"
+    >
+      <Container>
+        <div className="max-w-4xl">
+          <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--kai-action)]">
+            <span
+              aria-hidden="true"
+              className="h-px w-8 bg-[var(--kai-gold)]"
+            />
+
+            {copy.eyebrow}
+          </p>
+
+          <h2
+            id="pilot-investment-heading"
+            className="mt-5 text-balance text-[clamp(1.8rem,3.5vw,3.1rem)] font-medium leading-[1.12] tracking-[-0.045em] text-[var(--kai-ink)]"
+          >
+            {copy.title}
+          </h2>
+
+          <p className="mt-4 max-w-3xl text-base leading-8 text-[var(--kai-muted)]">
+            {copy.description}
+          </p>
+        </div>
+
+        <ol className="mt-8 grid gap-4 lg:grid-cols-3">
+          {["scope", "experiment", "decide"].map((id, index) => (
+            <li
+              key={id}
+              className="min-w-0 rounded-2xl border border-[var(--kai-border)] bg-white p-6"
+            >
+              <div className="flex items-center justify-between">
+                <span className="text-lg font-medium text-[var(--kai-action)]">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+
+                <span
+                  aria-hidden="true"
+                  className="h-px w-10 bg-[var(--kai-gold)]"
+                />
+              </div>
+
+              <h3 className="mt-5 text-xl font-semibold tracking-tight text-[var(--kai-ink)]">
+                {copy.steps[id].title}
+              </h3>
+
+              <p className="mt-3 text-sm leading-7 text-[var(--kai-muted)]">
+                {copy.steps[id].description}
+              </p>
+            </li>
+          ))}
+        </ol>
+
+        <div className="mt-6 grid min-w-0 gap-5 xl:grid-cols-[1.15fr_0.85fr]">
+          <article className="relative isolate min-w-0 overflow-hidden rounded-2xl bg-[var(--kai-forest)] p-6 text-white sm:p-8">
+            <div aria-hidden="true" className="regional-pattern" />
+
+            <div className="relative z-10">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--kai-light)]">
+                {copy.exampleLabel}
+              </p>
+
+              <h3 className="mt-4 text-balance text-2xl font-medium leading-tight tracking-tight sm:text-3xl">
+                {copy.exampleTitle}
+              </h3>
+
+              <p className="mt-4 text-sm leading-7 text-white/85">
+                {copy.exampleDescription}
+              </p>
+
+              <h4 className="mt-6 text-sm font-semibold">
+                {copy.measurementLabel}
+              </h4>
+
+              <ul className="mt-3 divide-y divide-white/15">
+                {["time", "access", "cost"].map((id) => (
+                  <li
+                    key={id}
+                    className="flex items-start gap-3 py-3 text-sm leading-6 text-white/90"
+                  >
+                    <span
+                      aria-hidden="true"
+                      className="mt-2 size-1.5 shrink-0 rounded-full bg-[var(--kai-light)]"
+                    />
+
+                    {copy.measures[id]}
+                  </li>
+                ))}
+              </ul>
+
+              <div className="mt-5 rounded-xl border border-white/20 bg-white/5 p-5">
+                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--kai-mint)]">
+                  {copy.durationLabel}
+                </p>
+
+                <p className="mt-2 text-2xl font-medium tracking-tight">
+                  {copy.duration}
+                </p>
+
+                <p className="mt-2 text-sm leading-6 text-white/85">
+                  {copy.durationNote}
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article className="flex min-w-0 flex-col rounded-2xl border border-[var(--kai-border)] bg-white p-6 sm:p-8">
+            <span
+              aria-hidden="true"
+              className="h-0.5 w-10 bg-[var(--kai-gold)]"
+            />
+
+            <h3 className="mt-5 text-balance text-2xl font-medium leading-tight tracking-tight text-[var(--kai-ink)] sm:text-3xl">
+              {copy.investmentTitle}
+            </h3>
+
+            <p className="mt-4 text-sm leading-7 text-[var(--kai-muted)]">
+              {copy.investmentDescription}
+            </p>
+
+            <ul className="my-5 divide-y divide-[var(--kai-border)]">
+              {["existing", "costs", "equipment", "procurement"].map((id) => (
+                <li
+                  key={id}
+                  className="flex items-start gap-3 py-4 text-sm leading-6 text-[var(--kai-ink)]"
+                >
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.7"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="mt-0.5 size-5 shrink-0 text-[var(--kai-action)]"
+                  >
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+
+                  {copy.investment[id]}
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-auto">
+              <ActionLink
+                to={{
+                  pathname: getPagePath(language, "contact"),
+                  search: "?intent=listening",
+                }}
+                className="w-full sm:w-auto"
+              >
+                {copy.cta}
+              </ActionLink>
+            </div>
+          </article>
+        </div>
+
+        <p className="mt-5 max-w-5xl text-sm leading-6 text-[var(--kai-muted)]">
+          {copy.qualification}
+        </p>
       </Container>
     </section>
   );
@@ -301,6 +559,7 @@ export default function ApproachPage() {
       />
 
       <DeliveryMethodology t={t} />
+      <ProgressiveInvestment language={language} />
       <DeliveryPrinciples language={language} t={t} />
 
       <InstitutionalCommitment t={t} />

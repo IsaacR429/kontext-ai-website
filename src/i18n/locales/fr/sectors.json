@@ -29,7 +29,7 @@
   },
   "page": {
     "title": "Des solutions adaptées aux réalités de votre secteur.",
-    "description": "Chaque secteur a ses propres contraintes, ses priorités et ses exigences réglementaires. Nous adaptons nos solutions à votre métier, à vos infrastructures et à votre niveau de maturité numérique.",
+    "description": "Choisissez votre secteur pour découvrir un cas concret, un projet pilote et les indicateurs à suivre avec vos équipes.",
     "indexLabel": "Explorer nos secteurs",
     "challengeLabel": "Vos enjeux",
     "responseLabel": "Nos interventions",
@@ -45,7 +45,7 @@
       "challenge": "Les archives papier, les informations dispersées et les procédures manuelles ralentissent le traitement des dossiers. Les agents consacrent parfois une part importante de leur temps à rechercher ou à vérifier des informations.",
       "response": "Nous accompagnons la modernisation des services publics, de la numérisation des archives à l’utilisation de l’intelligence artificielle. Nous travaillons avec vos équipes sur la gestion documentaire, le suivi des recettes, l’automatisation des procédures et la maîtrise de vos données.",
       "outcomes": {
-        "first": "Réduire les délais de traitement des demandes.",
+        "first": "Réduire le temps de recherche pour traiter davantage de dossiers.",
         "second": "Faciliter l’accès aux connaissances institutionnelles.",
         "third": "Renforcer la maîtrise des informations et la continuité des services publics."
       },
@@ -57,7 +57,7 @@
       "challenge": "Même avec des systèmes bancaires performants, vos équipes peuvent consacrer beaucoup de temps aux vérifications, aux rapprochements et à la préparation des dossiers. Les exigences réglementaires et la maîtrise des risques rendent ces opérations particulièrement sensibles.",
       "response": "Nous développons des solutions complémentaires à vos applications bancaires. L’intelligence artificielle et l’analyse des données peuvent assister l’étude des dossiers de crédit, signaler des anomalies, consolider la connaissance client et identifier des opportunités commerciales.",
       "outcomes": {
-        "first": "Réduire le coût de traitement des opérations.",
+        "first": "Réduire le coût de vérification des dossiers de crédit.",
         "second": "Améliorer la qualité et la rapidité des contrôles.",
         "third": "Identifier des opportunités de financement et de développement commercial."
       },
@@ -69,7 +69,7 @@
       "challenge": "La vérification des pièces justificatives, les dossiers incomplets et les échanges entre agents, gestionnaires et assurés peuvent prolonger les délais de traitement et augmenter les coûts.",
       "response": "Nous développons des outils d’intelligence artificielle pour assister la lecture des justificatifs, repérer les incohérences et faciliter le contrôle qualité. Nous pouvons également analyser la performance des agences et la rentabilité des produits d’assurance.",
       "outcomes": {
-        "first": "Réduire les délais de prise en charge des sinistres.",
+        "first": "Réduire les délais et les coûts de gestion des sinistres.",
         "second": "Identifier plus tôt les dossiers nécessitant une vérification.",
         "third": "Améliorer la traçabilité des contrôles et des décisions."
       },
@@ -81,7 +81,7 @@
       "challenge": "La multiplication des canaux de paiement et des partenaires techniques complique le suivi des transactions. Une opération non rapprochée ou une interruption de service peut rapidement affecter vos clients.",
       "response": "Nous travaillons sur l’intégration des services de paiement, le rapprochement des transactions, la détection des anomalies et la continuité des plateformes. Nous étudions également les possibilités d’intégration aux paiements instantanés avec les acteurs autorisés.",
       "outcomes": {
-        "first": "Améliorer la visibilité sur les transactions.",
+        "first": "Repérer les paiements non rapprochés et chiffrer les montants en attente.",
         "second": "Réduire les interventions manuelles lors des rapprochements.",
         "third": "Renforcer la disponibilité et la fiabilité des services."
       },
@@ -93,12 +93,62 @@
       "challenge": "Lorsque plusieurs directions, agences ou filiales utilisent des outils différents, il devient difficile de consolider les résultats, de comparer les dépenses et d’identifier les ressources qui pourraient être mutualisées.",
       "response": "Nous consolidons les données financières et opérationnelles, développons des tableaux de bord et analysons les processus de travail. Nous accompagnons également l’optimisation des dépenses informatiques, des infrastructures et des services cloud.",
       "outcomes": {
-        "first": "Améliorer le suivi de la performance et de la rentabilité.",
+        "first": "Comparer la rentabilité des filiales et expliquer les écarts de marge.",
         "second": "Identifier les dépenses évitables et les ressources mutualisables.",
         "third": "Faciliter les décisions d’investissement et d’allocation des ressources."
       },
       "example": "Une holding peut comparer les dépenses informatiques de ses filiales, identifier les licences inutilisées et étudier la mutualisation de certaines applications, infrastructures ou prestations.",
       "start": "Choisir deux entités ou plusieurs directions. Comparer leurs dépenses, leurs outils et leurs indicateurs de performance pour identifier une première possibilité d’économie."
+    }
+  },
+  "pilots": {
+    "label": "Une question à explorer",
+    "toggle": "Découvrir un projet pilote et ses indicateurs",
+    "metrics": "Indicateurs à mesurer",
+    "publicAdministration": {
+      "question": "Quels textes réglementaires s’appliquent à cette demande, quelles pièces sont nécessaires et quelles étapes restent à valider ?",
+      "scope": "Sélectionner une direction et un ensemble limité de décrets, de circulaires et de procédures. Comparer le traitement de dossiers similaires avec et sans GovKnowledge, en vérifiant la qualité des références retrouvées.",
+      "measures": {
+        "first": "Temps moyen de recherche par dossier.",
+        "second": "Proportion de références correctement identifiées.",
+        "third": "Nombre de dossiers vérifiés par heure de travail."
+      }
+    },
+    "banking": {
+      "question": "Quelles pièces manquent dans ce dossier de crédit et quels éléments nécessitent une vérification complémentaire ?",
+      "scope": "Comparer la vérification manuelle et assistée de dossiers de crédit fictifs ou anonymisés, selon les procédures internes autorisées. Estimer le coût du temps consacré aux contrôles et aux reprises. La décision de crédit reste sous la responsabilité des personnes habilitées.",
+      "measures": {
+        "first": "Temps moyen de vérification par dossier.",
+        "second": "Proportion de pièces manquantes correctement identifiées.",
+        "third": "Coût moyen du temps de travail par dossier, reprises comprises."
+      }
+    },
+    "insurance": {
+      "question": "Quelles garanties, exclusions et clauses contractuelles doivent être examinées pour cette déclaration de sinistre ?",
+      "scope": "Comparer des déclarations de sinistre anonymisées avec les contrats et les procédures applicables. Mesurer le temps et le coût des contrôles complémentaires. Les gestionnaires habilités vérifient les résultats et conservent la responsabilité des décisions.",
+      "measures": {
+        "first": "Temps moyen d’analyse d’un sinistre.",
+        "second": "Proportion de clauses pertinentes retrouvées.",
+        "third": "Coût moyen des vérifications complémentaires par sinistre."
+      }
+    },
+    "telecommunications": {
+      "question": "Quelles transactions présentent un écart entre les confirmations de paiement, les factures et les écritures comptables ?",
+      "scope": "Tester un prototype de rapprochement sur des transactions fictives provenant de plusieurs canaux de paiement. Simuler des doublons, des références manquantes et des différences de montant. Évaluer les montants restant à rapprocher.",
+      "measures": {
+        "first": "Proportion de transactions correctement rapprochées.",
+        "second": "Nombre de doublons et d’écarts correctement détectés.",
+        "third": "Montant total des paiements non rapprochés à la clôture du test."
+      }
+    },
+    "enterprises": {
+      "question": "Quelles filiales présentent les écarts les plus importants entre leurs objectifs et leurs résultats, et quels éléments permettent de les expliquer ?",
+      "scope": "Consolider les rapports financiers et opérationnels de plusieurs filiales sur une même période. Comparer les marges réalisées aux objectifs selon une méthode commune et examiner les dépenses susceptibles d’être mutualisées.",
+      "measures": {
+        "first": "Temps nécessaire à la consolidation des rapports.",
+        "second": "Nombre d’incohérences entre les données des filiales.",
+        "third": "Écart entre la marge prévue et la marge réalisée par filiale, en points de pourcentage."
+      }
     }
   }
 }

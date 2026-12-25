@@ -19,6 +19,10 @@ function TeamPortrait({ member, t, draft }) {
   const source =
     teamImages["../../assets/images/team/" + member.imageName];
 
+  if ((!source || failed) && !draft) {
+    return null;
+  }
+
   return (
     <div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-[var(--bmc-surface)]">
       {source && !failed ? (
@@ -137,7 +141,7 @@ export default function AboutTeam({ language, t }) {
           className="[&_h2]:text-[clamp(1.8rem,3vw,2.6rem)] [&_p]:mt-3 [&_p]:text-sm [&_p]:leading-7"
         />
 
-        <ul className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:gap-6">
           {members.map((member) => (
             <TeamCard
               key={member.id}

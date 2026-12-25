@@ -1,3 +1,4 @@
+import { shouldDeferVideo } from "../../../utils/videoDelivery.js";
 import { useRef, useState } from "react";
 import { useParams } from "react-router-dom";
 import useReducedMotion from "../../../hooks/useReducedMotion.js";
@@ -48,6 +49,7 @@ export default function HeroSection() {
 }
 
 function HeroContent({ videoSource }) {
+  const [deferred, setDeferred] = useState(shouldDeferVideo);
   const videoRef = useRef(null);
 
   const [playing, setPlaying] = useState(false);
@@ -61,6 +63,11 @@ function HeroContent({ videoSource }) {
   const showVideo = videoAvailable && hasFrame;
 
   function togglePlayback() {
+    if (deferred) {
+      setDeferred(false);
+      return;
+    }
+
     const video = videoRef.current;
 
     if (!video) {
@@ -109,7 +116,7 @@ function HeroContent({ videoSource }) {
       )}
 
       {/* Optional cinematic background video */}
-      {videoAvailable && (
+      {videoAvailable && !deferred && (
         <video
           ref={videoRef}
           src={videoSource}

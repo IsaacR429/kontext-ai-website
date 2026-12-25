@@ -1,0 +1,78 @@
+{
+  "contribution": "Votre contribution",
+  "deliverable": "Livrable proposé",
+  "decision": "Décision à prendre",
+  "stages": {
+    "listening": {
+      "contribution": "Présenter vos priorités, les difficultés rencontrées et les personnes concernées par le projet.",
+      "deliverable": "Une note de cadrage précisant les objectifs, le périmètre initial et les interlocuteurs à mobiliser.",
+      "decision": "Confirmer le besoin prioritaire et déterminer si un diagnostic est nécessaire."
+    },
+    "assessment": {
+      "contribution": "Mobiliser les équipes concernées et donner accès aux informations autorisées sur vos processus, vos outils et vos contraintes.",
+      "deliverable": "Un état des lieux des systèmes, des volumes à traiter, des coûts actuels et des contraintes techniques et organisationnelles.",
+      "decision": "Retenir les possibilités d’amélioration qui justifient une étude plus approfondie."
+    },
+    "design": {
+      "contribution": "Préciser vos contraintes budgétaires, vos exigences de sécurité et les systèmes à conserver.",
+      "deliverable": "Une proposition d’architecture, une estimation de l’investissement et des coûts d’exploitation, ainsi qu’une feuille de route.",
+      "decision": "Choisir le scénario à expérimenter et définir les critères de réussite du pilote."
+    },
+    "validation": {
+      "contribution": "Désigner les utilisateurs pilotes, autoriser les données nécessaires et participer aux essais.",
+      "deliverable": "Un rapport d’expérimentation présentant les résultats, les limites observées, les coûts estimés et les recommandations.",
+      "decision": "Décider de poursuivre, d’adapter ou d’arrêter le projet au regard des résultats obtenus."
+    },
+    "implementation": {
+      "contribution": "Coordonner les équipes métiers et informatiques, organiser les accès et préparer les utilisateurs au changement.",
+      "deliverable": "Un plan de déploiement progressif, les procédures d’exploitation, les modalités d’assistance et les mesures de continuité convenues.",
+      "decision": "Valider la mise en service de chaque périmètre selon les critères de réception définis ensemble."
+    },
+    "autonomy": {
+      "contribution": "Identifier les responsables internes, participer aux formations et vérifier la prise en main des outils.",
+      "deliverable": "La documentation technique et fonctionnelle convenue, les supports de formation et un plan de maintenance et de transfert.",
+      "decision": "Confirmer les responsabilités internes et déterminer le niveau d’accompagnement encore nécessaire."
+    }
+  },
+  "pilot": {
+    "eyebrow": "Projet pilote",
+    "title": "Commencer à petite échelle. Décider sur la base des résultats.",
+    "description": "Avant d’engager un investissement important, nous vous proposons d’évaluer une priorité concrète sur un périmètre maîtrisé.",
+    "steps": {
+      "scope": {
+        "title": "Cadrer",
+        "description": "Choisir un processus, un service ou un fonds documentaire. Mesurer les volumes, les délais et les coûts actuels."
+      },
+      "experiment": {
+        "title": "Expérimenter",
+        "description": "Tester une solution avec un groupe limité d’utilisateurs, des données autorisées et des critères de réussite définis ensemble."
+      },
+      "decide": {
+        "title": "Décider",
+        "description": "Comparer les résultats aux conditions initiales, examiner les coûts et décider de poursuivre, d’adapter ou d’arrêter le projet."
+      }
+    },
+    "exampleLabel": "Exemple pour une administration publique",
+    "exampleTitle": "Combien de temps faut-il pour retrouver un dossier ?",
+    "exampleDescription": "Une direction peut sélectionner un échantillon représentatif de ses archives, mesurer le temps de recherche actuel, puis tester la numérisation et la recherche assistée par l’IA sur les documents autorisés.",
+    "measurementLabel": "Indicateurs à comparer",
+    "measures": {
+      "time": "Temps moyen de recherche d’un dossier",
+      "access": "Proportion de dossiers correctement retrouvés",
+      "cost": "Coût estimé de traitement par dossier"
+    },
+    "durationLabel": "Durée indicative",
+    "duration": "4 à 6 semaines",
+    "durationNote": "Pour un pilote de périmètre limité, sous réserve du diagnostic initial, de la disponibilité des équipes et des autorisations nécessaires.",
+    "investmentTitle": "Gardez la maîtrise de votre investissement.",
+    "investmentDescription": "Nous examinons avec vos équipes les ressources disponibles et les dépenses à prévoir avant de recommander une mise en œuvre à plus grande échelle.",
+    "investment": {
+      "existing": "Évaluer les infrastructures et les logiciels déjà disponibles.",
+      "costs": "Estimer les coûts d’investissement, d’exploitation et de maintenance.",
+      "equipment": "Vérifier les besoins réels avant de recommander l’achat de nouveaux équipements.",
+      "procurement": "Identifier les procédures d’achat, de passation des marchés et de validation applicables à votre organisation."
+    },
+    "qualification": "Le périmètre, le calendrier, les coûts et les conditions d’intervention sont définis avec votre organisation avant tout engagement. Les résultats du pilote permettent d’éclairer votre décision.",
+    "cta": "Discuter d’un projet pilote"
+  }
+}

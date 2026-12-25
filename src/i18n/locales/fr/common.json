@@ -49,11 +49,11 @@
     "notFoundDescription": "La page que vous recherchez n'est pas disponible."
   },
   "footer": {
-    "description": "KONTEXT AI développe des solutions numériques pour les administrations et les entreprises du Burkina Faso et d’Afrique de l’Ouest.",
+    "description": "KONTEXT AI accompagne les administrations, les institutions financières et les entreprises du Burkina Faso et d’Afrique de l’Ouest dans leur transformation numérique, grâce à l’intelligence artificielle, aux données et à la modernisation de leurs systèmes.",
     "navigationTitle": "Explorer",
     "navigationLabel": "Navigation de pied de page",
     "contactTitle": "Parlons de votre projet.",
-    "contactDescription": "Expliquez-nous ce que vous souhaitez améliorer.",
+    "contactDescription": "Identifions ensemble une première étape adaptée à vos priorités et à vos ressources.",
     "regionalFocus": "Afrique de l'Ouest"
   }
 }

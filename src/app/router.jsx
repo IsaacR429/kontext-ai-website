@@ -7,6 +7,7 @@ import InitialRouteFallback from "../components/layout/InitialRouteFallback.jsx"
 import HomePage from "../pages/home/HomePage.jsx";
 import DevelopmentSection from "../pages/DevelopmentSection.jsx";
 import LocalizedNotFound from "../pages/errors/LocalizedNotFound.jsx";
+import RouteRecovery from "../pages/errors/RouteRecovery.jsx";
 
 import { SITE_PAGES } from "../data/navigation.js";
 import { PRODUCT_CATALOGUE } from "../data/products.js";
@@ -47,11 +48,13 @@ export const router = createBrowserRouter([
   {
     path: "/",
     element: <RootRedirect />,
+    errorElement: <RouteRecovery />,
   },
   {
     path: "/:language",
     loader: loadRouteLanguage,
     element: <LanguageLayout />,
+    errorElement: <RouteRecovery />,
     hydrateFallbackElement: <InitialRouteFallback />,
     children: [
       {

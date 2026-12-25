@@ -169,20 +169,20 @@
       "governanceDescription": "L'adoption de l'intelligence artificielle soulève des questions essentielles de responsabilité, de confidentialité et de gouvernance. Ces sujets doivent être examinés avec votre institution dès les premières étapes.",
       "governance": {
         "access": {
-          "question": "Qui peut consulter les informations sensibles ?",
-          "answer": "Les règles d'accès doivent être définies en fonction des responsabilités, des autorisations et des exigences de confidentialité propres à votre organisation."
+          "question": "Qui peut consulter un document confidentiel ?",
+          "answer": "Votre institution définit les droits d’accès selon les fonctions et les responsabilités de chaque utilisateur. Un agent doit uniquement pouvoir consulter les documents et les informations qu’il est autorisé à utiliser."
         },
         "verification": {
-          "question": "Comment vérifier les informations obtenues ?",
-          "answer": "La consultation des sources disponibles permet aux utilisateurs d'examiner les éléments qui accompagnent une réponse. Lorsque les informations sont insuffisantes, cette limite doit être signalée."
+          "question": "Comment vérifier une réponse de l’intelligence artificielle ?",
+          "answer": "Consultez les sources associées à la réponse et comparez-les aux documents d’origine. Lorsque les informations disponibles sont insuffisantes, cette limite doit être signalée afin de permettre une vérification complémentaire."
         },
         "oversight": {
-          "question": "Comment accompagner les activités de contrôle ?",
-          "answer": "Les activités enregistrées peuvent contribuer aux démarches de contrôle interne. Leur consultation doit rester réservée aux personnes habilitées, selon les règles définies par l'institution."
+          "question": "Comment contrôler l’utilisation de la plateforme ?",
+          "answer": "Les personnes habilitées peuvent examiner les activités enregistrées pour faciliter les contrôles internes. Les événements à conserver, les durées de conservation et les droits de consultation doivent être définis avec votre institution."
         },
         "accountability": {
-          "question": "Qui reste responsable des décisions ?",
-          "answer": "GovKnowledge a vocation à faciliter l'accès aux connaissances. Le jugement professionnel, les procédures de validation et les responsabilités institutionnelles restent essentiels."
+          "question": "Qui prend la décision finale ?",
+          "answer": "GovKnowledge aide vos équipes à rechercher, comparer et analyser les informations. Le jugement professionnel et la décision finale restent sous la responsabilité des personnes habilitées, conformément à vos procédures de validation."
         }
       },
       "measurementTitle": "Une valeur qui doit pouvoir se mesurer.",
@@ -257,42 +257,42 @@
       },
       "sovereignty": {
         "eyebrow": "Souveraineté des données et sécurité",
-        "title": "L'intelligence artificielle, sans renoncer à la maîtrise de vos données.",
-        "description": "La souveraineté repose sur la capacité de votre institution à définir et à maîtriser les conditions d'utilisation, de conservation et de traitement de ses informations.",
+        "title": "Vos données. Vos règles. Vos décisions.",
+        "description": "Votre institution définit les conditions d’accès, de traitement et de conservation de ses informations. Nous étudions avec vos équipes les solutions compatibles avec vos infrastructures, vos exigences de sécurité et vos obligations réglementaires.",
         "controls": {
           "ownership": {
-            "title": "Propriété des données",
-            "description": "Préserver la propriété et la maîtrise institutionnelles des documents et des connaissances dérivées, selon les dispositions contractuelles convenues."
+            "title": "Propriété et réversibilité",
+            "description": "Préciser dans le contrat les droits sur vos documents et les informations produites, ainsi que les modalités de restitution, d’export et de suppression des données en fin de collaboration."
           },
           "residency": {
-            "title": "Résidence des données",
-            "description": "Étudier des modalités d'hébergement conformes aux exigences de résidence et aux infrastructures approuvées par votre institution."
+            "title": "Hébergement et localisation",
+            "description": "Déterminer avec votre institution où les documents, les données extraites et les sauvegardes peuvent être stockés et traités, selon vos exigences de résidence des données."
           },
           "encryption": {
-            "title": "Chiffrement",
-            "description": "Définir les mesures de protection des données en transit et au repos adaptées au contexte de déploiement."
+            "title": "Protection des données",
+            "description": "Définir les mécanismes de chiffrement des informations lors de leur transmission et de leur stockage, en fonction de la sensibilité des données et de l’infrastructure retenue."
           },
           "keyControl": {
-            "title": "Maîtrise des clés",
-            "description": "Étudier les modalités permettant à votre institution de conserver le contrôle des clés de chiffrement lorsque cette exigence s'applique."
+            "title": "Contrôle des clés de chiffrement",
+            "description": "Définir les personnes habilitées à gérer les clés de chiffrement et étudier la possibilité pour votre institution d’en conserver la maîtrise lorsque cela est nécessaire."
           },
           "modelSeparation": {
-            "title": "Séparation avec les modèles",
-            "description": "L'exploitation des connaissances institutionnelles ne nécessite pas leur intégration à l'entraînement d'un modèle public. Les conditions de traitement et de conservation par les fournisseurs doivent être vérifiées."
+            "title": "Utilisation de vos données par l’IA",
+            "description": "La consultation de vos documents ne nécessite pas leur utilisation pour entraîner un modèle public. Toute transmission à un fournisseur externe doit être autorisée et ses conditions de traitement et de conservation vérifiées."
           }
         },
         "deployment": {
-          "title": "Votre infrastructure. Vos exigences.",
-          "authority": "Infrastructure et politique approuvées par l'institution",
+          "title": "Une infrastructure adaptée à vos exigences.",
+          "authority": "Options à étudier avec vos équipes informatiques et de sécurité",
           "options": {
             "dataCentre": "Centre de données institutionnel",
             "sovereignCloud": "Cloud national ou souverain",
             "privateCloud": "Cloud privé",
             "hybrid": "Architecture hybride"
           },
-          "externalServices": "Services d'intelligence artificielle externes approuvés",
-          "externalCondition": "Uniquement lorsque les politiques de sécurité et les exigences de souveraineté applicables l'autorisent.",
-          "qualification": "Les configurations de déploiement et les mesures de sécurité doivent être validées techniquement et contractuellement avant leur mise en œuvre."
+          "externalServices": "Recours à des services d’intelligence artificielle externes",
+          "externalCondition": "Uniquement avec l’autorisation de votre institution et dans le respect de ses exigences de sécurité, de confidentialité et de souveraineté.",
+          "qualification": "Les configurations de déploiement, les mesures de sécurité et les modalités de réversibilité doivent être validées techniquement et contractuellement avant leur mise en œuvre."
         }
       },
       "economicValue": {
@@ -506,7 +506,7 @@
   },
   "catalogue": {
     "title": "De vos documents à l'intelligence institutionnelle.",
-    "description": "Valorisez vos archives et vos connaissances. Deux solutions complémentaires pour votre transformation numérique.",
+    "description": "KONTEXT AI vous accompagne dans votre transformation numérique, de la numérisation de vos archives à l’exploitation de vos connaissances grâce à l’intelligence artificielle.",
     "details": "Découvrir {{product}}",
     "independentTitle": "Des solutions indépendantes et complémentaires.",
     "backToCatalogue": "Retour à nos produits",
@@ -534,9 +534,9 @@
   },
   "initiatives": {
     "kontextai": {
-      "eyebrow": "Nos produits",
-      "title": "Moins de papier. Un accès plus simple à l’information.",
-      "description": "Avec Capture Hub, préparez la numérisation et le classement de vos archives. Avec GovKnowledge, retrouvez les réponses à vos questions dans les documents que vous êtes autorisé à consulter et vérifiez leurs sources.",
+      "eyebrow": "Choisir votre solution",
+      "title": "Quelle solution correspond à votre besoin ?",
+      "description": "GovKnowledge vous aide à exploiter vos documents numériques existants. Capture Hub vous accompagne dans la préparation de votre projet de numérisation et d’organisation des archives papier.",
       "membershipLabel": "Une solution KONTEXT AI",
       "independence": "Chaque solution peut être utilisée indépendamment ou avec l’autre, selon vos besoins."
     }
@@ -548,16 +548,16 @@
       "engagement": "Première étape"
     },
     "govknowledge": {
-      "question": "Vous souhaitez mieux exploiter les connaissances de votre institution ?",
-      "startingPoint": "Documents, référentiels et connaissances numériques déjà disponibles dans votre organisation.",
-      "objective": "Faciliter l'accès à des informations pertinentes et vérifiables pour accompagner le travail de vos équipes.",
-      "engagement": "Une démonstration de la plateforme adaptée à vos principaux usages."
+      "question": "Vous souhaitez retrouver rapidement des réponses dans vos documents ?",
+      "startingPoint": "Des documents numériques, des procédures, des rapports ou des textes réglementaires déjà disponibles dans votre organisation.",
+      "objective": "Interroger vos documents grâce à l’intelligence artificielle, obtenir des réponses vérifiables et consulter les sources dans le respect des droits d’accès.",
+      "engagement": "Découvrir GovKnowledge lors d’une démonstration adaptée aux besoins de vos équipes."
     },
     "kontextai": {
-      "question": "Vous souhaitez moderniser votre patrimoine documentaire ?",
-      "startingPoint": "Archives physiques, dossiers documentaires et informations nécessitant une meilleure organisation.",
-      "objective": "Préparer des documents numériques organisés, accessibles et exploitables selon vos besoins.",
-      "engagement": "Une première évaluation de vos documents, de vos priorités et des conditions de réalisation."
+      "question": "Vous souhaitez numériser et organiser vos archives papier ?",
+      "startingPoint": "Des archives papier, des registres, des dossiers administratifs ou des documents physiques à conserver et à valoriser.",
+      "objective": "Constituer un patrimoine documentaire numérique structuré, contrôlé et facilement accessible aux personnes autorisées.",
+      "engagement": "Évaluer le volume, l’état et les formats de vos archives afin de définir les conditions de leur numérisation."
     }
   },
   "pageNavigation": {

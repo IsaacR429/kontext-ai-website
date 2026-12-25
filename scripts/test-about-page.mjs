@@ -103,12 +103,18 @@ console.log("About translation keys per language: 35");
 console.log("All About page tests: PASS");
 
 
+
 assert.equal(TEAM_MEMBERS.length, 4);
 assert.ok(Object.isFrozen(TEAM_MEMBERS));
 
 assert.deepEqual(
-  TEAM_MEMBERS.map((member) => member.id),
+  TEAM_MEMBERS.map(member => member.id),
   ["member-01", "member-02", "member-03", "member-04"]
+);
+
+assert.deepEqual(
+  TEAM_MEMBERS.map(member => member.name),
+  ["Isaac R.", "Gemael T.", "Shailendra M.", "Kaushal R."]
 );
 
 for (const member of TEAM_MEMBERS) {
@@ -119,13 +125,28 @@ for (const member of TEAM_MEMBERS) {
   assert.equal(member.imageName, member.id + ".webp");
   assert.equal(typeof member.name, "string");
   assert.equal(typeof member.published, "boolean");
+  assert.equal(member.published, true);
+
+  assert.match(member.name, /^[A-Za-z]+ [A-Z][.]$/);
 
   for (const language of ["fr", "en"]) {
     for (const field of ["role", "experience", "expertise"]) {
       assert.equal(typeof member[language][field], "string");
+      assert.ok(member[language][field].trim().length > 0);
     }
   }
+
+  assert.equal(isTeamProfilePublished(member), true);
 }
+
+assert.equal(
+  TEAM_MEMBERS.filter(isTeamProfilePublished).length,
+  4
+);
+
+console.log("Four complete bilingual profiles: PASS");
+console.log("Surname initials preserved: PASS");
+console.log("All four profiles eligible for publication: PASS");
 
 const completeProfile = {
   name: "Test profile",
@@ -180,11 +201,12 @@ for (const fragment of [
   "members.map",
   "assets/images/team/*.webp",
   "source && !failed",
+  "if ((!source || failed) && !draft)",
   "member.name",
   "content.role",
   "content.experience",
   "content.expertise",
-  "sm:grid-cols-2 xl:grid-cols-4",
+  "sm:grid-cols-2 lg:gap-6",
 ]) {
   assert.ok(teamSource.includes(fragment), fragment);
 }

@@ -6,6 +6,7 @@ import {
   Navigate,
   Outlet,
   useLoaderData,
+  useLocation,
   useParams,
 } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -21,6 +22,7 @@ import {
 } from "../../i18n/index.js";
 
 function LocalizedLayout({ language }) {
+  const { pathname } = useLocation();
   const { t, i18n } = useTranslation("common", {
     lng: language,
   });
@@ -38,19 +40,52 @@ function LocalizedLayout({ language }) {
   }, [language, i18n]);
 
   useEffect(() => {
-    document.title = t("metadata.title");
+    let active = true;
 
-    const description = document.querySelector(
-      'meta[name="description"]',
-    );
+    const fallback = {
+      title: t("metadata.title"),
+      description: t("metadata.description"),
+    };
 
-    if (description) {
-      description.setAttribute(
-        "content",
-        t("metadata.description"),
-      );
-    }
-  }, [language, t]);
+    import("../../seo/pageMetadata.js")
+      .then(async ({ loadPageMetadata, applyPageMetadata }) => {
+        const metadata = await loadPageMetadata(language, pathname);
+
+        if (active) {
+          applyPageMetadata(metadata ?? fallback, language, pathname);
+        }
+      })
+      .catch(() => {
+        if (!active) {
+          return;
+        }
+
+        document.title = fallback.title;
+
+        document.head.querySelector('meta[name="robots"]')
+          ?.setAttribute("content", "noindex,follow");
+
+        document.head.querySelector('meta[name="description"]')
+          ?.setAttribute("content", fallback.description);
+
+        for (const selector of [
+          'link[rel="canonical"]',
+          'link[rel="alternate"][hreflang]',
+          'meta[property="og:url"]',
+          'meta[property="og:title"]',
+          'meta[property="og:description"]',
+          'meta[name="twitter:title"]',
+          'meta[name="twitter:description"]',
+        ]) {
+          document.head.querySelectorAll(selector)
+            .forEach(element => element.remove());
+        }
+      });
+
+    return () => {
+      active = false;
+    };
+  }, [language, pathname, t]);
 
   return (
     <>

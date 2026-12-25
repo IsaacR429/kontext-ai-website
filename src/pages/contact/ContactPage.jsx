@@ -21,6 +21,89 @@ const inputClass = [
   "text-base text-[var(--bmc-dark)]",
 ].join(" ");
 
+function ContactProcess({ t }) {
+  return (
+    <section
+      aria-labelledby="contact-process-heading"
+      className="mt-7 border-t border-white/20 pt-6"
+    >
+      <h3
+        id="contact-process-heading"
+        className="text-lg font-medium leading-6 tracking-tight"
+      >
+        {t("safeguards.processTitle")}
+      </h3>
+
+      <ol className="mt-5 space-y-5">
+        {["understand", "discuss", "next"].map((id, index) => (
+          <li key={id} className="flex items-start gap-3">
+            <span
+              aria-hidden="true"
+              className="flex size-8 shrink-0 items-center justify-center rounded-full border border-white/25 text-xs font-semibold text-[var(--kai-light)]"
+            >
+              {String(index + 1).padStart(2, "0")}
+            </span>
+
+            <div className="min-w-0">
+              <h4 className="text-sm font-semibold leading-6">
+                {t("safeguards.process." + id + ".title")}
+              </h4>
+
+              <p className="mt-1 text-sm leading-6 text-white/80">
+                {t("safeguards.process." + id + ".description")}
+              </p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
+function ContactConfidentiality({ t }) {
+  return (
+    <aside
+      id="contact-confidentiality"
+      aria-labelledby="contact-confidentiality-heading"
+      className="rounded-xl border border-[var(--kai-border)] border-l-2 border-l-[var(--kai-gold)] bg-[var(--kai-surface)] p-4 sm:p-5"
+    >
+      <div className="flex items-start gap-3">
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.6"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          className="mt-0.5 size-5 shrink-0 text-[var(--kai-action)]"
+        >
+          <rect x="5" y="10" width="14" height="11" rx="2" />
+          <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+          <path d="M12 14v3" />
+        </svg>
+
+        <div className="min-w-0">
+          <h3
+            id="contact-confidentiality-heading"
+            className="text-base font-semibold leading-6 text-[var(--kai-ink)]"
+          >
+            {t("safeguards.securityTitle")}
+          </h3>
+
+          <p className="mt-2 text-sm leading-6 text-[var(--kai-muted)]">
+            {t("safeguards.securityDescription")}
+          </p>
+
+          <p className="mt-2 text-sm leading-6 text-[var(--kai-muted)]">
+            {t("safeguards.secureExchange")}
+          </p>
+        </div>
+      </div>
+    </aside>
+  );
+}
+
 export default function ContactPage() {
   const { language } = useParams();
   const { t } = useTranslation(["contact", "common"], { lng: language });
@@ -77,8 +160,8 @@ export default function ContactPage() {
 
       <section aria-labelledby="contact-form-heading" className="bg-[var(--bmc-surface)] py-7 lg:py-10">
         <Container>
-          <div className="grid overflow-hidden rounded-[var(--bmc-radius-xl)] border border-[var(--bmc-border)] bg-white lg:grid-cols-[0.65fr_1.35fr]">
-            <aside className="relative isolate overflow-hidden bg-[var(--bmc-navy)] p-5 text-white sm:p-7 lg:p-8">
+          <div className="kai-contact-layout grid overflow-hidden rounded-[var(--bmc-radius-xl)] border border-[var(--bmc-border)] bg-white lg:grid-cols-[0.65fr_1.35fr]">
+            <aside className="kai-contact-introduction relative isolate overflow-hidden bg-[var(--bmc-navy)] p-5 text-white sm:p-7 lg:p-8">
               <div aria-hidden="true" className="regional-pattern" />
               <div className="relative z-10">
               <span aria-hidden="true" className="mb-4 block h-0.5 w-9 bg-[var(--bmc-africa-gold)]" />
@@ -110,10 +193,11 @@ export default function ContactPage() {
                   {t("privacyNotice")}
                 </p>
               </div>
+
               </div>
             </aside>
 
-            <div className="min-w-0 p-5 sm:p-7 lg:p-8">
+            <div className="kai-contact-form-panel min-w-0 p-5 sm:p-7 lg:p-8">
               <h2 id="contact-form-heading" className="text-[clamp(1.4rem,2.4vw,2rem)] font-semibold tracking-tight text-[var(--bmc-dark)]">
                 {t("formTitle")}
               </h2>
@@ -131,22 +215,52 @@ export default function ContactPage() {
                   setError(false);
                 }}
               >
-                <label className="block text-sm font-semibold">
-                  {t("engagementLabel")}
+                <fieldset className="min-w-0">
+                  <legend className="text-sm font-semibold text-[var(--kai-ink)]">
+                    {t("engagementLabel")}
+                  </legend>
 
-                  <select
-                    name="engagement"
-                    className={inputClass}
-                    value={option.id}
-                    onChange={(event) => changeOption(event.target.value)}
-                  >
+                  <div className="mt-3 grid min-w-0 gap-3 sm:grid-cols-2">
                     {CONTACT_OPTIONS.map((entry) => (
-                      <option key={entry.id} value={entry.id}>
-                        {t(`intents.${entry.id}`)}
-                      </option>
+                      <label
+                        key={entry.id}
+                        className="relative min-w-0 cursor-pointer"
+                      >
+                        <input
+                          type="radio"
+                          name="engagement"
+                          value={entry.id}
+                          checked={option.id === entry.id}
+                          onChange={() => changeOption(entry.id)}
+                          className="peer sr-only"
+                        />
+
+                        <span className="flex h-full min-h-16 items-center gap-3 rounded-xl border border-[var(--kai-border)] bg-white px-4 py-3 text-sm font-medium leading-6 text-[var(--kai-ink)] transition-colors hover:border-[var(--kai-action)] peer-checked:border-[var(--kai-action)] peer-checked:bg-[var(--kai-forest)] peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-[var(--kai-action)] peer-focus-visible:ring-offset-2 motion-reduce:transition-none">
+                          <span
+                            aria-hidden="true"
+                            className="flex size-4 shrink-0 items-center justify-center rounded-full border border-current"
+                          >
+                            {option.id === entry.id && (
+                              <span className="size-2 rounded-full bg-current" />
+                            )}
+                          </span>
+
+                          <span className="min-w-0 [overflow-wrap:anywhere]">
+                            {t("intents." + entry.id)}
+                          </span>
+                        </span>
+                      </label>
                     ))}
-                  </select>
-                </label>
+                  </div>
+
+                  <p
+                    id="contact-inquiry-guidance"
+                    aria-live="polite"
+                    className="mt-3 text-sm leading-6 text-[var(--kai-muted)]"
+                  >
+                    {t("safeguards.guidance." + option.id)}
+                  </p>
+                </fieldset>
 
                 <div className="grid gap-4 sm:grid-cols-2">
                   {CONTACT_FIELDS.filter(
@@ -168,12 +282,15 @@ export default function ContactPage() {
                   ))}
                 </div>
 
+                <ContactConfidentiality t={t} />
+
                 <label className="block text-sm font-semibold">
                   {t(`prompts.${option.id}`)} *
 
                   <textarea
                     className={inputClass}
                     name="message"
+                    aria-describedby="contact-confidentiality contact-inquiry-guidance"
                     rows={4}
                     maxLength={CONTACT_FIELDS.find(
                       (field) => field.id === "message",
@@ -197,6 +314,10 @@ export default function ContactPage() {
                     {t("invalid")}
                   </p>
                 )}
+
+                <p className="text-sm leading-6 text-[var(--kai-muted)]">
+                  {t("safeguards.draftOnly")}
+                </p>
 
                 <button
                   type="submit"
@@ -225,6 +346,10 @@ export default function ContactPage() {
                     {t("copyHint")}
                   </p>
 
+                  <p className="mt-3 rounded-lg border-l-2 border-[var(--kai-gold)] bg-white p-3 text-sm leading-6 text-[var(--kai-muted)]">
+                    {t("safeguards.reviewReminder")}
+                  </p>
+
                   <p className="mt-3 break-words text-sm font-semibold">
                     {activeDraft.subject}
                   </p>
@@ -238,6 +363,13 @@ export default function ContactPage() {
                   />
                 </div>
               )}
+            </div>
+
+            <div className="kai-contact-process relative isolate min-w-0 overflow-hidden bg-[var(--bmc-navy)] px-5 pb-5 text-white sm:px-7 sm:pb-7 lg:px-8 lg:pb-8">
+              <div aria-hidden="true" className="regional-pattern" />
+              <div className="relative z-10">
+                <ContactProcess t={t} />
+              </div>
             </div>
           </div>
         </Container>

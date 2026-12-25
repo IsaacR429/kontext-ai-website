@@ -34,6 +34,7 @@ export default function PageIntro({
   return (
     <section
       aria-labelledby={id}
+      data-kai-intro={mediaId || undefined}
       className="bg-[var(--bmc-navy)] text-white"
     >
       <BackgroundMedia

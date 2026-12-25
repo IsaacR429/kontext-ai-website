@@ -1,3 +1,8 @@
+import { useId, useState } from "react";
+import { useParams } from "react-router-dom";
+import frDeployment from "../../../i18n/locales/fr/deployment.json";
+import enDeployment from "../../../i18n/locales/en/deployment.json";
+
 const prefix = "govknowledge.commercial";
 
 const integrationIds = Object.freeze([
@@ -132,9 +137,15 @@ export function IntegrationPositioning({ t }) {
 
 function DeploymentOptions({ t }) {
   const key = prefix + ".sovereignty.deployment";
+  const { language } = useParams();
+  const copy = language === "en" ? enDeployment : frDeployment;
+  const [active, setActive] = useState(deploymentIds[0]);
+  const group = useId();
+  const scenario = copy.options[active];
+  const hybrid = active === "hybrid";
 
   return (
-    <div className="relative isolate overflow-hidden rounded-[var(--bmc-radius-lg)] bg-[var(--bmc-navy)] p-5 text-white lg:p-6">
+    <div className="relative isolate min-w-0 overflow-hidden rounded-[var(--bmc-radius-lg)] bg-[var(--bmc-navy)] p-4 text-white sm:p-5 lg:p-6">
       <div aria-hidden="true" className="regional-pattern" />
 
       <div className="relative z-10">
@@ -142,42 +153,185 @@ function DeploymentOptions({ t }) {
           {t(key + ".title")}
         </h4>
 
-        <div className="mt-5 rounded-md border border-white/25 bg-white/10 p-3 text-center text-sm font-semibold">
-          {t(key + ".authority")}
-        </div>
+        <fieldset className="mt-5 min-w-0">
+          <legend className="mb-3 text-sm leading-6 text-white/85">
+            {t(key + ".authority")}
+          </legend>
+
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+            {deploymentIds.map((id) => (
+              <label key={id} className="relative min-w-0 cursor-pointer">
+                <input
+                  className="peer sr-only"
+                  type="radio"
+                  name={group}
+                  value={id}
+                  checked={active === id}
+                  onChange={() => setActive(id)}
+                  aria-controls={group + "-diagram"}
+                />
+
+                <span className="flex h-full min-h-14 items-center gap-2 rounded-lg border border-white/25 bg-white/5 px-3 py-3 text-sm font-medium leading-5 transition-colors hover:bg-white/10 peer-checked:border-[var(--bmc-africa-gold)] peer-checked:bg-white peer-checked:text-[var(--bmc-navy)] peer-focus-visible:ring-2 peer-focus-visible:ring-white peer-focus-visible:ring-offset-2 peer-focus-visible:ring-offset-[var(--bmc-navy)] motion-reduce:transition-none">
+                  <span
+                    aria-hidden="true"
+                    className="flex size-4 shrink-0 items-center justify-center rounded-full border border-current"
+                  >
+                    {active === id && (
+                      <span className="size-2 rounded-full bg-current" />
+                    )}
+                  </span>
+
+                  <span className="min-w-0 [overflow-wrap:anywhere]">
+                    {t(key + ".options." + id)}
+                  </span>
+                </span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
 
         <div
-          aria-hidden="true"
-          className="mx-auto h-5 w-px bg-[var(--bmc-blue-light)]"
-        />
+          id={group + "-diagram"}
+          data-diagram="gk-deployment-diagram"
+          aria-live="polite"
+          aria-atomic="true"
+          className="mt-5 rounded-xl bg-white p-4 text-[#102921] sm:p-5"
+        >
+          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#20563f]">
+            {copy.diagram}
+          </p>
 
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-          {deploymentIds.map((id) => (
+          <h5 className="mt-2 text-lg font-semibold leading-6">
+            {t(key + ".options." + active)}
+          </h5>
+
+          <div
+            className={
+              hybrid
+                ? "mt-4"
+                : "mt-4 rounded-lg border border-[#20563f]/25 bg-[#f8f8f4] p-3"
+            }
+          >
             <div
-              key={id}
-              className="flex min-h-16 items-center justify-center rounded-md border border-white/20 bg-white/5 p-3 text-center text-xs font-medium leading-5"
+              className={
+                hybrid
+                  ? "rounded-lg border border-[#20563f]/30 bg-[#f8f8f4] p-3"
+                  : "rounded-lg border border-[#20563f]/15 bg-white p-3"
+              }
             >
-              {t(key + ".options." + id)}
+              <div className="flex items-center gap-2">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                  className="size-5 shrink-0 text-[#20563f]"
+                >
+                  <ellipse cx="12" cy="5" rx="8" ry="3" />
+                  <path d="M4 5v14c0 4 16 4 16 0V5" />
+                  <path d="M4 12c0 4 16 4 16 0" />
+                </svg>
+
+                <p className="text-sm font-semibold">
+                  {copy.documents}
+                </p>
+              </div>
+
+              <p className="mt-2 text-sm leading-6 text-[#40564e]">
+                {scenario.documents}
+              </p>
             </div>
-          ))}
+
+            <div
+              aria-hidden="true"
+              className="flex justify-center py-1 text-[#20563f]"
+            >
+              <svg
+                viewBox="0 0 24 28"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="h-7 w-6"
+              >
+                <path
+                  d="M12 2v22"
+                  strokeDasharray={hybrid ? "3 3" : undefined}
+                />
+                <path d="m7 19 5 5 5-5" />
+              </svg>
+            </div>
+
+            <div
+              className={
+                hybrid
+                  ? "rounded-lg border border-dashed border-[#20563f]/60 bg-[#eef5f0] p-3"
+                  : "rounded-lg border border-[#20563f]/15 bg-white p-3"
+              }
+            >
+              <div className="flex items-center gap-2">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                  className="size-5 shrink-0 text-[#20563f]"
+                >
+                  <rect x="5" y="5" width="14" height="14" rx="2" />
+                  <rect x="9" y="9" width="6" height="6" rx="1" />
+                  <path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3" />
+                </svg>
+
+                <p className="text-sm font-semibold">
+                  {copy.processing}
+                </p>
+              </div>
+
+              <p className="mt-2 text-sm leading-6 text-[#40564e]">
+                {scenario.processing}
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-4 border-l-2 border-[var(--bmc-africa-gold)] pl-3">
+            <p className="text-sm font-semibold">
+              {copy.requirements}
+            </p>
+
+            <p className="mt-1 text-sm leading-6 text-[#40564e]">
+              {scenario.requirements}
+            </p>
+          </div>
         </div>
 
-        <div
-          aria-hidden="true"
-          className="mx-auto h-5 w-px border-l border-dashed border-[var(--bmc-africa-gold)]"
-        />
+        <div className="mt-4 rounded-lg border border-white/20 bg-white/5 p-4">
+          <p className="text-sm font-semibold">
+            {copy.access}
+          </p>
 
-        <div className="rounded-md border border-dashed border-[var(--bmc-africa-gold)] bg-white/5 p-4">
+          <p className="mt-2 text-sm leading-6 text-white/85">
+            {copy.roles}
+          </p>
+        </div>
+
+        <div className="mt-4 rounded-lg border border-dashed border-[var(--bmc-africa-gold)] bg-white/5 p-4">
           <p className="text-sm font-semibold text-[var(--bmc-africa-sand)]">
             {t(key + ".externalServices")}
           </p>
 
-          <p className="mt-2 text-xs leading-6 text-white/80">
+          <p className="mt-2 text-sm leading-6 text-white/85">
             {t(key + ".externalCondition")}
           </p>
         </div>
 
-        <p className="mt-4 text-xs leading-6 text-white/70">
+        <p className="mt-4 text-xs leading-6 text-white/80">
           {t(key + ".qualification")}
         </p>
       </div>

@@ -29,7 +29,7 @@
   },
   "page": {
     "title": "Solutions tailored to your industry.",
-    "description": "Every industry has its own priorities, constraints and regulatory requirements. We adapt our solutions to your operations, existing infrastructure and level of digital maturity.",
+    "description": "Choose your sector to explore a practical example, a pilot project and the indicators your team can track.",
     "indexLabel": "Explore our sectors",
     "challengeLabel": "Your challenges",
     "responseLabel": "How we can help",
@@ -45,7 +45,7 @@
       "challenge": "Paper archives, scattered information and manual procedures slow down case processing. Public employees can spend a significant amount of time locating and verifying information.",
       "response": "We support public service modernization, from archive digitization to artificial intelligence. We work with your teams on document management, revenue monitoring, process automation and control over institutional data.",
       "outcomes": {
-        "first": "Reduce administrative processing times.",
+        "first": "Reduce search time so staff can process more cases.",
         "second": "Make institutional knowledge easier to access.",
         "third": "Strengthen information control and public service continuity."
       },
@@ -57,7 +57,7 @@
       "challenge": "Even with advanced banking systems, teams can spend considerable time on checks, reconciliation and application preparation. Regulatory requirements and risk management make these operations particularly sensitive.",
       "response": "We develop solutions that complement existing banking applications. Artificial intelligence and data analytics can support credit reviews, flag unusual transactions, consolidate customer information and identify commercial opportunities.",
       "outcomes": {
-        "first": "Reduce operational processing costs.",
+        "first": "Reduce the cost of reviewing credit applications.",
         "second": "Improve the speed and quality of checks.",
         "third": "Identify financing and business development opportunities."
       },
@@ -69,7 +69,7 @@
       "challenge": "Supporting document checks, incomplete claims and exchanges between agents, claims handlers and policyholders can increase processing times and operating costs.",
       "response": "We develop artificial intelligence tools to assist document review, identify inconsistencies and support quality control. We can also analyze branch performance and insurance product profitability.",
       "outcomes": {
-        "first": "Reduce claim handling delays.",
+        "first": "Reduce claim handling time and cost.",
         "second": "Identify cases requiring additional review earlier.",
         "third": "Improve the traceability of checks and decisions."
       },
@@ -81,7 +81,7 @@
       "challenge": "Multiple payment channels and technology partners make transaction monitoring more complex. An unmatched payment or service interruption can quickly affect customers.",
       "response": "We work on payment integration, transaction reconciliation, anomaly detection and platform continuity. We also assess opportunities to integrate instant payments with authorized participants.",
       "outcomes": {
-        "first": "Improve transaction visibility.",
+        "first": "Identify unmatched payments and quantify outstanding amounts.",
         "second": "Reduce manual reconciliation work.",
         "third": "Strengthen service availability and reliability."
       },
@@ -93,12 +93,62 @@
       "challenge": "When departments, branches or subsidiaries use different systems, consolidating results, comparing expenses and identifying shared resource opportunities becomes difficult.",
       "response": "We consolidate financial and operational data, develop management dashboards and analyze business processes. We also support the optimization of technology, infrastructure and cloud spending.",
       "outcomes": {
-        "first": "Improve profitability and performance monitoring.",
+        "first": "Compare subsidiary profitability and explain differences in margins.",
         "second": "Identify avoidable expenses and opportunities to share resources.",
         "third": "Support investment and resource allocation decisions."
       },
       "example": "A holding company could compare technology expenses across subsidiaries, identify unused licenses and assess opportunities to share applications, infrastructure or external services.",
       "start": "Select two entities or several departments. Compare expenses, tools and performance indicators to identify an initial cost-saving opportunity."
+    }
+  },
+  "pilots": {
+    "label": "A question to explore",
+    "toggle": "Explore a proposed pilot and its indicators",
+    "metrics": "What to measure",
+    "publicAdministration": {
+      "question": "Which regulations apply to this request, what documents are required and which steps still need approval?",
+      "scope": "Select one department and a limited set of decrees, circulars and procedures. Compare similar cases processed with and without GovKnowledge while checking the accuracy of retrieved references.",
+      "measures": {
+        "first": "Average search time per case.",
+        "second": "Proportion of correctly identified references.",
+        "third": "Number of cases verified per staff hour."
+      }
+    },
+    "banking": {
+      "question": "Which documents are missing from this credit application and which items require further verification?",
+      "scope": "Compare manual and assisted reviews of fictional or anonymized credit applications using authorized internal procedures. Estimate the labor cost of checks and rework. Credit decisions remain the responsibility of authorized personnel.",
+      "measures": {
+        "first": "Average review time per application.",
+        "second": "Proportion of missing documents correctly identified.",
+        "third": "Average labor cost per application, including rework."
+      }
+    },
+    "insurance": {
+      "question": "Which coverage provisions, exclusions and contractual clauses should be reviewed for this claim?",
+      "scope": "Compare anonymized claims against applicable policies and procedures. Measure the time and cost of additional checks. Authorized claims handlers review the findings and retain responsibility for decisions.",
+      "measures": {
+        "first": "Average analysis time per claim.",
+        "second": "Proportion of relevant clauses retrieved.",
+        "third": "Average cost of additional checks per claim."
+      }
+    },
+    "telecommunications": {
+      "question": "Which transactions show discrepancies between payment confirmations, invoices and accounting entries?",
+      "scope": "Test a reconciliation prototype using fictional transactions from several payment channels. Simulate duplicates, missing references and differences in amounts. Assess the value of payments that remain unmatched.",
+      "measures": {
+        "first": "Proportion of correctly reconciled transactions.",
+        "second": "Number of correctly detected duplicates and discrepancies.",
+        "third": "Total value of unmatched payments at the end of the test."
+      }
+    },
+    "enterprises": {
+      "question": "Which subsidiaries show the largest gaps between targets and actual performance, and what might explain them?",
+      "scope": "Consolidate financial and operational reports from several subsidiaries for the same period. Compare actual margins against targets using a consistent method and review opportunities to share expenses.",
+      "measures": {
+        "first": "Time required to consolidate reports.",
+        "second": "Number of inconsistencies across subsidiary data.",
+        "third": "Difference between budgeted and actual margin by subsidiary, in percentage points."
+      }
     }
   }
 }
